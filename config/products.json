@@ -1,12 +1,329 @@
 [
   {
+    "id": "tiger-jbh-g101",
+    "category": "kaden",
+    "name": "タイガー マイコン炊飯器 炊きたて 5.5合 JBH-G101",
+    "keyword": "",
+    "jan": "4904710418932",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      5000,
+      16000
+    ],
+    "note": "マイコン式のシンプルな5.5合炊き。ふだん使いの炊飯器を手ごろに選びたい方向け。"
+  },
+  {
+    "id": "iris-ih-rice-55",
+    "category": "kaden",
+    "name": "アイリスオーヤマ 圧力IH炊飯器 銘柄炊き 5.5合",
+    "keyword": "",
+    "jan": "4967576631099",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      12000,
+      35000
+    ],
+    "note": "お米の銘柄に合わせて炊き分けられる圧力IHタイプ。"
+  },
+  {
+    "id": "sharp-fu-s50",
+    "category": "kaden",
+    "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-S50",
+    "keyword": "",
+    "jan": "4550556111393",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      12000,
+      35000
+    ],
+    "note": "〜23畳まで対応の空気清浄機。花粉の季節の前は値上がりしやすいので早めの確認がおすすめ。"
+  },
+  {
+    "id": "tfal-performa-08",
+    "category": "kaden",
+    "name": "ティファール 電気ケトル パフォーマ 0.8L",
+    "keyword": "",
+    "jan": "3045387296698",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      2000,
+      7000
+    ],
+    "note": "0.8Lのコンパクトな定番ケトル。"
+  },
+  {
+    "id": "pm0-xrs-d010",
+    "category": "kaden",
+    "name": "±0 スタイルスチーマー XRS-D010",
+    "keyword": "",
+    "jan": "4582241457233",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      5000,
+      15000
+    ],
+    "note": "ハンガーに掛けたまましわを伸ばせるハンディスチーマー。"
+  },
+  {
+    "id": "anker-soundcore2",
+    "category": "gadget",
+    "name": "Anker Soundcore 2 Bluetoothスピーカー",
+    "keyword": "",
+    "jan": "4571411186158",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      3000,
+      8000
+    ],
+    "note": "手のひらサイズのBluetoothスピーカー。"
+  },
+  {
+    "id": "apple-20w-usbc",
+    "category": "gadget",
+    "name": "Apple 純正 20W USB-C電源アダプタ",
+    "keyword": "",
+    "jan": "4549995200683",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      1500,
+      4000
+    ],
+    "note": "iPhoneの急速充電に使える純正の充電器。"
+  },
+  {
+    "id": "sanwa-wireless-mouse",
+    "category": "gadget",
+    "name": "サンワサプライ ワイヤレスマウス 5ボタン ブルーLED",
+    "keyword": "",
+    "jan": "4969887694930",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      800,
+      3000
+    ],
+    "note": "戻る・進むボタン付きのワイヤレスマウス。"
+  },
+  {
+    "id": "iris-frypan-set-dia",
+    "category": "nichiyo",
+    "name": "アイリスオーヤマ 取っ手が取れるフライパンセット ダイヤモンドコート",
+    "keyword": "",
+    "jan": "4967576825740",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      6000,
+      18000
+    ],
+    "note": "取っ手が取れて重ねて収納できるフライパン・鍋のセット。"
+  },
+  {
+    "id": "iris-bc-l-6",
+    "category": "nichiyo",
+    "name": "アイリスオーヤマ 収納ボックス Lサイズ 6個セット BC-L",
+    "keyword": "",
+    "jan": "4967576203531",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      5000,
+      15000
+    ],
+    "note": "引き出し式の収納ボックス6個組。衣替えの時期に需要が増えます。"
+  },
+  {
+    "id": "iris-chest-5",
+    "category": "nichiyo",
+    "name": "アイリスオーヤマ チェスト 5段 木天板 幅56cm",
+    "keyword": "",
+    "jan": "4967576275941",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      7000,
+      18000
+    ],
+    "note": "完成品で届く5段チェスト。"
+  },
+  {
+    "id": "iris-bottle-500",
+    "category": "nichiyo",
+    "name": "アイリスオーヤマ 真空断熱ステンレスボトル 500ml",
+    "keyword": "",
+    "jan": "4967576697620",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      1000,
+      3500
+    ],
+    "note": "保温・保冷できる500mlのスクリュー式ボトル。"
+  },
+  {
+    "id": "scottie-flower-48",
+    "category": "shomo",
+    "name": "スコッティ フラワーパック 3倍長持ち ダブル 48ロール（6ロール×8パック）",
+    "keyword": "",
+    "jan": "4901750227203",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      1800,
+      4500
+    ],
+    "note": "1ロールが3倍の長さで、交換や買い置きの手間が少なくなります。"
+  },
+  {
+    "id": "kyukyutto-clear-1250",
+    "category": "shomo",
+    "name": "キュキュット クリア除菌 詰め替え 超特大 1250mL",
+    "keyword": "",
+    "jan": "4901301418609",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク",
+      "セット",
+      "ケース",
+      "箱入",
+      "まとめ",
+      "×"
+    ],
+    "price_range": [
+      500,
+      1400
+    ],
+    "note": "食器用洗剤の大容量詰め替え。"
+  },
+  {
+    "id": "widehaiter-ex-45",
+    "category": "shomo",
+    "name": "ワイドハイター EXパワー 業務用 4.5L",
+    "keyword": "",
+    "jan": "4901301509819",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      2000,
+      6000
+    ],
+    "note": "衣料用漂白剤の大容量ボトル。"
+  },
+  {
+    "id": "ldc-water-2l-12",
+    "category": "shomo",
+    "name": "LDC 自然の恵み 天然水 2L×12本",
+    "keyword": "",
+    "jan": "4970111470077",
+    "exclude_words": [
+      "中古",
+      "訳あり",
+      "部品",
+      "交換用",
+      "ジャンク"
+    ],
+    "price_range": [
+      1200,
+      3200
+    ],
+    "note": "国産の天然水2L×12本のケース。"
+  },
+  {
     "id": "sample-cleaner",
     "category": "kaden",
     "name": "コードレススティック掃除機（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古", "フィルター", "交換用", "バッテリー単品"],
-    "price_range": [10000, 80000],
+    "exclude_words": [
+      "中古",
+      "フィルター",
+      "交換用",
+      "バッテリー単品"
+    ],
+    "price_range": [
+      10000,
+      80000
+    ],
     "note": "軽さと吸引力のバランスが良い定番モデル。",
     "sample": true
   },
@@ -16,8 +333,15 @@
     "name": "IH炊飯器 5.5合（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古", "内釜のみ", "部品"],
-    "price_range": [8000, 60000],
+    "exclude_words": [
+      "中古",
+      "内釜のみ",
+      "部品"
+    ],
+    "price_range": [
+      8000,
+      60000
+    ],
     "note": "家族2〜4人向けの標準サイズ。",
     "sample": true
   },
@@ -27,8 +351,15 @@
     "name": "ワイヤレスイヤホン ノイズキャンセリング（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古", "ケースのみ", "イヤーピース"],
-    "price_range": [5000, 40000],
+    "exclude_words": [
+      "中古",
+      "ケースのみ",
+      "イヤーピース"
+    ],
+    "price_range": [
+      5000,
+      40000
+    ],
     "note": "通勤やテレビ視聴にも使いやすい人気モデル。",
     "sample": true
   },
@@ -38,8 +369,14 @@
     "name": "モバイルバッテリー 10000mAh（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古", "ケース"],
-    "price_range": [1500, 8000],
+    "exclude_words": [
+      "中古",
+      "ケース"
+    ],
+    "price_range": [
+      1500,
+      8000
+    ],
     "note": "スマホを約2回充電できる容量。",
     "sample": true
   },
@@ -49,8 +386,13 @@
     "name": "衣装ケース 引き出し式 3個セット（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古"],
-    "price_range": [2000, 15000],
+    "exclude_words": [
+      "中古"
+    ],
+    "price_range": [
+      2000,
+      15000
+    ],
     "note": "押し入れやクローゼットに入る定番サイズ。",
     "sample": true
   },
@@ -60,8 +402,14 @@
     "name": "フライパン 26cm IH対応（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["中古", "フタのみ"],
-    "price_range": [1500, 10000],
+    "exclude_words": [
+      "中古",
+      "フタのみ"
+    ],
+    "price_range": [
+      1500,
+      10000
+    ],
     "note": "毎日の料理に使いやすい標準サイズ。",
     "sample": true
   },
@@ -71,8 +419,14 @@
     "name": "液体洗濯洗剤 詰め替え 超特大 6袋（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["お試し", "サンプル"],
-    "price_range": [2000, 10000],
+    "exclude_words": [
+      "お試し",
+      "サンプル"
+    ],
+    "price_range": [
+      2000,
+      10000
+    ],
     "note": "ケース買いで1袋あたりが割安に。",
     "sample": true
   },
@@ -82,8 +436,13 @@
     "name": "トイレットペーパー ダブル 96ロール（サンプル）",
     "keyword": "",
     "jan": "",
-    "exclude_words": ["お試し"],
-    "price_range": [3000, 12000],
+    "exclude_words": [
+      "お試し"
+    ],
+    "price_range": [
+      3000,
+      12000
+    ],
     "note": "長尺タイプで交換の手間が少ない。",
     "sample": true
   }
