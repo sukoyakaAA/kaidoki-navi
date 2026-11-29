@@ -27,4 +27,4 @@ jobs:
           git config user.email "kaidoki-bot@users.noreply.github.com"
           git add data/candidates.json
           git diff --cached --quiet || git commit -m "商品候補を更新"
-          git push
+          git pull --rebase origin main && git push
