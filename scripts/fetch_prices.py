@@ -49,7 +49,10 @@ def acceptable(name: str, price: int, product: dict) -> bool:
     lo, hi = product.get("price_range", [0, 10**9])
     if not (lo <= price <= hi):
         return False
-    return not any(w and w in name for w in product.get("exclude_words", []))
+    if any(w and w in name for w in product.get("exclude_words", [])):
+        return False
+    req = product.get("require_words") or []
+    return not req or any(w in name for w in req)
 
 
 def pick_cheapest(cands: list[dict]) -> dict | None:

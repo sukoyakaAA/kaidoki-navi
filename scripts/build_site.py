@@ -97,11 +97,13 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
         grid += f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="g"/>'
         grid += f'<text x="{L-10}" y="{y+5:.1f}" text-anchor="end" class="ax">{int(round(p,-1)):,}</text>'
     labels = ""
-    for i in sorted({0, n // 2, n}):
+    last = len(pts) - 1
+    for i in sorted({0, last // 2, last}):
         dd = dt.date.fromisoformat(pts[i]["date"])
-        anchor = "start" if i == 0 else ("end" if i == n else "middle")
+        anchor = "start" if i == 0 and last > 0 else ("end" if i == last else "middle")
         labels += f'<text x="{X(i):.1f}" y="{H-14}" text-anchor="{anchor}" class="ax">{dd.month}/{dd.day}</text>'
     imin = prices.index(lo)
+    last_i = len(pts) - 1
     ya = Y(avg)
     return f'''<svg viewBox="0 0 {W} {H}" role="img" aria-label="直近{len(pts)}日の最安値の推移グラフ" class="chart {cls}">
 {grid}
@@ -109,7 +111,7 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
 <polyline points="{line}" class="line"/>
 <text x="{L+8}" y="{ya-8:.1f}" class="avgt">平均 {yen(avg)}</text>
 <circle cx="{X(imin):.1f}" cy="{Y(lo):.1f}" r="6" class="dmin"/>
-<circle cx="{X(n):.1f}" cy="{Y(prices[-1]):.1f}" r="8" class="dcur"/>
+<circle cx="{X(last_i):.1f}" cy="{Y(prices[-1]):.1f}" r="8" class="dcur"/>
 {labels}
 </svg>'''
 
