@@ -20,6 +20,7 @@
 | `scripts/discover.py` | Yahoo!でレビューの多い商品を集めて `data/candidates.json` に保存 |
 | `scripts/build_site.py` | サイトを `site/` に生成 |
 | `scripts/check_data.py` | 価格データの点検 |
+| `static/style.css` + `static/theme-modern.css` | デザイン。`config/site.json` の `theme` で今どき風テーマ（明るい配色・オレンジ〜ピンクの差し色）を重ねている |
 | `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開 |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
@@ -82,6 +83,7 @@
 ## やってはいけないこと
 - Amazon などのページから、API を使わずに価格を集める（スクレイピング）。
 - 架空のレビュー・体験談・ランキングを作る。
+- サイトのデザイン（配色・レイアウト）を、オーナーに相談せずに大きく変える。
 - 判定の基準（`build_site.py` の「今が買い時／お買い得／ふつう／待ちが吉」の閾値）を、オーナーに相談せずに変える。
 - PR表記、プライバシーポリシー、楽天・Yahoo!のクレジット表記を消す。
 - Secrets・リポジトリの公開設定・GitHub Pages の設定を変える。

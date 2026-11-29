@@ -1,0 +1,105 @@
+/* 今どき風テーマ（見本）— style.css の上に重ねて使う
+   明るく軽い背景、大きな角丸、塗りつぶしのバッジ、グラデーションのボタン */
+:root {
+  --bg: #f6f7fb;
+  --paper: #ffffff;
+  --ink: #1d2033;
+  --sub: #5d6275;
+  --line: #e7e9f2;
+  --navy: #2b2f77;
+  --navy-2: #4b4fd1;
+  --navy-soft: #eef0ff;
+  --accent: #ff5a3c; --accent-d: #e0452a;
+  --gold: #ffb020;
+  --radius: 24px;
+  --shadow: 0 2px 6px rgba(43,47,119,.05), 0 12px 32px rgba(43,47,119,.07);
+  --shadow-h: 0 4px 10px rgba(43,47,119,.08), 0 20px 44px rgba(43,47,119,.14);
+}
+body {
+  background:
+    radial-gradient(600px 400px at 0% 0%, #ffe9e3 0%, rgba(255,233,227,0) 70%),
+    radial-gradient(700px 500px at 100% 10%, #e6e9ff 0%, rgba(230,233,255,0) 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+.prbar { background: transparent; }
+
+/* ヘッダー：すりガラス風 */
+header.site { background: rgba(255,255,255,.78); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); box-shadow: 0 1px 0 rgba(43,47,119,.08); }
+.logo-mark { background: linear-gradient(135deg, #ff7a45, #ff3d77); border-radius: 14px; box-shadow: 0 6px 16px rgba(255,61,119,.3); }
+.logo { color: var(--ink); }
+.logo-sub { color: #ff5a3c; }
+.tag { border-left-color: #e7e9f2; }
+nav.cats a { background: #f1f2f8; color: var(--ink); }
+nav.cats a:hover { background: #e6e8f5; }
+nav.cats .ic { color: #ff5a3c; }
+.cats-more { background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.95) 55%); }
+.cats-more span { background: linear-gradient(135deg, #ff7a45, #ff3d77); }
+
+/* ヒーロー：明るいグラデーション＋白いパネル */
+.hero { background: linear-gradient(135deg, #fff1e8 0%, #ffe6ef 45%, #e9ecff 100%); color: var(--ink); border-radius: 32px; }
+.hero::after { background: radial-gradient(circle, rgba(255,90,60,.18), rgba(255,90,60,0) 70%); }
+.hero h1 { background: linear-gradient(90deg, #1d2033 0%, #2b2f77 60%, #ff3d77 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .lead { color: var(--sub); }
+.eyebrow { background: #fff; color: #ff5a3c; font-weight: 700; box-shadow: 0 4px 12px rgba(255,90,60,.12); }
+.hero-facts li { background: rgba(255,255,255,.85); border: 0; color: var(--ink); box-shadow: 0 4px 14px rgba(43,47,119,.08); border-radius: 16px; }
+.hero-facts .ic { color: #ff5a3c; }
+.hero-art svg { filter: drop-shadow(0 18px 32px rgba(43,47,119,.18)); }
+
+/* 見出し：左の棒をやめて、小さな丸ドット */
+h2.sec::before { width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(135deg, #ff7a45, #ff3d77); }
+
+/* バッジ：塗りつぶし */
+.badge { border: 0; color: #fff; padding: 4px 14px; letter-spacing: .02em; }
+.v-best  { background: #12a150; color: #fff; }
+.v-good  { background: #3b6ff5; color: #fff; }
+.v-usual { background: #8a90a2; color: #fff; }
+.v-wait  { background: #f08a24; color: #fff; }
+.v-new   { background: #f4efe1; color: #7a6a3a; }
+
+/* カード */
+.card { border-radius: 26px; }
+.thumb { background: #f4f5fa; border-bottom: 0; margin: 10px 10px 0; border-radius: 18px; }
+.noimg { background: linear-gradient(135deg, #eef0ff, #fff0ea); color: #6b6fe0; }
+.cat { background: var(--navy-soft); color: var(--navy-2); font-weight: 700; border-radius: 999px; }
+.card .price { color: var(--ink); }
+.down { color: #12a150; } .up { color: #e0701c; }
+.spark polyline { stroke: #4b4fd1; }
+.spark circle { fill: #ff3d77; }
+.meter-bar { background: linear-gradient(90deg, #12a150 0%, #8bd36b 35%, #ffd35a 60%, #ff8a3d 100%); }
+.meter-dot { border-color: var(--navy); }
+.prog-bar span { background: linear-gradient(90deg, #ffb020, #ff7a45); }
+
+/* 使いかた・さがす・マーク */
+.steps .num { background: linear-gradient(135deg, #ff7a45, #ff3d77); }
+.steps li, .howto, .panel, .memo, .notice, .doc { border-radius: 26px; }
+.notice { border-left: 0; background: linear-gradient(135deg, #fff8ec, #fff); }
+.search { border-radius: 999px; border-color: transparent; box-shadow: var(--shadow); padding: 0 22px; }
+.search:focus-within { border-color: #ff7a45; }
+.chip { border-color: transparent; background: #fff; box-shadow: 0 2px 8px rgba(43,47,119,.08); }
+.chip[aria-pressed="true"] { background: linear-gradient(135deg, #ff7a45, #ff3d77); border-color: transparent; color: #fff; }
+.gh { border-bottom: 0; }
+.gh .ic { color: #ff5a3c; }
+.cat-icon { background: linear-gradient(135deg, #ff7a45, #ff3d77); border-radius: 22px; }
+
+/* 商品ページ */
+.item-img { border-radius: 28px; }
+.verdict { border: 0; box-shadow: var(--shadow); }
+.verdict.v-best { background: linear-gradient(135deg, #e6f8ee, #fff); color: #12a150; }
+.verdict.v-good { background: linear-gradient(135deg, #e9efff, #fff); color: #3b6ff5; }
+.verdict.v-usual { background: linear-gradient(135deg, #f0f1f5, #fff); color: #5d6275; }
+.verdict.v-wait { background: linear-gradient(135deg, #fff0e2, #fff); color: #e0701c; }
+.verdict.v-new { background: linear-gradient(135deg, #fbf6e8, #fff); color: #7a6a3a; }
+.btn { background: linear-gradient(135deg, #ff7a45, #ff3d77); border-radius: 999px; box-shadow: 0 8px 20px rgba(255,61,119,.28); }
+.btn:hover { background: linear-gradient(135deg, #ff6a35, #ff2d6a); }
+.btn:active { box-shadow: 0 3px 10px rgba(255,61,119,.25); }
+.stats div { background: #f4f5fa; border-radius: 16px; }
+.offer { border: 0; background: #f7f8fc; border-radius: 20px; }
+.offer.top { background: #edf9f2; box-shadow: inset 0 0 0 2px #12a150; }
+.cheapest { background: #12a150; border-radius: 999px; }
+.chart .line { stroke: #4b4fd1; }
+.chart .dcur { fill: #ff3d77; }
+
+/* フッター */
+footer.site { background: #15172e; }
+.flogo .ic { color: #ff7a45; }

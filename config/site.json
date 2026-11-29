@@ -9,5 +9,6 @@
   "rakuten": {
     "endpoint": "https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20220601",
     "referer": "https://sukoyakaaa.github.io/"
-  }
+  },
+  "theme": "modern"
 }

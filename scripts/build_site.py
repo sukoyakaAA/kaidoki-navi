@@ -21,6 +21,7 @@ CATS = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))
 PRODUCTS = json.loads((ROOT / "config/products.json").read_text(encoding="utf-8"))
 WITH_SAMPLES = "--with-samples" in sys.argv
 LOCAL = "--local" in sys.argv
+THEME = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--theme=")), SITE.get("theme", ""))
 BASE = "" if LOCAL else SITE["base_path"]
 JST = dt.timezone(dt.timedelta(hours=9))
 SOURCES = {"rakuten": "楽天市場", "yahoo": "Yahoo!ショッピング"}
@@ -245,6 +246,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
+{f'<link rel="stylesheet" href="{url(f"static/theme-{THEME}.css", depth)}">' if THEME else ""}
 </head>
 <body>
 {sample_bar}
