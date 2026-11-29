@@ -5,7 +5,7 @@
   RAKUTEN_ACCESS_KEY    楽天ウェブサービスのアクセスキー（pk_ で始まる）
   RAKUTEN_AFFILIATE_ID  楽天アフィリエイトID（任意。あれば成果報酬リンクになる）
   YAHOO_CLIENT_ID       Yahoo!デベロッパーネットワークの Client ID
-  VC_AFFILIATE_ID       バリューコマースのアフィリエイトID（任意）
+  VC_SID / VC_PID       バリューコマースのサイトIDとYahoo!ショッピングのプログラムID（任意）
 
 キーが無いショップは自動でスキップする。
 """
@@ -111,6 +111,15 @@ def fetch_rakuten(product: dict) -> dict | None:
     return pick_cheapest(cands)
 
 
+def vc_link(item_url: str) -> str:
+    """バリューコマースのサイトID(sid)とプログラムID(pid)があれば、商品URLを成果報酬つきリンクに包む。"""
+    sid, pid = os.environ.get("VC_SID"), os.environ.get("VC_PID")
+    if not (sid and pid and item_url):
+        return item_url
+    return ("https://ck.jp.ap.valuecommerce.com/servlet/referral?"
+            + urllib.parse.urlencode({"sid": sid, "pid": pid, "vc_url": item_url}))
+
+
 def fetch_yahoo(product: dict) -> dict | None:
     cid = os.environ.get("YAHOO_CLIENT_ID")
     if not cid:
@@ -120,9 +129,6 @@ def fetch_yahoo(product: dict) -> dict | None:
         params["jan_code"] = product["jan"]
     else:
         params["query"] = product["keyword"]
-    if os.environ.get("VC_AFFILIATE_ID"):
-        params["affiliate_type"] = "vc"
-        params["affiliate_id"] = os.environ["VC_AFFILIATE_ID"]
     data = http_get_json(f"{YAHOO_ENDPOINT}?{urllib.parse.urlencode(params)}")
     cands = []
     for it in data.get("hits", []):
@@ -133,7 +139,7 @@ def fetch_yahoo(product: dict) -> dict | None:
                 "price": price,
                 "shop": (it.get("seller") or {}).get("name", ""),
                 "title": name[:120],
-                "url": it.get("url", ""),
+                "url": vc_link(it.get("url", "")),
                 "image": (it.get("image") or {}).get("medium", ""),
                 "free_shipping": (it.get("shipping") or {}).get("code") == 2,
             })

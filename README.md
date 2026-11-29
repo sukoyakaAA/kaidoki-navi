@@ -14,7 +14,7 @@
 1. Settings → Pages → Source を「GitHub Actions」にする
 2. Settings → Secrets and variables → Actions に以下を登録
    - `RAKUTEN_APP_ID` / `RAKUTEN_ACCESS_KEY` / `RAKUTEN_AFFILIATE_ID`
-   - `YAHOO_CLIENT_ID` / `VC_AFFILIATE_ID`（任意）
+   - `YAHOO_CLIENT_ID` / `VC_SID` / `VC_PID`（任意）
 3. 楽天ウェブサービスのアプリ設定で、許可するWebサイトに `https://sukoyakaaa.github.io` を登録
 
 ## ローカル確認
