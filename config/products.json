@@ -2,6 +2,7 @@
   {
     "id": "tiger-jbh-g101",
     "category": "kaden",
+    "sub": "kitchen",
     "name": "タイガー マイコン炊飯器 炊きたて 5.5合 JBH-G101",
     "keyword": "",
     "jan": "4904710418932",
@@ -24,6 +25,7 @@
   {
     "id": "iris-ih-rice-55",
     "category": "kaden",
+    "sub": "kitchen",
     "name": "アイリスオーヤマ 圧力IH炊飯器 銘柄炊き 5.5合",
     "keyword": "",
     "jan": "4967576631099",
@@ -46,6 +48,7 @@
   {
     "id": "sharp-fu-s50",
     "category": "kaden",
+    "sub": "life",
     "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-S50",
     "keyword": "",
     "jan": "4550556111393",
@@ -68,6 +71,7 @@
   {
     "id": "tfal-performa-08",
     "category": "kaden",
+    "sub": "kitchen",
     "name": "ティファール 電気ケトル パフォーマ 0.8L",
     "keyword": "",
     "jan": "3045387296698",
@@ -90,6 +94,7 @@
   {
     "id": "pm0-xrs-d010",
     "category": "kaden",
+    "sub": "life",
     "name": "±0 スタイルスチーマー XRS-D010",
     "keyword": "",
     "jan": "4582241457233",
@@ -112,6 +117,7 @@
   {
     "id": "anker-soundcore2",
     "category": "gadget",
+    "sub": "audio",
     "name": "Anker Soundcore 2 Bluetoothスピーカー",
     "keyword": "",
     "jan": "4571411186158",
@@ -134,6 +140,7 @@
   {
     "id": "apple-20w-usbc",
     "category": "gadget",
+    "sub": "smartphone",
     "name": "Apple 純正 20W USB-C電源アダプタ",
     "keyword": "",
     "jan": "4549995200683",
@@ -156,6 +163,7 @@
   {
     "id": "sanwa-wireless-mouse",
     "category": "gadget",
+    "sub": "pc",
     "name": "サンワサプライ ワイヤレスマウス 5ボタン ブルーLED",
     "keyword": "",
     "jan": "4969887694930",
@@ -178,6 +186,7 @@
   {
     "id": "iris-frypan-set-dia",
     "category": "nichiyo",
+    "sub": "kitchen",
     "name": "アイリスオーヤマ 取っ手が取れるフライパンセット ダイヤモンドコート",
     "keyword": "",
     "jan": "4967576825740",
@@ -200,6 +209,7 @@
   {
     "id": "iris-bc-l-6",
     "category": "nichiyo",
+    "sub": "storage",
     "name": "アイリスオーヤマ 収納ボックス Lサイズ 6個セット BC-L",
     "keyword": "",
     "jan": "4967576203531",
@@ -222,6 +232,7 @@
   {
     "id": "iris-chest-5",
     "category": "nichiyo",
+    "sub": "storage",
     "name": "アイリスオーヤマ チェスト 5段 木天板 幅56cm",
     "keyword": "",
     "jan": "4967576275941",
@@ -244,6 +255,7 @@
   {
     "id": "iris-bottle-500",
     "category": "nichiyo",
+    "sub": "kitchen",
     "name": "アイリスオーヤマ 真空断熱ステンレスボトル 500ml",
     "keyword": "",
     "jan": "4967576697620",
@@ -266,6 +278,7 @@
   {
     "id": "scottie-flower-48",
     "category": "shomo",
+    "sub": "paper",
     "name": "スコッティ フラワーパック 3倍長持ち ダブル 48ロール（6ロール×8パック）",
     "keyword": "",
     "jan": "4901750227203",
@@ -292,6 +305,7 @@
   {
     "id": "kyukyutto-clear-1250",
     "category": "shomo",
+    "sub": "detergent",
     "name": "キュキュット クリア除菌 詰め替え 超特大 1250mL",
     "keyword": "",
     "jan": "4901301418609",
@@ -319,6 +333,7 @@
   {
     "id": "widehaiter-ex-45",
     "category": "shomo",
+    "sub": "detergent",
     "name": "ワイドハイター EXパワー 業務用 4.5L",
     "keyword": "",
     "jan": "4901301509819",
@@ -341,6 +356,7 @@
   {
     "id": "ldc-water-2l-12",
     "category": "shomo",
+    "sub": "drink",
     "name": "LDC 自然の恵み 天然水 2L×12本",
     "keyword": "",
     "jan": "4970111470077",
@@ -363,6 +379,7 @@
   {
     "id": "sample-cleaner",
     "category": "kaden",
+    "sub": "life",
     "name": "コードレススティック掃除機（サンプル）",
     "keyword": "",
     "jan": "",
@@ -382,6 +399,7 @@
   {
     "id": "sample-ricecooker",
     "category": "kaden",
+    "sub": "kitchen",
     "name": "IH炊飯器 5.5合（サンプル）",
     "keyword": "",
     "jan": "",
@@ -400,6 +418,7 @@
   {
     "id": "sample-earphone",
     "category": "gadget",
+    "sub": "audio",
     "name": "ワイヤレスイヤホン ノイズキャンセリング（サンプル）",
     "keyword": "",
     "jan": "",
@@ -418,6 +437,7 @@
   {
     "id": "sample-battery",
     "category": "gadget",
+    "sub": "smartphone",
     "name": "モバイルバッテリー 10000mAh（サンプル）",
     "keyword": "",
     "jan": "",
@@ -435,6 +455,7 @@
   {
     "id": "sample-storage",
     "category": "nichiyo",
+    "sub": "storage",
     "name": "衣装ケース 引き出し式 3個セット（サンプル）",
     "keyword": "",
     "jan": "",
@@ -451,6 +472,7 @@
   {
     "id": "sample-frypan",
     "category": "nichiyo",
+    "sub": "kitchen",
     "name": "フライパン 26cm IH対応（サンプル）",
     "keyword": "",
     "jan": "",
@@ -468,6 +490,7 @@
   {
     "id": "sample-detergent",
     "category": "shomo",
+    "sub": "detergent",
     "name": "液体洗濯洗剤 詰め替え 超特大 6袋（サンプル）",
     "keyword": "",
     "jan": "",
@@ -485,6 +508,7 @@
   {
     "id": "sample-tissue",
     "category": "shomo",
+    "sub": "paper",
     "name": "トイレットペーパー ダブル 96ロール（サンプル）",
     "keyword": "",
     "jan": "",

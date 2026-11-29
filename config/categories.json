@@ -1,6 +1,70 @@
 [
-  {"id": "kaden", "name": "家電", "icon": "🏠", "description": "掃除機・炊飯器・電子レンジなど、毎日の暮らしを支える家電"},
-  {"id": "nichiyo", "name": "日用品", "icon": "🧺", "description": "収納用品・キッチン用品など、長く使う暮らしの道具"},
-  {"id": "shomo", "name": "消耗品", "icon": "🧴", "description": "洗剤・トイレットペーパー・飲料など、まとめ買いしたいもの"},
-  {"id": "gadget", "name": "ガジェット", "icon": "🎧", "description": "イヤホン・充電器・スマートウォッチなどの小物家電"}
+  {
+    "id": "kaden",
+    "name": "家電",
+    "description": "掃除機・炊飯器・電子レンジなど、毎日の暮らしを支える家電",
+    "subcategories": [
+      {
+        "id": "kitchen",
+        "name": "キッチン家電"
+      },
+      {
+        "id": "life",
+        "name": "生活家電"
+      }
+    ]
+  },
+  {
+    "id": "nichiyo",
+    "name": "日用品",
+    "description": "収納用品・キッチン用品など、長く使う暮らしの道具",
+    "subcategories": [
+      {
+        "id": "kitchen",
+        "name": "キッチン用品"
+      },
+      {
+        "id": "storage",
+        "name": "収納"
+      }
+    ]
+  },
+  {
+    "id": "shomo",
+    "name": "消耗品",
+    "description": "洗剤・トイレットペーパー・飲料など、まとめ買いしたいもの",
+    "subcategories": [
+      {
+        "id": "detergent",
+        "name": "洗剤"
+      },
+      {
+        "id": "paper",
+        "name": "紙製品"
+      },
+      {
+        "id": "drink",
+        "name": "飲料"
+      }
+    ]
+  },
+  {
+    "id": "gadget",
+    "name": "ガジェット",
+    "description": "イヤホン・充電器・スマートウォッチなどの小物家電",
+    "subcategories": [
+      {
+        "id": "smartphone",
+        "name": "スマホまわり"
+      },
+      {
+        "id": "audio",
+        "name": "オーディオ"
+      },
+      {
+        "id": "pc",
+        "name": "パソコンまわり"
+      }
+    ]
+  }
 ]

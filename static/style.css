@@ -156,6 +156,14 @@ h1.pt { font-size: 1.6rem; line-height: 1.45; margin: 0 0 14px; }
 .chip:hover { border-color: var(--navy-2); }
 .chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
 
+/* ---------- グループ見出し ---------- */
+.group + .group { margin-top: 34px; }
+.gh { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--line); }
+.gh .ic { color: var(--navy-2); width: 1.4em; height: 1.4em; }
+.gh a { margin-left: auto; font-size: .88rem; font-weight: 700; text-decoration: none; }
+.subsec { margin: 28px 0 40px; }
+.cnt { font-size: .85rem; font-weight: 700; color: var(--sub); background: #ece8de; padding: 2px 10px; border-radius: 999px; }
+
 /* ---------- マークの見かた ---------- */
 .howto { background: var(--paper); border-radius: var(--radius); padding: 26px 30px; box-shadow: var(--shadow); }
 .legend { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 10px 24px; }

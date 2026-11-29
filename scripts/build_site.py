@@ -25,6 +25,17 @@ BASE = "" if LOCAL else SITE["base_path"]
 JST = dt.timezone(dt.timedelta(hours=9))
 SOURCES = {"rakuten": "楽天市場", "yahoo": "Yahoo!ショッピング"}
 CATNAME = {c["id"]: c["name"] for c in CATS}
+SUBNAME = {(c["id"], sc["id"]): sc["name"] for c in CATS for sc in c.get("subcategories", [])}
+CAT_ORDER = [c["id"] for c in CATS]
+
+
+def subname(p: dict) -> str:
+    return SUBNAME.get((p["category"], p.get("sub", "")), CATNAME[p["category"]])
+
+
+def sub_order(p: dict) -> int:
+    subs = [sc["id"] for c in CATS if c["id"] == p["category"] for sc in c.get("subcategories", [])]
+    return subs.index(p["sub"]) if p.get("sub") in subs else len(subs)
 e = html.escape
 
 
@@ -205,7 +216,7 @@ def card(p: dict, a: dict, depth: int) -> str:
     return f'''<a class="card" href="{url(f"item/{p['id']}.html", depth)}" data-cat="{p["category"]}" data-name="{e(p["name"])}">
   {thumb(p, a)}
   <div class="card-body">
-    <div class="card-top">{badge(a["verdict"])}<span class="cat">{e(CATNAME[p["category"]])}</span></div>
+    <div class="card-top">{badge(a["verdict"])}<span class="cat">{e(subname(p))}</span></div>
     <h3>{e(p["name"])}</h3>
     <p class="price"><small>最安</small>{yen(a["current"]["price"])}</p>
     <p class="diff">{diff_text(a)}</p>
@@ -311,6 +322,9 @@ FILTER_JS = '''<script>
       var ok=(cat==='all'||c.dataset.cat===cat)&&(!t||c.dataset.name.indexOf(t)>=0);
       c.hidden=!ok; if(ok)n++;
     });
+    document.querySelectorAll('#all .group').forEach(function(g){
+      g.hidden=!g.querySelector('.card:not([hidden])');
+    });
     none.hidden=n>0;
   }
   q.addEventListener('input',apply);
@@ -363,7 +377,13 @@ def build():
 
     chips = '<button class="chip" data-cat="all" aria-pressed="true">すべて</button>' + "".join(
         f'<button class="chip" data-cat="{c["id"]}" aria-pressed="false">{icon(c["id"])}{e(c["name"])}</button>' for c in CATS)
-    all_cards = "".join(card(p, a, 0) for p, a in sorted(items, key=lambda pa: ([c["id"] for c in CATS].index(pa[0]["category"]), rank(pa))))
+    groups = ""
+    for c in CATS:
+        mine = sorted([pa for pa in items if pa[0]["category"] == c["id"]], key=lambda pa: (sub_order(pa[0]), rank(pa)))
+        if mine:
+            groups += (f'<div class="group" data-cat="{c["id"]}"><h3 class="gh">{icon(c["id"])}{e(c["name"])}'
+                       f'<a href="{url(f"category/{c["id"]}.html", 0)}">{e(c["name"])}をもっと見る ›</a></h3>'
+                       f'<div class="cards">{"".join(card(p, a, 0) for p, a in mine)}</div></div>')
     legend = "".join(f'<li>{badge(k)}<span>{e(v[1])}</span></li>' for k, v in VERDICTS.items())
     body = f'''
 <section class="hero">
@@ -409,7 +429,7 @@ def build():
     <label class="search">{icon("search")}<input id="q" type="search" placeholder="商品名でさがす（例：炊飯器）" aria-label="商品名でさがす"></label>
     <div class="chips" role="group" aria-label="カテゴリで絞り込む">{chips}</div>
   </div>
-  <div class="cards" id="all">{all_cards}</div>
+  <div id="all">{groups}</div>
   <p id="none" class="notice-s" hidden>条件に合う商品が見つかりませんでした。</p>
 </section>
 <section class="howto">
@@ -421,13 +441,20 @@ def build():
 
     # ---- カテゴリ
     for c in CATS:
-        mine = sorted([pa for pa in items if pa[0]["category"] == c["id"]], key=rank)
-        cards = (f'<div class="cards">{"".join(card(p, a, 1) for p, a in mine)}</div>' if mine
-                 else '<div class="notice">{0}<div><strong>このカテゴリの商品は準備中です</strong></div></div>'.format(icon("clock")))
+        mine = [pa for pa in items if pa[0]["category"] == c["id"]]
+        cards = ""
+        for sc in c.get("subcategories", []) + [{"id": None, "name": "その他"}]:
+            sub_items = sorted([pa for pa in mine if (pa[0].get("sub") == sc["id"]) or
+                                (sc["id"] is None and pa[0].get("sub") not in [x["id"] for x in c.get("subcategories", [])])], key=rank)
+            if sub_items:
+                cards += (f'<section class="subsec"><h2 class="sec">{e(sc["name"])}<span class="cnt">{len(sub_items)}商品</span></h2>'
+                          f'<div class="cards">{"".join(card(p, a, 1) for p, a in sub_items)}</div></section>')
+        if not cards:
+            cards = '<div class="notice">{0}<div><strong>このカテゴリの商品は準備中です</strong></div></div>'.format(icon("clock"))
         body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › {e(c["name"])}</nav>
 <div class="cat-head">
   <span class="cat-icon">{icon(c["id"])}</span>
-  <div><h1 class="pt">{e(c["name"])}の買い時</h1><p class="lead">{e(c["description"])}。安くなっている順に並べています。</p></div>
+  <div><h1 class="pt">{e(c["name"])}の買い時</h1><p class="lead">{e(c["description"])}。種類ごとに、安くなっている順に並べています。</p></div>
 </div>
 {cards}'''
         (OUT / "category" / f'{c["id"]}.html').write_text(
@@ -464,7 +491,7 @@ def build():
   <p class="cap"><span class="k kc"></span>今日の値段　<span class="k km"></span>90日でいちばん安かった日　<span class="k ka"></span>平均</p>
 </section>'''
         meter_html = "" if a["verdict"] == "new" else meter(a, big=True)
-        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(CATNAME[p["category"]])}</a> › 商品</nav>
+        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(CATNAME[p["category"]])}</a> › {e(subname(p))}</nav>
 <div class="item-top">
   {thumb(p, a, "item-img")}
   <div class="item-main">
