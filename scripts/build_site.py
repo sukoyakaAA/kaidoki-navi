@@ -265,15 +265,12 @@ def build():
   <a class="btn" href="{e(o["url"])}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る</a>
 </li>'''
         v_label, v_desc = VERDICTS[a["verdict"]]
-        d = dt.date.fromisoformat(a["updated"])
-        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(catname[p["category"]])}</a> › 商品</nav>
-<h1 class="pt">{e(p["name"])}</h1>
-<section class="verdict v-{a["verdict"]}">
-  <p class="vl">{v_label}</p>
-  <p class="vd">{e(v_desc)}</p>
-  <p class="vp">今日の最安値 <strong>{yen(cur["price"])}</strong></p>
-</section>
-<section class="stats">
+        if a["verdict"] == "new":
+            first = dt.date.fromisoformat(a["days"][0]["date"])
+            history_html = (f'<section class="memo"><h2 class="sec">値段の記録について</h2><p>{first.month}月{first.day}日から値段の記録を始めました'
+                            f'（現在{len(a["days"])}日分）。{SITE["min_days_for_verdict"]}日分たまると、買い時の判定と値段の動きのグラフを表示します。</p></section>')
+        else:
+            history_html = f'''<section class="stats">
   <div><span>90日の最安値</span><strong>{yen(a["min"])}</strong></div>
   <div><span>90日の平均</span><strong>{yen(a["avg"])}</strong></div>
   <div><span>90日の最高値</span><strong>{yen(a["max"])}</strong></div>
@@ -283,6 +280,16 @@ def build():
   {chart_svg(a["days"], a["avg"])}{chart_svg(a["days"], a["avg"], 420, 320, "narrow")}
   <p class="cap"><span class="k kc"></span>今日の値段　<span class="k km"></span>90日でいちばん安かった日　<span class="k ka"></span>平均</p>
 </section>
+'''
+        d = dt.date.fromisoformat(a["updated"])
+        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(catname[p["category"]])}</a> › 商品</nav>
+<h1 class="pt">{e(p["name"])}</h1>
+<section class="verdict v-{a["verdict"]}">
+  <p class="vl">{v_label}</p>
+  <p class="vd">{e(v_desc)}</p>
+  <p class="vp">今日の最安値 <strong>{yen(cur["price"])}</strong></p>
+</section>
+{history_html}
 <section>
   <h2 class="sec">ショップごとの値段</h2>
   <ul class="offers">{rows}</ul>
