@@ -246,7 +246,12 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
     </a>
     <p class="tag">{e(SITE['tagline'])}</p>
   </div>
-  <nav class="cats" aria-label="カテゴリ"><div class="wrap">{nav}</div></nav>
+  <nav class="cats" aria-label="カテゴリ">
+    <div class="cats-in">
+      <div class="wrap cats-scroll" id="cats">{nav}</div>
+      <button class="cats-more" id="cats-more" type="button" aria-label="ほかのカテゴリを見る" hidden><span>›</span></button>
+    </div>
+  </nav>
 </header>
 <main class="wrap">
 {body}
@@ -279,9 +284,21 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
     <p class="copy">© {year} {e(SITE['name'])}</p>
   </div>
 </footer>
+{NAV_JS}
 {script}
 </body>
 </html>'''
+
+
+NAV_JS = '''<script>
+(function(){
+  var el=document.getElementById('cats'), btn=document.getElementById('cats-more');
+  function upd(){ btn.hidden = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4; }
+  el.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); upd();
+  btn.addEventListener('click', function(){ el.scrollBy({left: el.clientWidth * 0.7, behavior: 'smooth'}); });
+})();
+</script>
+'''
 
 
 FILTER_JS = '''<script>
