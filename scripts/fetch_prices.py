@@ -124,11 +124,19 @@ def fetch_yahoo(product: dict) -> dict | None:
     cid = os.environ.get("YAHOO_CLIENT_ID")
     if not cid:
         return None
-    params = {"appid": cid, "results": 30, "sort": "+price", "in_stock": "true"}
+    r = None
     if product.get("jan"):
-        params["jan_code"] = product["jan"]
-    else:
-        params["query"] = product["keyword"]
+        r = _yahoo_search(cid, product, {"jan_code": product["jan"]})
+    if r is None and product.get("keyword"):
+        # JANで見つからない日は、keyword で探し直す（別商品を拾わないよう require_words / price_range と併用する）
+        if product.get("jan"):
+            time.sleep(1.1)
+        r = _yahoo_search(cid, product, {"query": product["keyword"]})
+    return r
+
+
+def _yahoo_search(cid: str, product: dict, extra: dict) -> dict | None:
+    params = {"appid": cid, "results": 30, "sort": "+price", "in_stock": "true", **extra}
     data = http_get_json(f"{YAHOO_ENDPOINT}?{urllib.parse.urlencode(params)}")
     cands = []
     for it in data.get("hits", []):
