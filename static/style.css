@@ -36,7 +36,8 @@ img { max-width: 100%; display: block; }
 
 /* ---------- 帯・ヘッダー ---------- */
 .samplebar { background: #fff3b0; color: #5a4a00; text-align: center; font-weight: 700; padding: 8px 12px; font-size: .9rem; }
-.prbar { background: #ebe6da; color: var(--sub); font-size: .78rem; text-align: center; padding: 6px 12px; line-height: 1.5; }
+.prbar { background: #f1ede4; color: #6b717a; font-size: .7rem; text-align: center; padding: 4px 12px; line-height: 1.5; }
+.prbar .pr { display: inline-block; font-weight: 700; font-size: .65rem; letter-spacing: .05em; color: #6b717a; border: 1px solid #b9bcc1; border-radius: 4px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
 header.site { background: var(--paper); box-shadow: 0 1px 0 var(--line); position: sticky; top: 0; z-index: 10; }
 .head { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 10px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }

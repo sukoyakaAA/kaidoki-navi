@@ -248,7 +248,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 </head>
 <body>
 {sample_bar}
-<div class="prbar">当サイトはアフィリエイト広告（PR）を利用しています。リンク先での購入により当サイトに収益が発生することがあります。</div>
+<div class="prbar"><span class="pr">PR</span>当サイトはアフィリエイト広告を利用しています。リンクからお買い物をしても、お支払い金額は変わりません。</div>
 <header class="site">
   <div class="wrap head">
     <a class="logo" href="{url('index.html', depth)}">
