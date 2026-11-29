@@ -24,11 +24,17 @@ LOCAL = "--local" in sys.argv
 BASE = "" if LOCAL else SITE["base_path"]
 JST = dt.timezone(dt.timedelta(hours=9))
 SOURCES = {"rakuten": "楽天市場", "yahoo": "Yahoo!ショッピング"}
+CATNAME = {c["id"]: c["name"] for c in CATS}
 e = html.escape
 
 
 def yen(n: float) -> str:
     return f"{int(round(n)):,}円"
+
+
+def jdate(s: str) -> str:
+    d = dt.date.fromisoformat(s)
+    return f"{d.year}年{d.month}月{d.day}日"
 
 
 def url(path: str, depth: int) -> str:
@@ -38,14 +44,35 @@ def url(path: str, depth: int) -> str:
     return f"{BASE}/{path}"
 
 
+# ---------- アイコン（線画SVG。端末によって見た目が変わらない） ----------
+
+ICON_PATHS = {
+    "kaden":   '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 9h14"/><path d="M8 6h2"/><circle cx="12" cy="15" r="3"/>',
+    "gadget":  '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/>',
+    "nichiyo": '<path d="M3 10h18l-2 10H5z"/><path d="M8 10l4-6 4 6"/>',
+    "shomo":   '<path d="M9 3h6v3H9z"/><path d="M8 6h8l1 4v10a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V10z"/><path d="M7 13h10"/>',
+    "tag":     '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/>',
+    "chart":   '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>',
+    "clock":   '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    "shop":    '<path d="M4 9l1-5h14l1 5"/><path d="M4 9h16v11H4z"/><path d="M9 20v-6h6v6"/>',
+    "search":  '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    "check":   '<path d="M5 12l5 5 9-10"/>',
+}
+
+
+def icon(name: str, cls: str = "ic") -> str:
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON_PATHS[name]}</svg>')
+
+
 # ---------- 判定 ----------
 
 VERDICTS = {
-    "best":  ("今が買い時", "ここ90日でいちばん安い水準です"),
-    "good":  ("お買い得",   "いつもより安くなっています"),
-    "usual": ("ふつう",     "いつもと同じくらいの値段です"),
-    "wait":  ("待ちが吉",   "いつもより高め。値下がりを待つのがおすすめです"),
-    "new":   ("データ収集中", "値段の記録を始めたばかりです"),
+    "best":  ("今が買い時",   "ここ90日でいちばん安い水準です"),
+    "good":  ("お買い得",     "いつもより安くなっています"),
+    "usual": ("ふつう",       "いつもと同じくらいの値段です"),
+    "wait":  ("待ちが吉",     "いつもより高め。値下がりを待つのがおすすめです"),
+    "new":   ("記録中",       "値段の記録を始めたばかりです"),
 }
 
 
@@ -54,7 +81,7 @@ def analyze(hist: list[dict]) -> dict | None:
     for h in hist:
         offers = [(s, h[s]) for s in SOURCES if s in h]
         if offers:
-            src, best = min(offers, key=lambda x: x[1]["price"])
+            _, best = min(offers, key=lambda x: x[1]["price"])
             days.append({"date": h["date"], "price": best["price"], "offers": dict(offers)})
     if not days:
         return None
@@ -72,11 +99,37 @@ def analyze(hist: list[dict]) -> dict | None:
         v = "wait"
     else:
         v = "usual"
+    image = next((o.get("image") for o in cur["offers"].values() if o.get("image")), "")
     return {"days": days, "current": cur, "min": lo, "max": hi, "avg": avg,
-            "diff": cur["price"] - avg, "verdict": v, "updated": cur["date"]}
+            "diff": cur["price"] - avg, "verdict": v, "updated": cur["date"], "image": image,
+            "shops": len(cur["offers"])}
 
 
-# ---------- グラフ（SVG） ----------
+# ---------- 図（SVG） ----------
+
+def sparkline(days: list[dict]) -> str:
+    pts = [d["price"] for d in days[-60:]]
+    if len(pts) < 2:
+        return ""
+    W, H = 120, 36
+    lo, hi = min(pts), max(pts)
+    rng = (hi - lo) or 1
+    xy = [(W * i / (len(pts) - 1), 4 + (H - 8) * (1 - (p - lo) / rng)) for i, p in enumerate(pts)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
+    lx, ly = xy[-1]
+    return (f'<svg class="spark" viewBox="0 0 {W} {H}" aria-hidden="true"><polyline points="{line}"/>'
+            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="3.5"/></svg>')
+
+
+def meter(a: dict, big: bool = False) -> str:
+    """90日の最安値〜最高値の中で、今日の値段がどのあたりかを示すバー。"""
+    lo, hi, cur = a["min"], a["max"], a["current"]["price"]
+    pos = 50 if hi == lo else max(0, min(100, (cur - lo) / (hi - lo) * 100))
+    labels = (f'<div class="meter-lb"><span>安い {yen(lo)}</span><span>高い {yen(hi)}</span></div>' if big
+              else '<div class="meter-lb"><span>安い</span><span>高い</span></div>')
+    return (f'<div class="meter{" big" if big else ""}" role="img" aria-label="90日の値段の幅の中で、今日は安い方から{int(pos)}%の位置">'
+            f'<div class="meter-bar"><span class="meter-dot" style="left:{pos:.0f}%"></span></div>{labels}</div>')
+
 
 def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str = "wide") -> str:
     pts = days[-90:]
@@ -89,7 +142,8 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
     X = lambda i: L + (W - L - R) * i / n
     Y = lambda p: T + (H - T - B) * (1 - (p - ymin) / (ymax - ymin))
     line = " ".join(f"{X(i):.1f},{Y(d['price']):.1f}" for i, d in enumerate(pts))
-    area = f"{X(0):.1f},{H-B} {line} {X(n):.1f},{H-B}"
+    last = len(pts) - 1
+    area = f"{X(0):.1f},{H-B} {line} {X(last):.1f},{H-B}"
     grid = ""
     for k in range(4):
         p = ymin + (ymax - ymin) * k / 3
@@ -97,34 +151,77 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
         grid += f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="g"/>'
         grid += f'<text x="{L-10}" y="{y+5:.1f}" text-anchor="end" class="ax">{int(round(p,-1)):,}</text>'
     labels = ""
-    last = len(pts) - 1
     for i in sorted({0, last // 2, last}):
         dd = dt.date.fromisoformat(pts[i]["date"])
         anchor = "start" if i == 0 and last > 0 else ("end" if i == last else "middle")
         labels += f'<text x="{X(i):.1f}" y="{H-14}" text-anchor="{anchor}" class="ax">{dd.month}/{dd.day}</text>'
     imin = prices.index(lo)
-    last_i = len(pts) - 1
     ya = Y(avg)
     return f'''<svg viewBox="0 0 {W} {H}" role="img" aria-label="直近{len(pts)}日の最安値の推移グラフ" class="chart {cls}">
+<defs><linearGradient id="ga-{cls}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c4f7c" stop-opacity=".22"/><stop offset="1" stop-color="#2c4f7c" stop-opacity="0"/></linearGradient></defs>
 {grid}
-<line x1="{L}" x2="{W-R}" y1="{ya:.1f}" y2="{ya:.1f}" class="avg"/><polygon points="{area}" class="area"/>
+<line x1="{L}" x2="{W-R}" y1="{ya:.1f}" y2="{ya:.1f}" class="avg"/>
+<polygon points="{area}" fill="url(#ga-{cls})"/>
 <polyline points="{line}" class="line"/>
 <text x="{L+8}" y="{ya-8:.1f}" class="avgt">平均 {yen(avg)}</text>
 <circle cx="{X(imin):.1f}" cy="{Y(lo):.1f}" r="6" class="dmin"/>
-<circle cx="{X(last_i):.1f}" cy="{Y(prices[-1]):.1f}" r="8" class="dcur"/>
+<circle cx="{X(last):.1f}" cy="{Y(prices[-1]):.1f}" r="8" class="dcur"/>
 {labels}
 </svg>'''
 
 
-# ---------- 共通レイアウト ----------
+# ---------- 共通部品 ----------
 
-def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "") -> str:
+def badge(v: str) -> str:
+    return f'<span class="badge v-{v}">{VERDICTS[v][0]}</span>'
+
+
+def thumb(p: dict, a: dict, cls: str = "thumb") -> str:
+    if a.get("image"):
+        return (f'<div class="{cls}"><img src="{e(a["image"])}" alt="{e(p["name"])}" loading="lazy" '
+                f'referrerpolicy="no-referrer" width="300" height="300"></div>')
+    return f'<div class="{cls} noimg">{icon(p["category"], "ph")}</div>'
+
+
+def diff_text(a: dict) -> str:
+    if a["verdict"] == "new":
+        return '<span class="muted">毎朝の値段を記録しています</span>'
+    d = a["diff"]
+    if d < -1:
+        return f'<span class="down">平均より {yen(-d)} 安い</span>'
+    if d > 1:
+        return f'<span class="up">平均より {yen(d)} 高い</span>'
+    return '<span class="muted">平均と同じくらい</span>'
+
+
+def card(p: dict, a: dict, depth: int) -> str:
+    if a["verdict"] == "new":
+        need = SITE["min_days_for_verdict"]
+        got = min(len(a["days"]), need)
+        extra = (f'<div class="prog" role="img" aria-label="判定まで{need}日中{got}日"><div class="prog-bar"><span style="width:{got / need * 100:.0f}%"></span></div>'
+                 f'<div class="meter-lb"><span>判定まで あと{need - got}日</span><span>{got}/{need}日</span></div></div>')
+    else:
+        extra = f'{sparkline(a["days"])}{meter(a)}'
+    return f'''<a class="card" href="{url(f"item/{p['id']}.html", depth)}" data-cat="{p["category"]}" data-name="{e(p["name"])}">
+  {thumb(p, a)}
+  <div class="card-body">
+    <div class="card-top">{badge(a["verdict"])}<span class="cat">{e(CATNAME[p["category"]])}</span></div>
+    <h3>{e(p["name"])}</h3>
+    <p class="price"><small>最安</small>{yen(a["current"]["price"])}</p>
+    <p class="diff">{diff_text(a)}</p>
+    {extra}
+  </div>
+</a>'''
+
+
+def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "", script: str = "") -> str:
     full = f"{title}｜{SITE['name']}" if title else f"{SITE['name']}｜{SITE['tagline']}"
-    nav = "".join(f'<a href="{url(f"category/{c["id"]}.html", depth)}">{e(c["name"])}</a>' for c in CATS)
-    sample_bar = ('<div class="samplebar">これはデザイン確認用の見本です。表示している商品と価格はすべて架空のものです。</div>'
+    nav = "".join(f'<a href="{url(f"category/{c["id"]}.html", depth)}">{icon(c["id"])}<span>{e(c["name"])}</span></a>' for c in CATS)
+    sample_bar = ('<div class="samplebar">これはデザイン確認用の見本です。サンプルと書かれた商品と価格は架空のものです。</div>'
                   if WITH_SAMPLES else "")
-    canon = f'<link rel="canonical" href="{SITE["base_url"]}/{canonical}">' if canonical is not None and not LOCAL else ""
+    canon = f'<link rel="canonical" href="{SITE["base_url"]}/{canonical}">' if not LOCAL else ""
     year = dt.datetime.now(JST).year
+    foot_cats = "".join(f'<li><a href="{url(f"category/{c["id"]}.html", depth)}">{e(c["name"])}の買い時</a></li>' for c in CATS)
     return f'''<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -133,6 +230,9 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "")
 <title>{e(full)}</title>
 <meta name="description" content="{e(desc or SITE['description'])}">
 {canon}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
 </head>
 <body>
@@ -140,18 +240,36 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "")
 <div class="prbar">当サイトはアフィリエイト広告（PR）を利用しています。リンク先での購入により当サイトに収益が発生することがあります。</div>
 <header class="site">
   <div class="wrap head">
-    <a class="logo" href="{url('index.html', depth)}"><span class="logo-sub">暮らしの</span>買い時ナビ</a>
+    <a class="logo" href="{url('index.html', depth)}">
+      <span class="logo-mark">{icon("tag")}</span>
+      <span class="logo-text"><span class="logo-sub">暮らしの</span>買い時ナビ</span>
+    </a>
     <p class="tag">{e(SITE['tagline'])}</p>
   </div>
-  <nav class="cats"><div class="wrap">{nav}</div></nav>
+  <nav class="cats" aria-label="カテゴリ"><div class="wrap">{nav}</div></nav>
 </header>
 <main class="wrap">
 {body}
 </main>
 <footer class="site">
-  <div class="wrap">
-    <p class="flinks"><a href="{url('about.html', depth)}">このサイトについて</a><a href="{url('policy.html', depth)}">プライバシーポリシー・免責事項</a></p>
-    <p class="note">価格は毎日1回、各ショップの公開情報から取得しています。表示価格は取得時点のもので、送料・ポイントは含みません。ご購入の際は必ずショップのページで最新の価格をご確認ください。</p>
+  <div class="wrap fgrid">
+    <div>
+      <p class="flogo">{icon("tag")} 暮らしの買い時ナビ</p>
+      <p class="note">価格は毎日1回、各ショップの公開情報から取得しています。表示価格は取得時点のもので、送料・ポイントは含みません。ご購入の際は必ずショップのページで最新の価格をご確認ください。</p>
+    </div>
+    <div>
+      <p class="fh">カテゴリ</p>
+      <ul class="flist">{foot_cats}</ul>
+    </div>
+    <div>
+      <p class="fh">サイトについて</p>
+      <ul class="flist">
+        <li><a href="{url('about.html', depth)}">このサイトについて</a></li>
+        <li><a href="{url('policy.html', depth)}">プライバシーポリシー・免責事項</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fbottom">
     <p class="credit">
       <!-- Rakuten Web Service Center CREDIT -->
       <a href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener">Supported by Rakuten Developers</a>
@@ -161,27 +279,30 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "")
     <p class="copy">© {year} {e(SITE['name'])}</p>
   </div>
 </footer>
+{script}
 </body>
 </html>'''
 
 
-def badge(v: str) -> str:
-    return f'<span class="badge v-{v}">{VERDICTS[v][0]}</span>'
-
-
-def card(p: dict, a: dict, depth: int) -> str:
-    diff = a["diff"]
-    diff_txt = (f'<span class="down">平均より {yen(-diff)} 安い</span>' if diff < -1
-                else f'<span class="up">平均より {yen(diff)} 高い</span>' if diff > 1 else "平均と同じくらい")
-    if a["verdict"] == "new":
-        diff_txt = "記録を始めたばかりです"
-    return f'''<a class="card" href="{url(f"item/{p['id']}.html", depth)}">
-  {badge(a["verdict"])}
-  <h3>{e(p["name"])}</h3>
-  <p class="price">{yen(a["current"]["price"])}<small>〜</small></p>
-  <p class="diff">{diff_txt}</p>
-  <p class="more">値段の動きを見る ›</p>
-</a>'''
+FILTER_JS = '''<script>
+(function(){
+  var q=document.getElementById('q'), chips=document.querySelectorAll('.chip'), cards=document.querySelectorAll('#all .card'),
+      none=document.getElementById('none'), cat='all';
+  function apply(){
+    var t=(q.value||'').trim(), n=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.dataset.cat===cat)&&(!t||c.dataset.name.indexOf(t)>=0);
+      c.hidden=!ok; if(ok)n++;
+    });
+    none.hidden=n>0;
+  }
+  q.addEventListener('input',apply);
+  chips.forEach(function(b){b.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true'); cat=b.dataset.cat; apply();
+  })});
+})();
+</script>'''
 
 
 # ---------- 各ページ ----------
@@ -205,95 +326,146 @@ def build():
             items.append((p, a))
     order = {"best": 0, "good": 1, "usual": 2, "new": 3, "wait": 4}
     rank = lambda pa: (order[pa[1]["verdict"]], pa[1]["diff"] / pa[1]["avg"])
-
-    # トップ
-    deals = sorted([pa for pa in items if pa[1]["verdict"] in ("best", "good")], key=rank)[:8]
-    deals_html = ("".join(card(p, a, 0) for p, a in deals) if deals
-                  else '<p class="empty">今日は目立って安い商品はありませんでした。明日また更新します。</p>' if items
-                  else '<p class="empty">ただいま値段の記録を準備しています。もうしばらくお待ちください。</p>')
-    cat_tiles = "".join(
-        f'<a class="tile" href="{url(f"category/{c["id"]}.html", 0)}"><span class="ic">{c["icon"]}</span>'
-        f'<strong>{e(c["name"])}</strong><span>{e(c["description"])}</span></a>' for c in CATS)
     updated = max((a["updated"] for _, a in items), default="")
-    upd = dt.date.fromisoformat(updated) if updated else None
-    upd_txt = f"{upd.year}年{upd.month}月{upd.day}日" if upd else "—"
-    legend = "".join(f'<li>{badge(k)}<span>{e(v[1])}</span></li>' for k, v in VERDICTS.items() if k != "new")
+
+    # ---- トップ
+    deals = sorted([pa for pa in items if pa[1]["verdict"] in ("best", "good")], key=rank)[:6]
+    n_items = len(items)
+    n_days = max((len(a["days"]) for _, a in items), default=0)
+    if deals:
+        deals_html = f'<div class="cards">{"".join(card(p, a, 0) for p, a in deals)}</div>'
+    elif items and all(a["verdict"] == "new" for _, a in items):
+        remain = max(SITE["min_days_for_verdict"] - n_days, 0)
+        deals_html = (f'<div class="notice">{icon("clock")}<div><strong>ただいま値段を記録中です</strong>'
+                      f'<p>毎朝の記録が{SITE["min_days_for_verdict"]}日分たまると、「今が買い時」の判定が始まります（あと{remain}日ほど）。'
+                      f'それまでは、下の一覧で今日の最安値をご覧いただけます。</p></div></div>')
+    elif items:
+        deals_html = '<div class="notice">{0}<div><strong>今日は目立って安い商品はありませんでした</strong><p>明日の朝また更新します。</p></div></div>'.format(icon("clock"))
+    else:
+        deals_html = '<div class="notice">{0}<div><strong>ただいま準備中です</strong><p>もうしばらくお待ちください。</p></div></div>'.format(icon("clock"))
+
+    chips = '<button class="chip" data-cat="all" aria-pressed="true">すべて</button>' + "".join(
+        f'<button class="chip" data-cat="{c["id"]}" aria-pressed="false">{icon(c["id"])}{e(c["name"])}</button>' for c in CATS)
+    all_cards = "".join(card(p, a, 0) for p, a in sorted(items, key=lambda pa: ([c["id"] for c in CATS].index(pa[0]["category"]), rank(pa))))
+    legend = "".join(f'<li>{badge(k)}<span>{e(v[1])}</span></li>' for k, v in VERDICTS.items())
     body = f'''
 <section class="hero">
-  <h1>その値段、本当に安い？<br>買う前にひと目でわかります。</h1>
-  <p>家電から日用品まで、毎日の値段を記録して<br class="pc">「今が買い時かどうか」をお知らせします。</p>
-  <p class="upd">最終更新：{upd_txt}</p>
+  <div class="hero-text">
+    <p class="eyebrow">{icon("check")}家電・日用品の値段を毎朝チェック</p>
+    <h1>その値段、<br>本当に安い？</h1>
+    <p class="lead">家電から日用品まで、毎日の値段を記録して<br class="pc">「今が買い時かどうか」をひと目でお知らせします。</p>
+    <ul class="hero-facts">
+      <li>{icon("tag")}<span><strong>{n_items}</strong>商品を記録中</span></li>
+      <li>{icon("shop")}<span><strong>{len(SOURCES)}</strong>ショップを比較</span></li>
+      <li>{icon("clock")}<span><strong>毎朝</strong>自動で更新</span></li>
+    </ul>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 320 220">
+      <rect x="8" y="8" width="304" height="204" rx="18" fill="#fff" opacity=".96"/>
+      <text x="30" y="44" class="ha-t">値段の動き</text>
+      <path d="M30 170 L30 70" stroke="#e6e1d6"/><path d="M30 170 L292 170" stroke="#e6e1d6"/>
+      <path d="M30 150 L292 150 M30 120 L292 120 M30 90 L292 90" stroke="#f0ece3"/>
+      <path d="M30 112 C60 90 80 96 104 104 S150 82 176 98 S220 126 240 120 S270 150 292 156" fill="none" stroke="#2c4f7c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M30 118 L292 118" stroke="#9aa0a8" stroke-width="2" stroke-dasharray="6 6"/>
+      <circle cx="292" cy="156" r="9" fill="#c8102e" stroke="#fff" stroke-width="3"/>
+      <rect x="196" y="176" width="104" height="28" rx="14" fill="#e3f3e9" stroke="#1d7a46" stroke-width="2"/>
+      <text x="248" y="195" text-anchor="middle" class="ha-b">今が買い時</text>
+    </svg>
+  </div>
 </section>
 <section>
-  <h2 class="sec">今日の買い時</h2>
-  <div class="cards">{deals_html}</div>
+  <div class="sec-head"><h2 class="sec">今日の買い時</h2>{f'<p class="upd">{icon("clock")}{jdate(updated)} 更新</p>' if updated else ""}</div>
+  {deals_html}
 </section>
-<section>
-  <h2 class="sec">カテゴリから探す</h2>
-  <div class="tiles">{cat_tiles}</div>
+<section class="steps">
+  <h2 class="sec">使いかた</h2>
+  <ol>
+    <li><span class="num">1</span><div><strong>気になる商品をさがす</strong><p>カテゴリや商品名から探せます。</p></div></li>
+    <li><span class="num">2</span><div><strong>マークで買い時を確認</strong><p>過去90日の値段とくらべた判定をお知らせします。</p></div></li>
+    <li><span class="num">3</span><div><strong>いちばん安いお店へ</strong><p>ショップごとの値段を並べているので、安いお店がすぐわかります。</p></div></li>
+  </ol>
+</section>
+<section id="list">
+  <h2 class="sec">すべての商品</h2>
+  <div class="finder">
+    <label class="search">{icon("search")}<input id="q" type="search" placeholder="商品名でさがす（例：炊飯器）" aria-label="商品名でさがす"></label>
+    <div class="chips" role="group" aria-label="カテゴリで絞り込む">{chips}</div>
+  </div>
+  <div class="cards" id="all">{all_cards}</div>
+  <p id="none" class="notice-s" hidden>条件に合う商品が見つかりませんでした。</p>
 </section>
 <section class="howto">
   <h2 class="sec">マークの見かた</h2>
   <ul class="legend">{legend}</ul>
-  <p>判定は、楽天市場とYahoo!ショッピングの最安値を毎日記録し、直近90日の値段と比べて決めています。くわしくは<a href="{url('about.html', 0)}">このサイトについて</a>をご覧ください。</p>
+  <p class="small">判定は、楽天市場とYahoo!ショッピングの最安値を毎日記録し、直近90日の値段と比べて決めています。くわしくは<a href="{url('about.html', 0)}">このサイトについて</a>をご覧ください。</p>
 </section>'''
-    (OUT / "index.html").write_text(page("", body, 0, canonical=""), encoding="utf-8")
+    (OUT / "index.html").write_text(page("", body, 0, canonical="", script=FILTER_JS), encoding="utf-8")
 
-    # カテゴリ
+    # ---- カテゴリ
     for c in CATS:
         mine = sorted([pa for pa in items if pa[0]["category"] == c["id"]], key=rank)
-        cards = "".join(card(p, a, 1) for p, a in mine) or '<p class="empty">このカテゴリの商品は準備中です。</p>'
+        cards = (f'<div class="cards">{"".join(card(p, a, 1) for p, a in mine)}</div>' if mine
+                 else '<div class="notice">{0}<div><strong>このカテゴリの商品は準備中です</strong></div></div>'.format(icon("clock")))
         body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › {e(c["name"])}</nav>
-<h1 class="pt">{c["icon"]} {e(c["name"])}の買い時</h1>
-<p class="lead">{e(c["description"])}。安くなっている順に並べています。</p>
-<div class="cards">{cards}</div>'''
+<div class="cat-head">
+  <span class="cat-icon">{icon(c["id"])}</span>
+  <div><h1 class="pt">{e(c["name"])}の買い時</h1><p class="lead">{e(c["description"])}。安くなっている順に並べています。</p></div>
+</div>
+{cards}'''
         (OUT / "category" / f'{c["id"]}.html').write_text(
             page(f'{c["name"]}の買い時', body, 1, desc=f'{c["name"]}の値段の動きと買い時を毎日更新。', canonical=f'category/{c["id"]}.html'),
             encoding="utf-8")
 
-    # 商品
-    catname = {c["id"]: c["name"] for c in CATS}
+    # ---- 商品
     for p, a in items:
         cur = a["current"]
         offers = sorted(cur["offers"].items(), key=lambda x: x[1]["price"])
         rows = ""
         for i, (s, o) in enumerate(offers):
             ship = '<span class="ship">送料無料</span>' if o.get("free_shipping") else ""
+            top = '<span class="cheapest">最安</span>' if i == 0 and len(offers) > 1 else ""
             rows += f'''<li class="offer{' top' if i == 0 else ''}">
-  <div><strong class="src">{SOURCES[s]}</strong><span class="shop">{e(o.get("shop", ""))}</span>{ship}</div>
+  <div class="o-shop"><strong class="src">{SOURCES[s]}</strong>{top}<span class="shop">{e(o.get("shop", ""))}</span>{ship}</div>
   <div class="op">{yen(o["price"])}</div>
-  <a class="btn" href="{e(o["url"])}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る</a>
+  <a class="btn" href="{e(o["url"])}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る ›</a>
 </li>'''
         v_label, v_desc = VERDICTS[a["verdict"]]
         if a["verdict"] == "new":
-            first = dt.date.fromisoformat(a["days"][0]["date"])
-            history_html = (f'<section class="memo"><h2 class="sec">値段の記録について</h2><p>{first.month}月{first.day}日から値段の記録を始めました'
-                            f'（現在{len(a["days"])}日分）。{SITE["min_days_for_verdict"]}日分たまると、買い時の判定と値段の動きのグラフを表示します。</p></section>')
+            first = a["days"][0]["date"]
+            history_html = (f'<section class="notice">{icon("clock")}<div><strong>値段を記録中です（{len(a["days"])}日分）</strong>'
+                            f'<p>{jdate(first)}から記録を始めました。{SITE["min_days_for_verdict"]}日分たまると、買い時の判定と値段の動きのグラフを表示します。</p></div></section>')
         else:
-            history_html = f'''<section class="stats">
-  <div><span>90日の最安値</span><strong>{yen(a["min"])}</strong></div>
-  <div><span>90日の平均</span><strong>{yen(a["avg"])}</strong></div>
-  <div><span>90日の最高値</span><strong>{yen(a["max"])}</strong></div>
-</section>
-<section>
+            history_html = f'''<section class="panel">
   <h2 class="sec">値段の動き（直近90日）</h2>
+  <div class="stats">
+    <div><span>90日の最安値</span><strong>{yen(a["min"])}</strong></div>
+    <div><span>90日の平均</span><strong>{yen(a["avg"])}</strong></div>
+    <div><span>90日の最高値</span><strong>{yen(a["max"])}</strong></div>
+  </div>
   {chart_svg(a["days"], a["avg"])}{chart_svg(a["days"], a["avg"], 420, 320, "narrow")}
   <p class="cap"><span class="k kc"></span>今日の値段　<span class="k km"></span>90日でいちばん安かった日　<span class="k ka"></span>平均</p>
-</section>
-'''
-        d = dt.date.fromisoformat(a["updated"])
-        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(catname[p["category"]])}</a> › 商品</nav>
-<h1 class="pt">{e(p["name"])}</h1>
-<section class="verdict v-{a["verdict"]}">
-  <p class="vl">{v_label}</p>
-  <p class="vd">{e(v_desc)}</p>
-  <p class="vp">今日の最安値 <strong>{yen(cur["price"])}</strong></p>
-</section>
+</section>'''
+        meter_html = "" if a["verdict"] == "new" else meter(a, big=True)
+        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url(f"category/{p['category']}.html", 1)}">{e(CATNAME[p["category"]])}</a> › 商品</nav>
+<div class="item-top">
+  {thumb(p, a, "item-img")}
+  <div class="item-main">
+    <h1 class="pt">{e(p["name"])}</h1>
+    <section class="verdict v-{a["verdict"]}">
+      <p class="vl">{v_label}</p>
+      <p class="vd">{e(v_desc)}</p>
+      <p class="vp"><span>今日の最安値</span><strong>{yen(cur["price"])}</strong></p>
+      {meter_html}
+    </section>
+    <a class="btn btn-wide" href="{e(offers[0][1]["url"])}" target="_blank" rel="sponsored noopener">いちばん安いお店（{SOURCES[offers[0][0]]}）で見る ›</a>
+  </div>
+</div>
 {history_html}
-<section>
+<section class="panel">
   <h2 class="sec">ショップごとの値段</h2>
   <ul class="offers">{rows}</ul>
-  <p class="small">{d.year}年{d.month}月{d.day}日時点の価格です。送料・ポイントは含みません。最新の価格はショップのページでご確認ください。</p>
+  <p class="small">{jdate(a["updated"])}時点の価格です。送料・ポイントは含みません。最新の価格はショップのページでご確認ください。</p>
 </section>
 <section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>'''
         (OUT / "item" / f'{p["id"]}.html').write_text(
