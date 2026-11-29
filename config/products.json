@@ -1,0 +1,90 @@
+[
+  {
+    "id": "sample-cleaner",
+    "category": "kaden",
+    "name": "コードレススティック掃除機（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古", "フィルター", "交換用", "バッテリー単品"],
+    "price_range": [10000, 80000],
+    "note": "軽さと吸引力のバランスが良い定番モデル。",
+    "sample": true
+  },
+  {
+    "id": "sample-ricecooker",
+    "category": "kaden",
+    "name": "IH炊飯器 5.5合（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古", "内釜のみ", "部品"],
+    "price_range": [8000, 60000],
+    "note": "家族2〜4人向けの標準サイズ。",
+    "sample": true
+  },
+  {
+    "id": "sample-earphone",
+    "category": "gadget",
+    "name": "ワイヤレスイヤホン ノイズキャンセリング（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古", "ケースのみ", "イヤーピース"],
+    "price_range": [5000, 40000],
+    "note": "通勤やテレビ視聴にも使いやすい人気モデル。",
+    "sample": true
+  },
+  {
+    "id": "sample-battery",
+    "category": "gadget",
+    "name": "モバイルバッテリー 10000mAh（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古", "ケース"],
+    "price_range": [1500, 8000],
+    "note": "スマホを約2回充電できる容量。",
+    "sample": true
+  },
+  {
+    "id": "sample-storage",
+    "category": "nichiyo",
+    "name": "衣装ケース 引き出し式 3個セット（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古"],
+    "price_range": [2000, 15000],
+    "note": "押し入れやクローゼットに入る定番サイズ。",
+    "sample": true
+  },
+  {
+    "id": "sample-frypan",
+    "category": "nichiyo",
+    "name": "フライパン 26cm IH対応（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["中古", "フタのみ"],
+    "price_range": [1500, 10000],
+    "note": "毎日の料理に使いやすい標準サイズ。",
+    "sample": true
+  },
+  {
+    "id": "sample-detergent",
+    "category": "shomo",
+    "name": "液体洗濯洗剤 詰め替え 超特大 6袋（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["お試し", "サンプル"],
+    "price_range": [2000, 10000],
+    "note": "ケース買いで1袋あたりが割安に。",
+    "sample": true
+  },
+  {
+    "id": "sample-tissue",
+    "category": "shomo",
+    "name": "トイレットペーパー ダブル 96ロール（サンプル）",
+    "keyword": "",
+    "jan": "",
+    "exclude_words": ["お試し"],
+    "price_range": [3000, 12000],
+    "note": "長尺タイプで交換の手間が少ない。",
+    "sample": true
+  }
+]

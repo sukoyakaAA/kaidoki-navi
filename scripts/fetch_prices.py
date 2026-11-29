@@ -1,0 +1,168 @@
+"""楽天市場・Yahoo!ショッピングから対象商品の最安値を取得し、data/prices/<id>.json に1日1件追記する。
+
+必要な環境変数（GitHub の Secrets に登録）:
+  RAKUTEN_APP_ID        楽天ウェブサービスのアプリID（UUID形式）
+  RAKUTEN_ACCESS_KEY    楽天ウェブサービスのアクセスキー（pk_ で始まる）
+  RAKUTEN_AFFILIATE_ID  楽天アフィリエイトID（任意。あれば成果報酬リンクになる）
+  YAHOO_CLIENT_ID       Yahoo!デベロッパーネットワークの Client ID
+  VC_AFFILIATE_ID       バリューコマースのアフィリエイトID（任意）
+
+キーが無いショップは自動でスキップする。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import statistics
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = json.loads((ROOT / "config/site.json").read_text(encoding="utf-8"))
+PRODUCTS = json.loads((ROOT / "config/products.json").read_text(encoding="utf-8"))
+PRICES_DIR = ROOT / "data/prices"
+JST = dt.timezone(dt.timedelta(hours=9))
+YAHOO_ENDPOINT = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
+
+
+def http_get_json(url: str, headers: dict | None = None, retries: int = 3) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": "kaidoki-navi/1.0", **(headers or {})})
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as res:
+                return json.load(res)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < retries - 1:
+                time.sleep(2 * (attempt + 1))
+                continue
+            body = e.read().decode("utf-8", "replace")[:300]
+            raise RuntimeError(f"HTTP {e.code}: {body}") from e
+    raise RuntimeError("retries exhausted")
+
+
+def acceptable(name: str, price: int, product: dict) -> bool:
+    lo, hi = product.get("price_range", [0, 10**9])
+    if not (lo <= price <= hi):
+        return False
+    return not any(w and w in name for w in product.get("exclude_words", []))
+
+
+def pick_cheapest(cands: list[dict]) -> dict | None:
+    """付属品などの外れ値を避けるため、中央値の45%未満は除外してから最安を選ぶ。"""
+    if not cands:
+        return None
+    med = statistics.median(c["price"] for c in cands)
+    cands = [c for c in cands if c["price"] >= med * 0.45]
+    return min(cands, key=lambda c: c["price"])
+
+
+def first_image(urls) -> str:
+    """formatVersion=2 では文字列のリスト、1 では {"imageUrl": ...} のリストで返る。"""
+    if not urls:
+        return ""
+    u = urls[0]
+    return u if isinstance(u, str) else u.get("imageUrl", "")
+
+
+def fetch_rakuten(product: dict) -> dict | None:
+    app_id = os.environ.get("RAKUTEN_APP_ID")
+    key = os.environ.get("RAKUTEN_ACCESS_KEY")
+    if not (app_id and key):
+        return None
+    query = product.get("jan") or product.get("keyword")
+    params = {
+        "applicationId": app_id,
+        "keyword": query,
+        "hits": 30,
+        "sort": "+itemPrice",
+        "availability": 1,
+        "format": "json",
+        "formatVersion": 2,
+    }
+    if os.environ.get("RAKUTEN_AFFILIATE_ID"):
+        params["affiliateId"] = os.environ["RAKUTEN_AFFILIATE_ID"]
+    referer = CONFIG["rakuten"]["referer"]
+    data = http_get_json(
+        f'{CONFIG["rakuten"]["endpoint"]}?{urllib.parse.urlencode(params)}',
+        headers={"accessKey": key, "Referer": referer, "Origin": referer.rstrip("/")},
+    )
+    cands = []
+    for it in data.get("Items", []):
+        it = it.get("Item", it)
+        price = int(it.get("itemPrice", 0))
+        name = it.get("itemName", "")
+        if acceptable(name, price, product):
+            cands.append({
+                "price": price,
+                "shop": it.get("shopName", ""),
+                "title": name[:120],
+                "url": it.get("affiliateUrl") or it.get("itemUrl", ""),
+                "image": first_image(it.get("mediumImageUrls")),
+                "free_shipping": it.get("postageFlag") == 0,
+            })
+    return pick_cheapest(cands)
+
+
+def fetch_yahoo(product: dict) -> dict | None:
+    cid = os.environ.get("YAHOO_CLIENT_ID")
+    if not cid:
+        return None
+    params = {"appid": cid, "results": 30, "sort": "+price", "in_stock": "true"}
+    if product.get("jan"):
+        params["jan_code"] = product["jan"]
+    else:
+        params["query"] = product["keyword"]
+    if os.environ.get("VC_AFFILIATE_ID"):
+        params["affiliate_type"] = "vc"
+        params["affiliate_id"] = os.environ["VC_AFFILIATE_ID"]
+    data = http_get_json(f"{YAHOO_ENDPOINT}?{urllib.parse.urlencode(params)}")
+    cands = []
+    for it in data.get("hits", []):
+        price = int(it.get("price", 0))
+        name = it.get("name", "")
+        if acceptable(name, price, product):
+            cands.append({
+                "price": price,
+                "shop": (it.get("seller") or {}).get("name", ""),
+                "title": name[:120],
+                "url": it.get("url", ""),
+                "image": (it.get("image") or {}).get("medium", ""),
+                "free_shipping": (it.get("shipping") or {}).get("code") == 2,
+            })
+    return pick_cheapest(cands)
+
+
+def main() -> int:
+    today = dt.datetime.now(JST).date().isoformat()
+    cutoff = (dt.datetime.now(JST).date() - dt.timedelta(days=CONFIG["history_days"])).isoformat()
+    errors = 0
+    for p in PRODUCTS:
+        if p.get("sample") or not (p.get("keyword") or p.get("jan")):
+            continue
+        entry = {"date": today}
+        for source, fn in (("rakuten", fetch_rakuten), ("yahoo", fetch_yahoo)):
+            try:
+                r = fn(p)
+                if r:
+                    entry[source] = r
+            except Exception as e:  # 1商品・1ショップの失敗で全体を止めない
+                errors += 1
+                print(f"[warn] {p['id']} {source}: {e}", file=sys.stderr)
+            time.sleep(1.1)  # 各APIの毎秒1回程度の制限に合わせる
+        if len(entry) == 1:
+            continue
+        path = PRICES_DIR / f"{p['id']}.json"
+        hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+        hist = [h for h in hist if h["date"] != today and h["date"] >= cutoff] + [entry]
+        path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[ok] {p['id']}: " + ", ".join(f"{s}={entry[s]['price']}" for s in ("rakuten", "yahoo") if s in entry))
+    return 1 if errors and os.environ.get("STRICT") else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
