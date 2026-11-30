@@ -35,6 +35,7 @@
 | `scripts/promote.py` | 控えリストの商品を表の商品に昇格させる（それまでの記録を引き継ぐので、昇格した日から判定とグラフが出る） |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
+- `config/site.json` の `vc_active` が `false` の間は、Yahoo!ショッピングへのリンクから報酬リンク（バリューコマース経由）を外して、商品ページへ直接つないでいる（バリューコマースのサイト審査中は報酬リンクが無効でエラーページになるため）。オーナーから審査が通ったと連絡があったら `true` にする。
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
 - この作業環境からは楽天・Yahoo!の API に接続できない。API を使う処理は GitHub Actions で動かす。
 - ワークフローの手動実行：`gh api -X POST repos/sukoyakaAA/kaidoki-navi/actions/workflows/<ファイル名>/dispatches -f ref=main`

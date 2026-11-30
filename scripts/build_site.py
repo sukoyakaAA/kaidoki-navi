@@ -12,6 +12,7 @@ import json
 import shutil
 import statistics
 import sys
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,15 @@ def sub_order(p: dict) -> int:
     subs = [sc["id"] for c in CATS if c["id"] == p["category"] for sc in c.get("subcategories", [])]
     return subs.index(p["sub"]) if p.get("sub") in subs else len(subs)
 e = html.escape
+
+
+def shop_url(u: str) -> str:
+    """バリューコマースの審査が通るまでは（site.json の vc_active が false の間は）、
+    報酬リンクを外して商品ページへ直接つなぐ。押した人がエラーページで止まらないようにするため。"""
+    if SITE.get("vc_active", True) or "ck.jp.ap.valuecommerce.com" not in u:
+        return u
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
+    return q.get("vc_url", [u])[0]
 
 
 def yen(n: float) -> str:
@@ -347,7 +357,7 @@ def trend_card(it: dict, tracked: dict, depth: int) -> str:
     {price}
     <p class="tcomment">{e(it.get("comment", ""))}</p>
     {extra}
-    <a class="btn btn-s" href="{e(it["url"])}" target="_blank" rel="sponsored noopener">Yahoo!ショッピングで見る ›</a>
+    <a class="btn btn-s" href="{e(shop_url(it["url"]))}" target="_blank" rel="sponsored noopener">Yahoo!ショッピングで見る ›</a>
   </div>
 </article>'''
 
@@ -541,7 +551,7 @@ def build():
             rows += f'''<li class="offer{' top' if i == 0 else ''}">
   <div class="o-shop"><strong class="src">{SOURCES[s]}</strong>{top}<span class="shop">{e(o.get("shop", ""))}</span>{ship}</div>
   <div class="op">{yen(o["price"])}</div>
-  <a class="btn" href="{e(o["url"])}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る ›</a>
+  <a class="btn" href="{e(shop_url(o["url"]))}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る ›</a>
 </li>'''
         # ほかの買い時商品：同じカテゴリから安くなっている順に3つ。足りなければ他カテゴリの買い時商品で埋める
         same = sorted([pa for pa in items if pa[0]["category"] == p["category"] and pa[0]["id"] != p["id"]], key=rank)
@@ -578,7 +588,7 @@ def build():
       <p class="vp"><span>今日の最安値</span><strong>{yen(cur["price"])}</strong></p>
       {meter_html}
     </section>
-    <a class="btn btn-wide" href="{e(offers[0][1]["url"])}" target="_blank" rel="sponsored noopener">いちばん安いお店（{SOURCES[offers[0][0]]}）で見る ›</a>
+    <a class="btn btn-wide" href="{e(shop_url(offers[0][1]["url"]))}" target="_blank" rel="sponsored noopener">いちばん安いお店（{SOURCES[offers[0][0]]}）で見る ›</a>
   </div>
 </div>
 {history_html}
