@@ -247,6 +247,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
 {f'<link rel="stylesheet" href="{url(f"static/theme-{THEME}.css", depth)}">' if THEME else ""}
+{analytics_tag()}
 </head>
 <body>
 {sample_bar}
@@ -312,6 +313,21 @@ NAV_JS = '''<script>
 })();
 </script>
 '''
+
+
+def analytics_tag() -> str:
+    """Cloudflare Web Analytics。?owner=1 を一度開いた端末（サイト運営者）では読み込まない。"""
+    token = SITE.get("cf_beacon_token", "")
+    if not token or LOCAL:
+        return ""
+    return ("<script>(function(){try{var q=location.search;"
+            "if(q.indexOf('owner=1')>=0)localStorage.setItem('kaidoki-owner','1');"
+            "if(q.indexOf('owner=0')>=0)localStorage.removeItem('kaidoki-owner');"
+            "if(localStorage.getItem('kaidoki-owner')==='1')return;}catch(e){}"
+            "var s=document.createElement('script');s.defer=true;"
+            "s.src='https://static.cloudflareinsights.com/beacon.min.js';"
+            f"s.setAttribute('data-cf-beacon','{{\"token\": \"{token}\"}}');"
+            "document.head.appendChild(s);})();</script>")
 
 
 FILTER_JS = '''<script>

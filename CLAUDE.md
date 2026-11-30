@@ -22,6 +22,8 @@
 | `scripts/check_data.py` | 価格データの点検 |
 | `static/style.css` + `static/theme-modern.css` | デザイン。`config/site.json` の `theme` で今どき風テーマ（明るい配色・オレンジ〜ピンクの差し色）を重ねている |
 | `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開 |
+| `scripts/check_visits.py` | Cloudflare Web Analytics から閲覧数を取得して `data/visits.json` に記録。初めての閲覧があったら Issue でオーナーに通知 |
+| `.github/workflows/visits.yml` | 閲覧数の記録（1時間ごと） |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
@@ -76,6 +78,7 @@
 
 ### 報告
 作業の最後に、オーナー向けに短くまとめる。
+- 直近のアクセス数（`data/visits.json` があれば、前回の報告からの閲覧数と、よく見られたページ）
 - 追加した商品（名前・カテゴリ）
 - 点検で見つけたことと、直したこと
 - オーナーに判断してほしいこと（あれば）
@@ -87,6 +90,7 @@
 - 判定の基準（`build_site.py` の「今が買い時／お買い得／ふつう／待ちが吉」の閾値）を、オーナーに相談せずに変える。
 - PR表記、プライバシーポリシー、楽天・Yahoo!のクレジット表記を消す。
 - Secrets・リポジトリの公開設定・GitHub Pages の設定を変える。
+- アクセス解析のタグ（`analytics_tag`）や、運営者の閲覧を除外する仕組み（`?owner=1`）を外す。
 - `main` の履歴を書き換える（force push しない）。
 
 ## コミット

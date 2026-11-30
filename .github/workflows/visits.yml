@@ -1,0 +1,38 @@
+name: アクセス数の記録
+
+on:
+  schedule:
+    - cron: "41 * * * *"   # 1時間ごと
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: visits
+  cancel-in-progress: false
+
+jobs:
+  visits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: アクセス数を取得
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/check_visits.py
+      - name: 保存（1日1回だけコミット）
+        run: |
+          git config user.name "kaidoki-bot"
+          git config user.email "kaidoki-bot@users.noreply.github.com"
+          if [ -f data/visits.json ] && [ "$(TZ=Asia/Tokyo date +%H)" = "23" ]; then
+            git add data/visits.json
+            git diff --cached --quiet || git commit -m "アクセス数を記録 $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase origin main && git push
+          fi
