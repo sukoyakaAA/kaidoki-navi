@@ -302,3 +302,21 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
   .tcard { flex-direction: column; }
   .tcard .thumb { width: auto; aspect-ratio: 16 / 9; border-right: 0; }
 }
+
+/* ---------- 買い時ガイド ---------- */
+.gbadge { display: inline-flex; align-items: center; gap: 4px; }
+.gcard .card-body { padding: 22px 24px; }
+.guide h1 { font-size: 1.75rem; line-height: 1.45; margin: 6px 0 14px; }
+.guide .g-lead { font-size: 1.05rem; color: var(--ink); }
+.guide p { line-height: 1.95; }
+.guide ul { padding-left: 1.3em; }
+.guide li { margin: 4px 0; }
+.tbl-wrap { overflow-x: auto; margin: 14px 0 6px; }
+.gtable { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .95rem; }
+.gtable th, .gtable td { border-bottom: 1px solid var(--line); padding: 12px 14px; text-align: left; vertical-align: top; }
+.gtable th { background: #f4f2ec; font-weight: 700; }
+.gtable td:first-child { font-weight: 700; white-space: nowrap; }
+.srcs { font-size: .9rem; }
+.glist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.glist a { display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: var(--ink); font-weight: 700; line-height: 1.6; }
+.glist a .ic { color: var(--accent); width: 1.5em; height: 1.5em; }

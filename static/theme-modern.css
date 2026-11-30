@@ -109,3 +109,8 @@ nav.cats a.nav-trend { background: linear-gradient(135deg, #ff7a45, #ff3d77); co
 nav.cats a.nav-trend .ic { color: #fff; }
 .tbadge { background: linear-gradient(135deg, #ff7a45, #ff3d77); }
 .trend-teaser { background: linear-gradient(135deg, rgba(255,241,232,.7), rgba(233,236,255,.7)); border-radius: 32px; padding: 26px 26px 30px; }
+
+/* 買い時ガイド */
+.gbadge { background: linear-gradient(135deg, #4b4fd1, #7b5cff); }
+.gtable th { background: #f1f2f8; }
+.glist a { border-radius: 20px; }

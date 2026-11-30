@@ -30,6 +30,8 @@ SUBNAME = {(c["id"], sc["id"]): sc["name"] for c in CATS for sc in c.get("subcat
 CAT_ORDER = [c["id"] for c in CATS]
 _TREND_FILE = ROOT / "content/trend.json"
 TREND = json.loads(_TREND_FILE.read_text(encoding="utf-8")) if _TREND_FILE.exists() else None
+GUIDES = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "content/guides").glob("*.json")),
+                key=lambda g: g["updated"], reverse=True) if (ROOT / "content/guides").exists() else []
 
 
 def subname(p: dict) -> str:
@@ -72,6 +74,7 @@ ICON_PATHS = {
     "search":  '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
     "check":   '<path d="M5 12l5 5 9-10"/>',
     "trend":   '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+    "book":    '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M8 7h7M8 11h7"/>',
 }
 
 
@@ -233,6 +236,8 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
     full = f"{title}｜{SITE['name']}" if title else f"{SITE['name']}｜{SITE['tagline']}"
     nav = (f'<a class="nav-trend" href="{url("trend.html", depth)}">{icon("trend")}<span>いま注目</span></a>' if TREND else "")
     nav += "".join(f'<a href="{url(f"category/{c["id"]}.html", depth)}">{icon(c["id"])}<span>{e(c["name"])}</span></a>' for c in CATS)
+    if GUIDES:
+        nav += f'<a href="{url("guide/index.html", depth)}">{icon("book")}<span>買い時ガイド</span></a>'
     sample_bar = ('<div class="samplebar">これはデザイン確認用の見本です。サンプルと書かれた商品と価格は架空のものです。</div>'
                   if WITH_SAMPLES else "")
     canon = f'<link rel="canonical" href="{SITE["base_url"]}/{canonical}">' if not LOCAL else ""
@@ -288,6 +293,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
     <div>
       <p class="fh">サイトについて</p>
       <ul class="flist">
+        {f'<li><a href="{url("guide/index.html", depth)}">買い時ガイド</a></li>' if GUIDES else ""}
         <li><a href="{url('about.html', depth)}">このサイトについて</a></li>
         <li><a href="{url('policy.html', depth)}">プライバシーポリシー・免責事項</a></li>
       </ul>
@@ -435,6 +441,11 @@ def build():
                        f'<div class="cards">{"".join(card(p, a, 0) for p, a in mine)}</div></div>')
     legend = "".join(f'<li>{badge(k)}<span>{e(v[1])}</span></li>' for k, v in VERDICTS.items())
     tracked = {p["id"]: (p, a) for p, a in items}
+    guide_teaser = ""
+    if GUIDES:
+        gl = "".join(f'<li><a href="{url(f"guide/{g["slug"]}.html", 0)}">{icon("book")}<span>{e(g["title"])}</span></a></li>' for g in GUIDES[:4])
+        guide_teaser = (f'<section class="guide-teaser"><div class="sec-head"><h2 class="sec">買い時ガイド</h2>'
+                        f'<a class="more-link" href="{url("guide/index.html", 0)}">すべて見る ›</a></div><ul class="glist">{gl}</ul></section>')
     trend_teaser = ""
     if TREND:
         picks = [it for sec in TREND.get("sections", []) for it in sec.get("items", [])][:3]
@@ -472,6 +483,7 @@ def build():
   <div class="sec-head"><h2 class="sec">今日の買い時</h2>{f'<p class="upd">{icon("clock")}{jdate(updated)} 更新</p>' if updated else ""}</div>
   {deals_html}
 </section>
+{guide_teaser}
 <section class="steps">
   <h2 class="sec">使いかた</h2>
   <ol>
@@ -601,6 +613,49 @@ def build():
         (OUT / "trend.html").write_text(page("いま注目の買い物", body, 0,
             desc="Yahoo!ショッピングのランキングで順位が上がっている商品を紹介。買い時の判定とあわせてチェックできます。", canonical="trend.html"), encoding="utf-8")
 
+    # ---- 買い時ガイド（読みもの）
+    if GUIDES:
+        (OUT / "guide").mkdir(exist_ok=True)
+        def guide_card(g, depth):
+            return (f'<a class="card gcard" href="{url(f"guide/{g["slug"]}.html", depth)}"><div class="card-body">'
+                    f'<div class="card-top"><span class="tbadge gbadge">{icon("book")}買い時ガイド</span><span class="cat">{jdate(g["updated"])}</span></div>'
+                    f'<h3>{e(g["title"])}</h3><p class="tcomment">{e(g["description"])}</p><p class="more">読む ›</p></div></a>')
+        for g in GUIDES:
+            secs = ""
+            for sec in g["sections"]:
+                secs += f'<h2>{e(sec["heading"])}</h2>' + "".join(f"<p>{e(x)}</p>" for x in sec.get("paragraphs", []))
+                if sec.get("bullets"):
+                    secs += "<ul>" + "".join(f"<li>{e(b)}</li>" for b in sec["bullets"]) + "</ul>"
+                if sec.get("table"):
+                    t = sec["table"]
+                    secs += ('<div class="tbl-wrap"><table class="gtable"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in t["head"]) + "</tr></thead><tbody>"
+                             + "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in t["rows"]) + "</tbody></table></div>")
+            srcs = "".join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a></li>' for x in g.get("sources", []))
+            cat = g.get("category")
+            cta = ""
+            if cat in CATNAME:
+                mine = sorted([pa for pa in items if pa[0]["category"] == cat], key=rank)[:3]
+                if mine:
+                    cta = (f'<section><div class="sec-head"><h2 class="sec">記録中の{e(CATNAME[cat])}の値段をチェック</h2>'
+                           f'<a class="more-link" href="{url(f"category/{cat}.html", 1)}">{e(CATNAME[cat])}をもっと見る ›</a></div>'
+                           f'<div class="cards">{"".join(card(p, a, 1) for p, a in mine)}</div></section>')
+            body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › <a href="{url('guide/index.html', 1)}">買い時ガイド</a> › {e(g.get("short", g["title"]))}</nav>
+<article class="doc guide">
+  <p class="upd">{icon("clock")}{jdate(g["updated"])} 更新</p>
+  <h1>{e(g["title"])}</h1>
+  <p class="lead g-lead">{e(g["lead"])}</p>
+  {secs}
+  {f'<h2>参考にした情報</h2><ul class="srcs">{srcs}</ul>' if srcs else ""}
+  <p class="small">この記事は、上の情報源をもとに当サイトがまとめたものです。時期はあくまで目安で、実際の値段は商品やお店によって異なります。</p>
+</article>
+{cta}'''
+            (OUT / "guide" / f'{g["slug"]}.html').write_text(page(g["title"], body, 1, desc=g["description"], canonical=f'guide/{g["slug"]}.html'), encoding="utf-8")
+        body = f'''<nav class="crumb"><a href="{url('index.html', 1)}">トップ</a> › 買い時ガイド</nav>
+<div class="cat-head"><span class="cat-icon">{icon("book")}</span>
+<div><h1 class="pt">買い時ガイド</h1><p class="lead">家電や日用品を、いつ・どう買えば損をしないか。調べたことをわかりやすくまとめています。</p></div></div>
+<div class="cards">{"".join(guide_card(g, 1) for g in GUIDES)}</div>'''
+        (OUT / "guide" / "index.html").write_text(page("買い時ガイド", body, 1, desc="家電や日用品の買い時をわかりやすくまとめた読みもの。", canonical="guide/index.html"), encoding="utf-8")
+
     for name in ("about", "policy"):
         src = (ROOT / "static" / f"{name}.body.html").read_text(encoding="utf-8")
         title = "このサイトについて" if name == "about" else "プライバシーポリシー・免責事項"
@@ -617,6 +672,9 @@ def build():
     urls += [(f"item/{p['id']}.html", a["updated"], "0.6") for p, a in items]
     if TREND:
         urls.append(("trend.html", TREND["updated"], "0.9"))
+    if GUIDES:
+        urls.append(("guide/index.html", GUIDES[0]["updated"], "0.7"))
+        urls += [(f'guide/{g["slug"]}.html', g["updated"], "0.8") for g in GUIDES]
     urls += [("about.html", today, "0.3"), ("policy.html", today, "0.2")]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{base}/{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for u, d, pr in urls]

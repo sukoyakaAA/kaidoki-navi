@@ -27,6 +27,7 @@
 | `scripts/fetch_trends.py` | Yahoo!ショッピングの高評価トレンドランキングを毎朝取得して `data/trends/<日付>.json` に保存（`config/trends.json` のキーワードごとに30位まで。`_candidates` は新カテゴリ候補の観測用） |
 | `scripts/trend_report.py` | ランキングの記録から、順位が上がった商品・新登場の商品を一覧にする |
 | `content/trend.json` | 「いま注目の買い物」ページ（`trend.html`）の中身。Claude が編集する |
+| `content/guides/*.json` | 「買い時ガイド」の記事（`guide/<slug>.html`）。出典 `sources` 必須 |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
@@ -99,6 +100,11 @@
    - 「商品選びの基準」を満たすメーカー品が**5〜10点**そろえられる。
 3. 報告の「オーナーに判断してほしいこと」に、カテゴリ名・提案の理由（ランキングの推移の要点と季節）・そろえる予定の商品の一覧を書く。
 4. オーナーがOKしたら、`config/categories.json` にカテゴリ（と小分類）を足し、`icon` 用のSVGを `build_site.py` の `ICON_PATHS` に追加し、商品をまとめて追加する。観測用キーワードは `_candidates` から本体のカテゴリへ移す。
+
+### 買い時ガイド（記事）について
+- 記事は `content/guides/<slug>.json` で書く（既存の `kaden-calendar.json` が見本）。**オーナーのOKが出たテーマだけ**書く。
+- 時期・数字・事実は、Web で調べて**信頼できる情報源で確かめたものだけ**を書き、`sources` に載せる。情報源の文章は写さず、自分の言葉でまとめる。情報源どうしで食い違うときは幅を持たせるか「メーカーにより異なる」と書く。
+- 当サイトの記録データ（`data/prices/`）から言えることは、データの期間を添えて書いてよい。
 
 ### 報告
 作業の最後に、オーナー向けに短くまとめる。
