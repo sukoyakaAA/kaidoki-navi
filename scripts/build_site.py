@@ -28,6 +28,8 @@ SOURCES = {"rakuten": "楽天市場", "yahoo": "Yahoo!ショッピング"}
 CATNAME = {c["id"]: c["name"] for c in CATS}
 SUBNAME = {(c["id"], sc["id"]): sc["name"] for c in CATS for sc in c.get("subcategories", [])}
 CAT_ORDER = [c["id"] for c in CATS]
+_TREND_FILE = ROOT / "content/trend.json"
+TREND = json.loads(_TREND_FILE.read_text(encoding="utf-8")) if _TREND_FILE.exists() else None
 
 
 def subname(p: dict) -> str:
@@ -69,6 +71,7 @@ ICON_PATHS = {
     "shop":    '<path d="M4 9l1-5h14l1 5"/><path d="M4 9h16v11H4z"/><path d="M9 20v-6h6v6"/>',
     "search":  '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
     "check":   '<path d="M5 12l5 5 9-10"/>',
+    "trend":   '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
 }
 
 
@@ -228,7 +231,8 @@ def card(p: dict, a: dict, depth: int) -> str:
 
 def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "", script: str = "") -> str:
     full = f"{title}｜{SITE['name']}" if title else f"{SITE['name']}｜{SITE['tagline']}"
-    nav = "".join(f'<a href="{url(f"category/{c["id"]}.html", depth)}">{icon(c["id"])}<span>{e(c["name"])}</span></a>' for c in CATS)
+    nav = (f'<a class="nav-trend" href="{url("trend.html", depth)}">{icon("trend")}<span>いま注目</span></a>' if TREND else "")
+    nav += "".join(f'<a href="{url(f"category/{c["id"]}.html", depth)}">{icon(c["id"])}<span>{e(c["name"])}</span></a>' for c in CATS)
     sample_bar = ('<div class="samplebar">これはデザイン確認用の見本です。サンプルと書かれた商品と価格は架空のものです。</div>'
                   if WITH_SAMPLES else "")
     canon = f'<link rel="canonical" href="{SITE["base_url"]}/{canonical}">' if not LOCAL else ""
@@ -314,6 +318,32 @@ NAV_JS = '''<script>
 })();
 </script>
 '''
+
+
+def trend_card(it: dict, tracked: dict, depth: int) -> str:
+    """「いま注目」の商品カード。値段を記録中の商品なら、判定と商品ページへのリンクも出す。"""
+    pa = tracked.get(it.get("product_id", ""))
+    img = (f'<div class="thumb"><img src="{e(it["image"])}" alt="{e(it["name"])}" loading="lazy" referrerpolicy="no-referrer" width="300" height="300"></div>'
+           if it.get("image") else f'<div class="thumb noimg">{icon("trend", "ph")}</div>')
+    tag = f'<span class="tbadge">{e(it["badge"])}</span>' if it.get("badge") else ""
+    rank = f'<span class="cat">{e(it.get("rank_note", ""))}</span>' if it.get("rank_note") else ""
+    if pa:
+        p, a = pa
+        extra = (f'<p class="tr-v">{badge(a["verdict"])}<a href="{url(f"item/{p["id"]}.html", depth)}">値段の動きを見る ›</a></p>')
+    else:
+        extra = ""
+    price = f'<p class="price"><small>参考</small>{yen(it["price"])}</p>' if it.get("price") else ""
+    return f'''<article class="card tcard">
+  {img}
+  <div class="card-body">
+    <div class="card-top">{tag}{rank}</div>
+    <h3>{e(it["name"])}</h3>
+    {price}
+    <p class="tcomment">{e(it.get("comment", ""))}</p>
+    {extra}
+    <a class="btn btn-s" href="{e(it["url"])}" target="_blank" rel="sponsored noopener">Yahoo!ショッピングで見る ›</a>
+  </div>
+</article>'''
 
 
 def analytics_tag() -> str:
@@ -404,6 +434,13 @@ def build():
                        f'<a href="{url(f"category/{c["id"]}.html", 0)}">{e(c["name"])}をもっと見る ›</a></h3>'
                        f'<div class="cards">{"".join(card(p, a, 0) for p, a in mine)}</div></div>')
     legend = "".join(f'<li>{badge(k)}<span>{e(v[1])}</span></li>' for k, v in VERDICTS.items())
+    tracked = {p["id"]: (p, a) for p, a in items}
+    trend_teaser = ""
+    if TREND:
+        picks = [it for sec in TREND.get("sections", []) for it in sec.get("items", [])][:3]
+        trend_teaser = (f'<section class="trend-teaser"><div class="sec-head"><h2 class="sec">いま注目の買い物</h2>'
+                        f'<a class="more-link" href="{url("trend.html", 0)}">もっと見る ›</a></div>'
+                        f'<div class="cards">{"".join(trend_card(it, tracked, 0) for it in picks)}</div></section>')
     body = f'''
 <section class="hero">
   <div class="hero-text">
@@ -430,6 +467,7 @@ def build():
     </svg>
   </div>
 </section>
+{trend_teaser}
 <section>
   <div class="sec-head"><h2 class="sec">今日の買い時</h2>{f'<p class="upd">{icon("clock")}{jdate(updated)} 更新</p>' if updated else ""}</div>
   {deals_html}
@@ -535,6 +573,26 @@ def build():
             page(p["name"], body, 1, desc=f'{p["name"]}の値段の動きと買い時。今日の最安値は{yen(cur["price"])}。', canonical=f'item/{p["id"]}.html'),
             encoding="utf-8")
 
+    # ---- いま注目の買い物
+    if TREND:
+        tracked = {p["id"]: (p, a) for p, a in items}
+        secs = ""
+        for sec in TREND.get("sections", []):
+            cards = "".join(trend_card(it, tracked, 0) for it in sec.get("items", []))
+            note = f'<p class="lead sec-lead">{e(sec["comment"])}</p>' if sec.get("comment") else ""
+            secs += f'<section><h2 class="sec">{e(sec["title"])}</h2>{note}<div class="cards">{cards}</div></section>'
+        body = f'''<nav class="crumb"><a href="{url('index.html', 0)}">トップ</a> › いま注目の買い物</nav>
+<div class="cat-head">
+  <span class="cat-icon">{icon("trend")}</span>
+  <div><h1 class="pt">いま注目の買い物</h1><p class="lead">{e(TREND.get("lead", ""))}</p></div>
+</div>
+<p class="upd">{icon("clock")}{jdate(TREND["updated"])} 更新</p>
+{secs}
+<section class="howto"><h2 class="sec">このページについて</h2>
+<p class="small">Yahoo!ショッピングの「高評価トレンドランキング」（注文数やレビュー評価などを組み合わせた公式ランキング）を毎日記録し、順位が上がっている商品や、上位に入っている商品を選んで紹介しています。コメントはランキングと価格のデータをもとに書いています。価格は記録した時点の参考価格です。最新の価格はショップのページでご確認ください。</p></section>'''
+        (OUT / "trend.html").write_text(page("いま注目の買い物", body, 0,
+            desc="Yahoo!ショッピングのランキングで順位が上がっている商品を紹介。買い時の判定とあわせてチェックできます。", canonical="trend.html"), encoding="utf-8")
+
     for name in ("about", "policy"):
         src = (ROOT / "static" / f"{name}.body.html").read_text(encoding="utf-8")
         title = "このサイトについて" if name == "about" else "プライバシーポリシー・免責事項"
@@ -549,6 +607,8 @@ def build():
     urls = [("", updated or today, "1.0")]
     urls += [(f"category/{c['id']}.html", updated or today, "0.8") for c in CATS]
     urls += [(f"item/{p['id']}.html", a["updated"], "0.6") for p, a in items]
+    if TREND:
+        urls.append(("trend.html", TREND["updated"], "0.9"))
     urls += [("about.html", today, "0.3"), ("policy.html", today, "0.2")]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{base}/{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for u, d, pr in urls]

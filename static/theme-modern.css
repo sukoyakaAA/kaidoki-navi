@@ -103,3 +103,9 @@ h2.sec::before { width: 12px; height: 12px; border-radius: 50%; background: line
 /* フッター */
 footer.site { background: #15172e; }
 .flogo .ic { color: #ff7a45; }
+
+/* いま注目 */
+nav.cats a.nav-trend { background: linear-gradient(135deg, #ff7a45, #ff3d77); color: #fff; }
+nav.cats a.nav-trend .ic { color: #fff; }
+.tbadge { background: linear-gradient(135deg, #ff7a45, #ff3d77); }
+.trend-teaser { background: linear-gradient(135deg, rgba(255,241,232,.7), rgba(233,236,255,.7)); border-radius: 32px; padding: 26px 26px 30px; }
