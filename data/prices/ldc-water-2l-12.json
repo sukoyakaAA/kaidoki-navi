@@ -9,5 +9,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_b66970",
    "free_shipping": false
   }
+ },
+ {
+  "date": "2026-12-01",
+  "yahoo": {
+   "price": 1280,
+   "shop": "JetPrice",
+   "title": "国産 ミネラルウォーター 自然の恵み 天然水 2L×12本",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb66970.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_b66970",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1280,
+     "shop": "ココデカウ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fyc2862.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1423,
+     "shop": "オフィスマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficemarket%2Fp726856.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

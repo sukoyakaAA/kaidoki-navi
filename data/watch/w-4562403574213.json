@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2026-12-01",
+  "yahoo": {
+   "price": 9180,
+   "shop": "メガストア Yahoo!店",
+   "title": "パックご飯 180g 48食 レトルトご飯 パックごはん 備蓄用 アイリスオーヤマ 米 お米 非常食 防災 仕送り 低温製法米 ピローレス",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F314624.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_314624",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9380,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F314624.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

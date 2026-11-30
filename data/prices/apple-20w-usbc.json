@@ -9,5 +9,26 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/gadgetgeeks_mhja3ama-k",
    "free_shipping": true
   }
+ },
+ {
+  "date": "2026-12-01",
+  "yahoo": {
+   "price": 2480,
+   "shop": "ガジェットギークス Yahoo!店",
+   "title": "Apple 純正 20W USB-C 電源アダプタ PD 急速充電 iPhone iPod 充電器 コンセント アップル iphone充電器純正品 アダプター  iphone充電器 純正品 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgadgetgeeks%2Fmhja3ama-k.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gadgetgeeks_mhja3ama-k",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2780,
+     "shop": "StoneGold",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstone-gold%2F449.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

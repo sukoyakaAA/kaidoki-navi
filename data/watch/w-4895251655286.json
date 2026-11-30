@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-01",
+  "yahoo": {
+   "price": 63990,
+   "shop": "はるかぜ商店",
+   "title": "EcoFlow DELTA 3 Classic ポータブル電源 1024Wh グレー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fharukaze-shouten%2Fecoflow-delta3-classic.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/harukaze-shouten_ecoflow-delta3-classic",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 79800,
+     "shop": "playmusic",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop11%2Fb0g8dvfcpp-ecoflow-delta3classic.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 97579,
+     "shop": "プロキュアエース",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F747-7692.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

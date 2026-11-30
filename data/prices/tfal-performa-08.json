@@ -9,5 +9,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/patie_t-fal-011",
    "free_shipping": true
   }
+ },
+ {
+  "date": "2026-12-01",
+  "yahoo": {
+   "price": 3901,
+   "shop": "家具のソムリエ",
+   "title": "ティファール T-fal 電気ケトル パフォーマ ロック 0.8L KO1611JP KO1618JP / 800mL 電気ポット 湯沸かしポット 湯沸かし器 転倒お湯もれロック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpatie%2Ft-fal-011.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/patie_t-fal-011",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3901,
+     "shop": "ソムリエ@ギフト Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsomurie%2Ft-fal-011.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5787,
+     "shop": "Mes penates",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmes-penates%2Fb0f48gb5cp.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
