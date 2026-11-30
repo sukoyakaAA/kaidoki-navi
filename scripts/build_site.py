@@ -248,6 +248,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
 {f'<link rel="stylesheet" href="{url(f"static/theme-{THEME}.css", depth)}">' if THEME else ""}
 {analytics_tag()}
+{f'<meta name="google-site-verification" content="{e(SITE["google_site_verification"])}">' if SITE.get("google_site_verification") else ""}
 </head>
 <body>
 {sample_bar}
@@ -541,6 +542,18 @@ def build():
     for f in (OUT / "static").glob("*.body.html"):
         f.unlink()
     (OUT / ".nojekyll").write_text("")
+
+    # サイトマップ（Google Search Console に登録する）
+    base = SITE["base_url"].rstrip("/")
+    today = dt.datetime.now(JST).date().isoformat()
+    urls = [("", updated or today, "1.0")]
+    urls += [(f"category/{c['id']}.html", updated or today, "0.8") for c in CATS]
+    urls += [(f"item/{p['id']}.html", a["updated"], "0.6") for p, a in items]
+    urls += [("about.html", today, "0.3"), ("policy.html", today, "0.2")]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += [f"  <url><loc>{base}/{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for u, d, pr in urls]
+    sm.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     print(f"built {len(items)} items -> {OUT}")
 
 
