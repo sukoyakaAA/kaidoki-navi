@@ -28,6 +28,7 @@
 | `scripts/trend_report.py` | ランキングの記録から、順位が上がった商品・新登場の商品を一覧にする |
 | `content/trend.json` | 「いま注目の買い物」ページ（`trend.html`）の中身。Claude が編集する |
 | `content/guides/*.json` | 「買い時ガイド」の記事（`guide/<slug>.html`）。出典 `sources` 必須 |
+| `config/season_plan.json` | 季節の先読み表。需要が来る30〜60日前から記録を始める品目を月ごとに書いてある |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
@@ -67,7 +68,8 @@
 ## 定例作業
 
 ### 商品の追加（毎週月曜と金曜）
-1. `config/discover.json` に、まだ扱っていない種類のキーワードを4〜6個足して push する（候補収集が自動で動く）。終わるのを待ち、`git pull` で `data/candidates.json` を取り込む。
+0. **季節の先読み：** `config/season_plan.json` の**今月**（月の後半なら翌月も）の品目を確認する。判定には14日分、説得力のあるグラフには30日分の記録が要るので、需要が来る**30〜60日前**から記録を始めておく。追加する商品の半分以上は、この先読みの品目から選ぶ。
+1. `config/discover.json` に、まだ扱っていない種類のキーワード（先読みの品目を優先）を4〜6個足して push する（候補収集が自動で動く）。終わるのを待ち、`git pull` で `data/candidates.json` を取り込む。
 2. 候補をJANでまとめ、上の「商品選びの基準」で絞る。**1回に追加するのは4〜5商品（週に8〜10商品）。** 基準を満たす候補が足りないときは、無理に数を合わせず少なくてよい（質を優先）。 カテゴリが偏らないようにする。
 3. `config/products.json` に追加し、必要なら小分類も足す。
 4. `python scripts/build_site.py --local` でビルドが通ることを確かめる。
