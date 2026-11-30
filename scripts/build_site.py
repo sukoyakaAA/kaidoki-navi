@@ -531,6 +531,13 @@ def build():
   <div class="op">{yen(o["price"])}</div>
   <a class="btn" href="{e(o["url"])}" target="_blank" rel="sponsored noopener">{SOURCES[s]}で見る ›</a>
 </li>'''
+        # ほかの買い時商品：同じカテゴリから安くなっている順に3つ。足りなければ他カテゴリの買い時商品で埋める
+        same = sorted([pa for pa in items if pa[0]["category"] == p["category"] and pa[0]["id"] != p["id"]], key=rank)
+        others = sorted([pa for pa in items if pa[0]["category"] != p["category"]], key=rank)
+        rel = (same + [pa for pa in others if pa[1]["verdict"] in ("best", "good")])[:3]
+        related_html = (f'<section><div class="sec-head"><h2 class="sec">ほかの買い時商品</h2>'
+                        f'<a class="more-link" href="{url(f"category/{p["category"]}.html", 1)}">{e(CATNAME[p["category"]])}をもっと見る ›</a></div>'
+                        f'<div class="cards">{"".join(card(rp, ra, 1) for rp, ra in rel)}</div></section>') if rel else ""
         v_label, v_desc = VERDICTS[a["verdict"]]
         if a["verdict"] == "new":
             first = a["days"][0]["date"]
@@ -568,7 +575,8 @@ def build():
   <ul class="offers">{rows}</ul>
   <p class="small">{jdate(a["updated"])}時点の価格です。送料・ポイントは含みません。最新の価格はショップのページでご確認ください。</p>
 </section>
-<section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>'''
+<section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>
+{related_html}'''
         (OUT / "item" / f'{p["id"]}.html').write_text(
             page(p["name"], body, 1, desc=f'{p["name"]}の値段の動きと買い時。今日の最安値は{yen(cur["price"])}。', canonical=f'item/{p["id"]}.html'),
             encoding="utf-8")
