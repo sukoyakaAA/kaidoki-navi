@@ -36,7 +36,10 @@ def main() -> int:
         return 0
     today = dt.datetime.now(JST).date()
     result = {}
-    for cat, queries in QUERIES.items():
+    groups = {k: v for k, v in QUERIES.items() if not k.startswith("_")}
+    for name, qs in (QUERIES.get("_candidates") or {}).items():
+        groups[f"候補:{name}"] = qs  # 新カテゴリ候補の観測用
+    for cat, queries in groups.items():
         for q in queries:
             try:
                 data = http_get_json(f"{ENDPOINT}?{urllib.parse.urlencode({'appid': cid, 'query': q, 'limit': 30})}")

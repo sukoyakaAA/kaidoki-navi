@@ -24,7 +24,7 @@
 | `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開 |
 | `scripts/check_visits.py` | Cloudflare Web Analytics から閲覧数を取得して `data/visits.json` に記録。初めての閲覧があったら Issue でオーナーに通知 |
 | `.github/workflows/visits.yml` | 閲覧数の記録（1時間ごと） |
-| `scripts/fetch_trends.py` | Yahoo!ショッピングの高評価トレンドランキングを毎朝取得して `data/trends/<日付>.json` に保存（`config/trends.json` のキーワードごとに30位まで） |
+| `scripts/fetch_trends.py` | Yahoo!ショッピングの高評価トレンドランキングを毎朝取得して `data/trends/<日付>.json` に保存（`config/trends.json` のキーワードごとに30位まで。`_candidates` は新カテゴリ候補の観測用） |
 | `scripts/trend_report.py` | ランキングの記録から、順位が上がった商品・新登場の商品を一覧にする |
 | `content/trend.json` | 「いま注目の買い物」ページ（`trend.html`）の中身。Claude が編集する |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
@@ -89,6 +89,16 @@
 6. 当サイトで値段を記録している商品（`config/products.json` に同じJANがある）は、`product_id` を入れる（買い時の判定と商品ページへのリンクが出る）。
 7. ランキングで繰り返し上位に入る良いメーカー品は、「商品の追加」の候補にしてよい。
 8. `updated` を今日の日付にして、ビルドが通ることを確かめてからコミットする。
+
+### 新しいカテゴリの提案（月1回程度、報告の中で）
+カテゴリはオーナーの了承を得てから増やす。Claude は提案だけを行う。
+1. `config/trends.json` の `_candidates` に、候補カテゴリとその観測用キーワードがある（毎朝ランキングを記録している）。候補を増やしたいときは、ここにキーワードを足してよい。
+2. 提案するのは、次を満たすカテゴリ：
+   - ランキングの記録が**3週間以上**あり、上位の商品が**一時的ではなく継続して**入れ替わり・上昇している（`trend_report.py` を週ごとに比べて判断）。
+   - これから**季節の需要が高まる**時期に入る（例：秋に暖房、春に除湿・冷房、台風・地震の備えなど）。季節の理由は事実と一般的な時期だけを書く。
+   - 「商品選びの基準」を満たすメーカー品が**5〜10点**そろえられる。
+3. 報告の「オーナーに判断してほしいこと」に、カテゴリ名・提案の理由（ランキングの推移の要点と季節）・そろえる予定の商品の一覧を書く。
+4. オーナーがOKしたら、`config/categories.json` にカテゴリ（と小分類）を足し、`icon` 用のSVGを `build_site.py` の `ICON_PATHS` に追加し、商品をまとめて追加する。観測用キーワードは `_candidates` から本体のカテゴリへ移す。
 
 ### 報告
 作業の最後に、オーナー向けに短くまとめる。
