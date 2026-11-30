@@ -61,8 +61,14 @@ def pick_cheapest(cands: list[dict]) -> dict | None:
     if not cands:
         return None
     med = statistics.median(c["price"] for c in cands)
-    cands = [c for c in cands if c["price"] >= med * 0.45]
-    return min(cands, key=lambda c: c["price"])
+    cands = sorted([c for c in cands if c["price"] >= med * 0.45], key=lambda c: c["price"])
+    best, alts, shops = dict(cands[0]), [], {cands[0]["shop"]}
+    for c in cands[1:]:  # 同じショップの重複を除いて、次に安いお店を2つまで
+        if c["shop"] not in shops and len(alts) < 2:
+            shops.add(c["shop"])
+            alts.append({k: c.get(k) for k in ("price", "shop", "url", "free_shipping", "ship")})
+    best["alts"] = alts
+    return best
 
 
 def first_image(urls) -> str:
@@ -108,6 +114,7 @@ def fetch_rakuten(product: dict) -> dict | None:
                 "url": it.get("affiliateUrl") or it.get("itemUrl", ""),
                 "image": first_image(it.get("mediumImageUrls")),
                 "free_shipping": it.get("postageFlag") == 0,
+                "ship": "free" if it.get("postageFlag") == 0 else "extra",
             })
     return pick_cheapest(cands)
 
@@ -151,6 +158,7 @@ def _yahoo_search(cid: str, product: dict, extra: dict) -> dict | None:
                 "url": vc_link(it.get("url", "")),
                 "image": (it.get("image") or {}).get("medium", ""),
                 "free_shipping": (it.get("shipping") or {}).get("code") == 2,
+                "ship": {2: "free", 3: "conditional"}.get((it.get("shipping") or {}).get("code"), "extra"),
             })
     return pick_cheapest(cands)
 

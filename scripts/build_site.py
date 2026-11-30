@@ -544,10 +544,16 @@ def build():
     for p, a in items:
         cur = a["current"]
         offers = sorted(cur["offers"].items(), key=lambda x: x[1]["price"])
+        listing = sorted([(src, o) for src, o in cur["offers"].items()]
+                         + [(src, a) for src, o in cur["offers"].items() for a in o.get("alts", [])],
+                         key=lambda x: x[1]["price"])
         rows = ""
-        for i, (s, o) in enumerate(offers):
-            ship = '<span class="ship">送料無料</span>' if o.get("free_shipping") else ""
-            top = '<span class="cheapest">最安</span>' if i == 0 and len(offers) > 1 else ""
+        for i, (s, o) in enumerate(listing):
+            kind = o.get("ship") or ("free" if o.get("free_shipping") else "extra")
+            ship = {"free": '<span class="ship">送料無料</span>',
+                    "conditional": '<span class="ship ship-c">条件付き送料無料</span>',
+                    "extra": '<span class="ship ship-x">送料別</span>'}[kind]
+            top = '<span class="cheapest">最安</span>' if i == 0 and len(listing) > 1 else ""
             rows += f'''<li class="offer{' top' if i == 0 else ''}">
   <div class="o-shop"><strong class="src">{SOURCES[s]}</strong>{top}<span class="shop">{e(o.get("shop", ""))}</span>{ship}</div>
   <div class="op">{yen(o["price"])}</div>
@@ -593,9 +599,9 @@ def build():
 </div>
 {history_html}
 <section class="panel">
-  <h2 class="sec">ショップごとの値段</h2>
+  <h2 class="sec">ショップごとの値段（安い順）</h2>
   <ul class="offers">{rows}</ul>
-  <p class="small">{jdate(a["updated"])}時点の価格です。送料・ポイントは含みません。最新の価格はショップのページでご確認ください。</p>
+  <p class="small">{jdate(a["updated"])}時点の価格です。表示価格に送料・ポイントは含みません。「送料別」のお店の送料の金額と、最新の価格は、ショップのページでご確認ください。</p>
 </section>
 <section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>
 {related_html}'''

@@ -37,7 +37,9 @@ def main():
             hist.append({
                 "date": d.isoformat(),
                 "rakuten": {"price": int(r), "shop": "サンプルショップA", "title": p["name"], "url": "#", "image": "", "free_shipping": True},
-                "yahoo": {"price": int(y), "shop": "サンプルストアB", "title": p["name"], "url": "#", "image": "", "free_shipping": False},
+                "yahoo": {"price": int(y), "shop": "サンプルストアB", "title": p["name"], "url": "#", "image": "", "free_shipping": False,
+                          "alts": [{"price": int(round(y * 1.012, -1)), "shop": "サンプルストアC", "url": "#", "free_shipping": False, "ship": "conditional"},
+                                   {"price": int(round(y * 1.035, -1)), "shop": "サンプルストアD", "url": "#", "free_shipping": True, "ship": "free"}]},
             })
         (OUT / f"{p['id']}.json").write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
     print("sample data written")

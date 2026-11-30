@@ -320,3 +320,9 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .glist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .glist a { display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: var(--ink); font-weight: 700; line-height: 1.6; }
 .glist a .ic { color: var(--accent); width: 1.5em; height: 1.5em; }
+
+.ship-c { background: #fff4dc; color: #8a5a00; }
+.ship-x { background: #f1f1ee; color: var(--sub); font-weight: 700; }
+.offer .op { white-space: nowrap; }
+.o-shop .src { white-space: nowrap; }
+@media (max-width: 640px) { .o-shop .src { font-size: .92rem; } .offer .op { font-size: 1.3rem; } }
