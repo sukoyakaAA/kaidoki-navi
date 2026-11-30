@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config/site.json").read_text(encoding="utf-8"))
 PRODUCTS = json.loads((ROOT / "config/products.json").read_text(encoding="utf-8"))
 PRICES_DIR = ROOT / "data/prices"
+WATCH_DIR = ROOT / "data/watch"
 JST = dt.timezone(dt.timedelta(hours=9))
 YAHOO_ENDPOINT = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
 
@@ -154,30 +155,54 @@ def _yahoo_search(cid: str, product: dict, extra: dict) -> dict | None:
     return pick_cheapest(cands)
 
 
+def record(p: dict, out_dir: Path, today: str, cutoff: str) -> tuple[bool, int]:
+    """1商品の最安値を取得して out_dir/<id>.json に追記する。(記録できたか, エラー数) を返す。"""
+    entry, errors = {"date": today}, 0
+    sources = []
+    if os.environ.get("RAKUTEN_APP_ID") and os.environ.get("RAKUTEN_ACCESS_KEY"):
+        sources.append(("rakuten", fetch_rakuten))
+    if os.environ.get("YAHOO_CLIENT_ID"):
+        sources.append(("yahoo", fetch_yahoo))
+    for source, fn in sources:
+        try:
+            r = fn(p)
+            if r:
+                entry[source] = r
+        except Exception as e:  # 1商品・1ショップの失敗で全体を止めない
+            errors += 1
+            print(f"[warn] {p['id']} {source}: {e}", file=sys.stderr)
+        time.sleep(1.1)  # 各APIの毎秒1回程度の制限に合わせる
+    if len(entry) == 1:
+        return False, errors
+    path = out_dir / f"{p['id']}.json"
+    hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    hist = [h for h in hist if h["date"] != today and h["date"] >= cutoff] + [entry]
+    path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+    return True, errors
+
+
 def main() -> int:
     today = dt.datetime.now(JST).date().isoformat()
     cutoff = (dt.datetime.now(JST).date() - dt.timedelta(days=CONFIG["history_days"])).isoformat()
     errors = 0
+    # 1) サイトに載せる商品
     for p in PRODUCTS:
         if p.get("sample") or not (p.get("keyword") or p.get("jan")):
             continue
-        entry = {"date": today}
-        for source, fn in (("rakuten", fetch_rakuten), ("yahoo", fetch_yahoo)):
-            try:
-                r = fn(p)
-                if r:
-                    entry[source] = r
-            except Exception as e:  # 1商品・1ショップの失敗で全体を止めない
-                errors += 1
-                print(f"[warn] {p['id']} {source}: {e}", file=sys.stderr)
-            time.sleep(1.1)  # 各APIの毎秒1回程度の制限に合わせる
-        if len(entry) == 1:
-            continue
-        path = PRICES_DIR / f"{p['id']}.json"
-        hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
-        hist = [h for h in hist if h["date"] != today and h["date"] >= cutoff] + [entry]
-        path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"[ok] {p['id']}: " + ", ".join(f"{s}={entry[s]['price']}" for s in ("rakuten", "yahoo") if s in entry))
+        ok, err = record(p, PRICES_DIR, today, cutoff)
+        errors += err
+        if ok:
+            print(f"[ok] {p['id']}")
+    # 2) 控えリスト（サイトには載せず、裏で値段だけ記録する）
+    watch_file = ROOT / "config/watchlist.json"
+    if watch_file.exists():
+        WATCH_DIR.mkdir(parents=True, exist_ok=True)
+        n = 0
+        for w in json.loads(watch_file.read_text(encoding="utf-8")):
+            ok, err = record(w, WATCH_DIR, today, cutoff)
+            errors += err
+            n += ok
+        print(f"[watch] {n}件を記録")
     return 1 if errors and os.environ.get("STRICT") else 0
 
 

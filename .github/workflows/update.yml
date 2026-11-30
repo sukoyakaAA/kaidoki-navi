@@ -49,12 +49,17 @@ jobs:
           VC_PID: ${{ secrets.VC_PID }}
         run: python scripts/fetch_trends.py
 
+      - name: 控えリストを更新
+        if: github.event_name != 'push'
+        run: python scripts/update_watchlist.py
+
       - name: 価格データを保存
         if: github.event_name != 'push'
         run: |
           git config user.name "kaidoki-bot"
           git config user.email "kaidoki-bot@users.noreply.github.com"
-          git add data/prices data/trends
+          git add data
+          [ -f config/watchlist.json ] && git add config/watchlist.json
           git diff --cached --quiet || git commit -m "価格データ更新 $(TZ=Asia/Tokyo date +%F)"
           git pull --rebase origin main && git push
 
