@@ -324,7 +324,7 @@ def analytics_tag() -> str:
             "if(q.indexOf('owner=1')>=0)localStorage.setItem('kaidoki-owner','1');"
             "if(q.indexOf('owner=0')>=0)localStorage.removeItem('kaidoki-owner');"
             "if(localStorage.getItem('kaidoki-owner')==='1')return;}catch(e){}"
-            "var s=document.createElement('script');s.defer=true;"
+            "var s=document.createElement('script');s.type='module';"
             "s.src='https://static.cloudflareinsights.com/beacon.min.js';"
             f"s.setAttribute('data-cf-beacon','{{\"token\": \"{token}\"}}');"
             "document.head.appendChild(s);})();</script>")
