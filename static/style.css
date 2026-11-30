@@ -326,3 +326,9 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .offer .op { white-space: nowrap; }
 .o-shop .src { white-space: nowrap; }
 @media (max-width: 640px) { .o-shop .src { font-size: .92rem; } .offer .op { font-size: 1.3rem; } }
+
+/* ほかのお店でも確かめる */
+.oshops { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-top: 10px; }
+.oshop { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--paper); color: var(--navy); font-weight: 700; text-decoration: none; text-align: center; }
+.oshop:hover { border-color: var(--navy-2); }
+@media (max-width: 640px) { .oshops { grid-template-columns: 1fr 1fr; } .oshop { font-size: .92rem; } }

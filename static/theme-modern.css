@@ -114,3 +114,5 @@ nav.cats a.nav-trend .ic { color: #fff; }
 .gbadge { background: linear-gradient(135deg, #4b4fd1, #7b5cff); }
 .gtable th { background: #f1f2f8; }
 .glist a { border-radius: 20px; }
+
+.oshop { border-radius: 999px; border-color: #e7e9f2; box-shadow: 0 2px 8px rgba(43,47,119,.06); }

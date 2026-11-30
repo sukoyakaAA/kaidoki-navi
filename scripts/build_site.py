@@ -10,6 +10,7 @@ import datetime as dt
 import html
 import json
 import shutil
+import re
 import statistics
 import sys
 import urllib.parse
@@ -52,6 +53,33 @@ def shop_url(u: str) -> str:
         return u
     q = urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
     return q.get("vc_url", [u])[0]
+
+
+def search_query(p: dict) -> str:
+    """ほかのお店で検索するための言葉。型番があれば「メーカー名＋型番」、なければ商品名（括弧の中は除く）。"""
+    name = re.sub(r"[（(].*?[)）]", "", p["name"]).strip()
+    generic = {"USB-C", "USB-A", "IH", "LED", "PD"}
+    models = [m for m in re.findall(r"[A-Z][A-Z0-9]*-[A-Z0-9-]+|[A-Z]{2,}[0-9][A-Z0-9]*", name) if m not in generic]
+    maker = name.split()[0]
+    return f"{maker} {models[-1]}" if models else name
+
+
+def other_shops(p: dict) -> str:
+    """値段は載せずに、ほかのお店の検索結果へのリンクだけを並べる（各社の値段を勝手に集めることはしない）。"""
+    q = search_query(p)
+    qe = urllib.parse.quote(q)
+    rakuten = f"https://search.rakuten.co.jp/search/mall/{qe}/"
+    aff = SITE.get("rakuten_affiliate_id")
+    if aff:
+        rakuten = f"https://hb.afl.rakuten.co.jp/hgc/{aff}/?pc={urllib.parse.quote(rakuten, safe='')}"
+    shops = [("楽天市場", rakuten, "sponsored noopener"),
+             ("Amazon", f"https://www.amazon.co.jp/s?k={qe}", "nofollow noopener"),
+             ("ヨドバシ", f"https://www.yodobashi.com/?word={qe}", "nofollow noopener"),
+             ("ビックカメラ", f"https://www.biccamera.com/bc/category/?q={qe}", "nofollow noopener")]
+    btns = "".join(f'<a class="oshop" href="{e(u)}" target="_blank" rel="{r}">{e(n)} ›</a>' for n, u, r in shops)
+    return (f'<section class="panel"><h2 class="sec">ほかのお店でも確かめる</h2>'
+            f'<p class="small">「{e(q)}」で各お店の検索結果を開きます。値段はリンク先でご確認ください。'
+            f'楽天市場へのリンクはアフィリエイトリンクです。</p><div class="oshops">{btns}</div></section>')
 
 
 def yen(n: float) -> str:
@@ -603,6 +631,7 @@ def build():
   <ul class="offers">{rows}</ul>
   <p class="small">{jdate(a["updated"])}時点の価格です。表示価格に送料・ポイントは含みません。「送料別」のお店の送料の金額と、最新の価格は、ショップのページでご確認ください。</p>
 </section>
+{other_shops(p)}
 <section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>
 {related_html}'''
         (OUT / "item" / f'{p["id"]}.html').write_text(

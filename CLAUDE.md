@@ -36,6 +36,7 @@
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
 - `config/site.json` の `vc_active` が `false` の間は、Yahoo!ショッピングへのリンクから報酬リンク（バリューコマース経由）を外して、商品ページへ直接つないでいる（バリューコマースのサイト審査中は報酬リンクが無効でエラーページになるため）。オーナーから審査が通ったと連絡があったら `true` にする。
+- 商品ページの「ほかのお店でも確かめる」は、楽天市場・Amazon・ヨドバシ・ビックカメラの**検索結果へのリンクだけ**を置いている（値段は集めない）。楽天市場へのリンクには `config/site.json` の `rakuten_affiliate_id` を付けている。楽天のAPIがつながったら、楽天の値段は「ショップごとの値段」に並ぶ。
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
 - この作業環境からは楽天・Yahoo!の API に接続できない。API を使う処理は GitHub Actions で動かす。
 - ワークフローの手動実行：`gh api -X POST repos/sukoyakaAA/kaidoki-navi/actions/workflows/<ファイル名>/dispatches -f ref=main`
