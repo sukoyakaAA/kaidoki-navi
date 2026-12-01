@@ -292,6 +292,10 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="{url('static/favicon.ico', depth)}" sizes="any">
+<link rel="icon" type="image/png" href="{url('static/favicon-32.png', depth)}" sizes="32x32">
+<link rel="icon" type="image/png" href="{url('static/favicon-192.png', depth)}" sizes="192x192">
+<link rel="apple-touch-icon" href="{url('static/apple-touch-icon.png', depth)}">
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
 {f'<link rel="stylesheet" href="{url(f"static/theme-{THEME}.css", depth)}">' if THEME else ""}
 {analytics_tag()}
