@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import statistics
 import sys
 import time
@@ -29,6 +30,12 @@ PRICES_DIR = ROOT / "data/prices"
 WATCH_DIR = ROOT / "data/watch"
 JST = dt.timezone(dt.timedelta(hours=9))
 YAHOO_ENDPOINT = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
+# 中古枠を出すカテゴリ（日用品・消耗品は中古で買うものではないので出さない）
+USED_CATEGORIES = {"kaden", "gadget"}
+# 楽天には新品・中古の区別がないので、出品名に含まれるこれらの言葉で中古と判断する
+USED_WORDS = ["中古", "ユーズド", "リユース", "再生品", "整備品", "リファービッシュ", "開封品", "美品"]
+# 中古枠を探すときは、中古であることを示す言葉は除外しない
+USED_OK_WORDS = {"中古", "未使用", "展示品", "アウトレット", "訳あり"}
 
 
 def http_get_json(url: str, headers: dict | None = None, retries: int = 3) -> dict:
@@ -46,11 +53,23 @@ def http_get_json(url: str, headers: dict | None = None, retries: int = 3) -> di
     raise RuntimeError("retries exhausted")
 
 
-def acceptable(name: str, price: int, product: dict) -> bool:
+def looks_used(name: str) -> bool:
+    # 「USED」は英単語の一部（FOCUSED など）に反応しないよう、前後が英字でないときだけ中古とみなす
+    return any(w in name for w in USED_WORDS) or re.search(r"(?<![A-Za-z])used(?![A-Za-z])", name, re.I) is not None
+
+
+def acceptable(name: str, price: int, product: dict, used: bool = False) -> bool:
     lo, hi = product.get("price_range", [0, 10**9])
+    if used:
+        lo = int(lo * 0.3)  # 中古は新品よりかなり安いことがある
     if not (lo <= price <= hi):
         return False
-    if any(w and w in name for w in product.get("exclude_words", [])):
+    if not used and looks_used(name):
+        return False  # 新品の枠に、中古らしい出品を入れない
+    excl = product.get("exclude_words", [])
+    if used:
+        excl = [w for w in excl if w not in USED_OK_WORDS]
+    if any(w and w in name for w in excl):
         return False
     req = product.get("require_words") or []
     return not req or any(w in name for w in req)
@@ -79,7 +98,7 @@ def first_image(urls) -> str:
     return u if isinstance(u, str) else u.get("imageUrl", "")
 
 
-def fetch_rakuten(product: dict) -> dict | None:
+def fetch_rakuten(product: dict, used: bool = False) -> dict | None:
     app_id = os.environ.get("RAKUTEN_APP_ID")
     key = os.environ.get("RAKUTEN_ACCESS_KEY")
     if not (app_id and key):
@@ -106,7 +125,9 @@ def fetch_rakuten(product: dict) -> dict | None:
         it = it.get("Item", it)
         price = int(it.get("itemPrice", 0))
         name = it.get("itemName", "")
-        if acceptable(name, price, product):
+        if used and not looks_used(name):
+            continue  # 楽天は出品名に「中古」などとあるものだけを中古として扱う
+        if acceptable(name, price, product, used):
             cands.append({
                 "price": price,
                 "shop": it.get("shopName", ""),
@@ -128,29 +149,35 @@ def vc_link(item_url: str) -> str:
             + urllib.parse.urlencode({"sid": sid, "pid": pid, "vc_url": item_url}))
 
 
-def fetch_yahoo(product: dict) -> dict | None:
+def fetch_yahoo(product: dict, used: bool = False) -> dict | None:
     cid = os.environ.get("YAHOO_CLIENT_ID")
     if not cid:
         return None
     r = None
     if product.get("jan"):
-        r = _yahoo_search(cid, product, {"jan_code": product["jan"]})
+        r = _yahoo_search(cid, product, {"jan_code": product["jan"]}, used)
     if r is None and product.get("keyword"):
         # JANで見つからない日は、keyword で探し直す（別商品を拾わないよう require_words / price_range と併用する）
         if product.get("jan"):
             time.sleep(1.1)
-        r = _yahoo_search(cid, product, {"query": product["keyword"]})
+        r = _yahoo_search(cid, product, {"query": product["keyword"]}, used)
     return r
 
 
-def _yahoo_search(cid: str, product: dict, extra: dict) -> dict | None:
-    params = {"appid": cid, "results": 30, "sort": "+price", "in_stock": "true", **extra}
+def _yahoo_search(cid: str, product: dict, extra: dict, used: bool = False) -> dict | None:
+    want = "used" if used else "new"
+    params = {"appid": cid, "results": 30, "sort": "+price", "in_stock": "true", "condition": want, **extra}
     data = http_get_json(f"{YAHOO_ENDPOINT}?{urllib.parse.urlencode(params)}")
     cands = []
     for it in data.get("hits", []):
         price = int(it.get("price", 0))
         name = it.get("name", "")
-        if acceptable(name, price, product):
+        cond = it.get("condition")
+        if cond and cond != want:
+            continue  # 念のため、出品の状態でも確かめる
+        if used and cond is None and not looks_used(name):
+            continue
+        if acceptable(name, price, product, used):
             cands.append({
                 "price": price,
                 "shop": (it.get("seller") or {}).get("name", ""),
@@ -163,7 +190,27 @@ def _yahoo_search(cid: str, product: dict, extra: dict) -> dict | None:
     return pick_cheapest(cands)
 
 
-def record(p: dict, out_dir: Path, today: str, cutoff: str) -> tuple[bool, int]:
+def fetch_used(p: dict) -> tuple[dict | None, int]:
+    """中古の最安値（参考）。楽天・Yahoo!の中古の出品から、いちばん安いものを1つだけ返す。"""
+    found, errors = [], 0
+    sources = []
+    if os.environ.get("RAKUTEN_APP_ID") and os.environ.get("RAKUTEN_ACCESS_KEY"):
+        sources.append(("rakuten", fetch_rakuten))
+    if os.environ.get("YAHOO_CLIENT_ID"):
+        sources.append(("yahoo", fetch_yahoo))
+    for source, fn in sources:
+        try:
+            r = fn(p, used=True)
+            if r:
+                found.append({"src": source, **{k: r.get(k) for k in ("price", "shop", "title", "url", "image", "ship")}})
+        except Exception as e:
+            errors += 1
+            print(f"[warn] {p['id']} {source}(中古): {e}", file=sys.stderr)
+        time.sleep(1.1)
+    return (min(found, key=lambda x: x["price"]) if found else None), errors
+
+
+def record(p: dict, out_dir: Path, today: str, cutoff: str, with_used: bool = False) -> tuple[bool, int]:
     """1商品の最安値を取得して out_dir/<id>.json に追記する。(記録できたか, エラー数) を返す。"""
     entry, errors = {"date": today}, 0
     sources = []
@@ -182,6 +229,11 @@ def record(p: dict, out_dir: Path, today: str, cutoff: str) -> tuple[bool, int]:
         time.sleep(1.1)  # 各APIの毎秒1回程度の制限に合わせる
     if len(entry) == 1:
         return False, errors
+    if with_used and p.get("category") in USED_CATEGORIES:
+        u, err = fetch_used(p)
+        errors += err
+        if u:
+            entry["used"] = u  # 判定には使わない（build_site.py は rakuten / yahoo だけを見る）
     path = out_dir / f"{p['id']}.json"
     hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     hist = [h for h in hist if h["date"] != today and h["date"] >= cutoff] + [entry]
@@ -197,7 +249,7 @@ def main() -> int:
     for p in PRODUCTS:
         if p.get("sample") or not (p.get("keyword") or p.get("jan")):
             continue
-        ok, err = record(p, PRICES_DIR, today, cutoff)
+        ok, err = record(p, PRICES_DIR, today, cutoff, with_used=True)
         errors += err
         if ok:
             print(f"[ok] {p['id']}")

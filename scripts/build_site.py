@@ -82,6 +82,23 @@ def other_shops(p: dict) -> str:
             f'楽天市場へのリンクはアフィリエイトリンクです。</p><div class="oshops">{btns}</div></section>')
 
 
+def used_panel(p: dict, cur: dict) -> str:
+    """中古の最安値（参考）。家電・ガジェットだけ。買い時の判定には使わない。"""
+    u = cur.get("used")
+    if p.get("category") not in ("kaden", "gadget") or not u:
+        return ""
+    src = SOURCES.get(u.get("src"), "")
+    return f'''<section class="panel used-panel">
+  <h2 class="sec">中古の最安値（参考）</h2>
+  <ul class="offers"><li class="offer">
+  <div class="o-shop"><strong class="src">{src}</strong><span class="used-tag">中古</span><span class="shop">{e(u.get("shop", ""))}</span></div>
+  <div class="op">{yen(u["price"])}</div>
+  <a class="btn btn-sub" href="{e(shop_url(u["url"]))}" target="_blank" rel="sponsored noopener">{src}で見る ›</a>
+</li></ul>
+  <p class="small">中古品です。傷や付属品の有無など、状態は1点ずつ違います。購入前にお店のページで必ずご確認ください。この値段は買い時の判定には含めていません（判定は新品の値段だけで行っています）。</p>
+</section>'''
+
+
 def yen(n: float) -> str:
     return f"{int(round(n)):,}円"
 
@@ -138,7 +155,8 @@ def analyze(hist: list[dict]) -> dict | None:
         offers = [(s, h[s]) for s in SOURCES if s in h]
         if offers:
             _, best = min(offers, key=lambda x: x[1]["price"])
-            days.append({"date": h["date"], "price": best["price"], "offers": dict(offers)})
+            # 中古（h["used"]）は判定・グラフには使わず、商品ページの参考枠にだけ出す
+            days.append({"date": h["date"], "price": best["price"], "offers": dict(offers), "used": h.get("used")})
     if not days:
         return None
     days.sort(key=lambda d: d["date"])
@@ -635,6 +653,7 @@ def build():
   <ul class="offers">{rows}</ul>
   <p class="small">{jdate(a["updated"])}時点の価格です。表示価格に送料・ポイントは含みません。「送料別」のお店の送料の金額と、最新の価格は、ショップのページでご確認ください。</p>
 </section>
+{used_panel(p, cur)}
 {other_shops(p)}
 <section class="memo"><h2 class="sec">ひとことメモ</h2><p>{e(p.get("note", ""))}</p></section>
 {related_html}'''

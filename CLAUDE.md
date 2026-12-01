@@ -20,6 +20,7 @@
 | `scripts/discover.py` | Yahoo!でレビューの多い商品を集めて `data/candidates.json` に保存 |
 | `scripts/build_site.py` | サイトを `site/` に生成 |
 | `scripts/check_data.py` | 価格データの点検 |
+| `scripts/clean_used.py` + `.github/workflows/clean_used.yml` | これまでの記録から中古の出品を取り除く後片付け（手動実行。2026-12-02 に一度実行） |
 | `static/style.css` + `static/theme-modern.css` | デザイン。`config/site.json` の `theme` で今どき風テーマ（明るい配色・オレンジ〜ピンクの差し色）を重ねている |
 | `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開 |
 | `scripts/check_visits.py` | Cloudflare Web Analytics から閲覧数を取得して `data/visits.json` に記録。初めての閲覧があったら Issue でオーナーに通知 |
@@ -37,6 +38,7 @@
 
 - `config/site.json` の `vc_active` は `true`（2026-12-01 にバリューコマースのサイト審査が通った）。Yahoo!ショッピングへのリンクはバリューコマース経由の報酬リンクになっている。`false` にすると報酬リンクを外して商品ページへ直接つなぐ。
 - 商品ページの「ほかのお店でも確かめる」は、楽天市場・Amazon・ヨドバシ・ビックカメラの**検索結果へのリンクだけ**を置いている（値段は集めない）。楽天市場へのリンクには `config/site.json` の `rakuten_affiliate_id` を付けている。楽天のAPIがつながったら、楽天の値段は「ショップごとの値段」に並ぶ。
+- **新品と中古は分けて扱う（2026-12-02 オーナーの方針）。** 買い時の判定・グラフ・「ショップごとの値段」は**新品だけ**で出す（Yahoo!は `condition=new` で取得、楽天は出品名に「中古」などがあるものを除く）。家電・ガジェットだけ、商品ページに「中古の最安値（参考）」を別枠で載せる（`data/prices/<id>.json` の `used`。判定には使わない）。日用品・消耗品には中古枠を出さない。
 - API キーは GitHub の Secrets にある。**キーの値を読もうとしたり、ファイルやチャットに書いたりしない。**
 - この作業環境からは楽天・Yahoo!の API に接続できない。API を使う処理は GitHub Actions で動かす。
 - ワークフローの手動実行：`gh api -X POST repos/sukoyakaAA/kaidoki-navi/actions/workflows/<ファイル名>/dispatches -f ref=main`

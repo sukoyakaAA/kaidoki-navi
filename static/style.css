@@ -332,3 +332,9 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .oshop { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--paper); color: var(--navy); font-weight: 700; text-decoration: none; text-align: center; }
 .oshop:hover { border-color: var(--navy-2); }
 @media (max-width: 640px) { .oshops { grid-template-columns: 1fr 1fr; } .oshop { font-size: .92rem; } }
+
+/* 中古の最安値（参考）：新品より目立たせない */
+.used-panel { background: #f6f6f4; }
+.used-tag { font-size: .78rem; font-weight: 700; color: #555; background: #e2e2de; padding: 2px 8px; border-radius: 6px; margin-right: 8px; }
+.used-panel .btn.btn-sub { background: #fff; color: #333; border: 2px solid #bbb; box-shadow: none; }
+.used-panel .btn.btn-sub:hover { background: #f0f0ee; }
