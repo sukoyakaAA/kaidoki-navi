@@ -87,6 +87,8 @@ def used_panel(p: dict, cur: dict) -> str:
     u = cur.get("used")
     if p.get("category") not in ("kaden", "gadget") or not u:
         return ""
+    if u["price"] >= cur["price"]:
+        return ""  # 新品より高い中古は載せても意味がないので出さない
     src = SOURCES.get(u.get("src"), "")
     return f'''<section class="panel used-panel">
   <h2 class="sec">中古の最安値（参考）</h2>
