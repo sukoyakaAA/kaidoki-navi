@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 14148,
+   "shop": "onHOME(オンホーム)",
+   "title": "アラジン　遠赤グラファイトヒーター　AEH-G1000B G　グリーン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonhome%2F181584.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/onhome_181584",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14286,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4962365031968.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14289,
+     "shop": "JetPrice",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb122lm.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

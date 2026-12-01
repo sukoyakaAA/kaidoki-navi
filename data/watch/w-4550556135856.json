@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 20470,
+   "shop": "モバイル販売",
+   "title": "【新品】シャープ KC-T50-W 加湿空気清浄機 [ホワイト系]【日曜日以外即日発送】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4550556135856.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaikyou_4550556135856",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20700,
+     "shop": "サンサン マーケット",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fkc-t50-w-hakoitami.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20980,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

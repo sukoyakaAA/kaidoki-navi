@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 2997,
+   "shop": "爽快ドラッグ",
+   "title": "アリエール 洗濯洗剤 ジェルボール プロ 部屋干し＆スポーツ 詰め替え ( 89個入 )/ アリエール ジェルボール",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176284914.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4987176284914",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2997,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fnw69933%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3019,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4987176284914.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
+ }
+]

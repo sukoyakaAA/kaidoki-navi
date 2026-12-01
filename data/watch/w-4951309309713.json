@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 24624,
+   "shop": "エクセレントショップ",
+   "title": "ガスファンヒーター (都市ガス用/木造11畳・コンクリ15畳まで) ( ガスホースは別売です)　SRC-365E",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F8294173.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj30_8294173",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 24624,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F8294173.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 24624,
+     "shop": "RING RING",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj28%2F8294173.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 1499,
+   "shop": "DENDEN Yahoo!店",
+   "title": "水 天然水 ミネラルウォーター 24本 500ml 富士山 国産 軟水 まとめ買い ケース セット 富士山の天然水 500ml×24 アイリスフーズ 代引き不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgardenliving-y%2F310787.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gardenliving-y_310787",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1499,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F310787.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1499,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

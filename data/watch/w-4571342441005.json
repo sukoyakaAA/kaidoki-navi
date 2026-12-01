@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 1452,
+   "shop": "サンサンスポンジ公式店",
+   "title": "サンサンスポンジ キッチンスポンジ スポンジ Lサイズ 色が選べる お風呂 浴室 掃除 清掃 食器洗い 食器 皿洗い キッチン 台所 送料無料 公式ストア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunsunsponge%2Ftssbl4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunsunsponge_tssbl4",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1584,
+     "shop": "MMKオンライン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmmk-online%2F4571342441005.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1634,
+     "shop": "LIKE.ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fririnana%2F172b115dc08.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

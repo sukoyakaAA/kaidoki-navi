@@ -19,5 +19,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 12500,
+   "shop": "ナノビッグ ヤフー店",
+   "title": "2027年新モデル Orage RR11 掃除機 コードレス コードレス掃除機 人気 自立 自走式 サイクロン式 クリーナー 強力吸引 充電式 軽量 ハンディ掃除機 スティック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanobig%2Fcleaner-cordless-rr11.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nanobig_cleaner-cordless-rr11",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12500,
+     "shop": "テレビショップ フュージョン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvfusion%2Fcleaner-cordless-rr11.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
