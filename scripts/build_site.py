@@ -237,16 +237,58 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
     imin = prices.index(lo)
     ya = Y(avg)
     return f'''<svg viewBox="0 0 {W} {H}" role="img" aria-label="直近{len(pts)}日の最安値の推移グラフ" class="chart {cls}">
-<defs><linearGradient id="ga-{cls}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c4f7c" stop-opacity=".22"/><stop offset="1" stop-color="#2c4f7c" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="ga-{cls.replace(" ", "-")}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c4f7c" stop-opacity=".22"/><stop offset="1" stop-color="#2c4f7c" stop-opacity="0"/></linearGradient></defs>
 {grid}
 <line x1="{L}" x2="{W-R}" y1="{ya:.1f}" y2="{ya:.1f}" class="avg"/>
-<polygon points="{area}" fill="url(#ga-{cls})"/>
+<polygon points="{area}" fill="url(#ga-{cls.replace(" ", "-")})"/>
 <polyline points="{line}" class="line"/>
 <text x="{L+8}" y="{ya-8:.1f}" class="avgt">平均 {yen(avg)}</text>
 <circle cx="{X(imin):.1f}" cy="{Y(lo):.1f}" r="6" class="dmin"/>
 <circle cx="{X(last):.1f}" cy="{Y(prices[-1]):.1f}" r="8" class="dcur"/>
 {labels}
 </svg>'''
+
+
+# ---------- トップの「表示の例」 ----------
+
+def demo_html(today: str) -> str:
+    """トップページで、商品ページの表示を見本として見せる。値段は架空の例（実在の商品ではない）。"""
+    import math
+    end = dt.date.fromisoformat(today)
+    prices = []
+    for i in range(90):
+        base = 15800 - 900 * math.sin(i / 9) + 500 * math.sin(i / 3.3)
+        if 30 <= i < 42:
+            base -= 1200  # 途中で一度セール
+        if i >= 84:
+            base = 13900 - (i - 84) * 190  # 最後に値下がり
+        prices.append(int(round(base, -1)))
+    prices[-1] = min(prices) - 10
+    hist = [{"date": (end - dt.timedelta(days=89 - i)).isoformat(), "yahoo": {"price": pr}} for i, pr in enumerate(prices)]
+    a = analyze(hist)
+    marks = "".join(f'<li>{badge(k)}<span>{e(VERDICTS[k][1])}</span></li>' for k in ("best", "good", "usual", "wait"))
+    return f'''<section class="demo">
+  <div class="sec-head"><h2 class="sec">こんなふうに表示します</h2></div>
+  <p class="demo-lead">商品ごとに毎日の最安値を記録して、直近90日とくらべた「買い時マーク」を付けます。</p>
+  <ul class="demo-marks">{marks}</ul>
+  <div class="demo-card">
+    <p class="demo-tag">表示の例（イメージ）</p>
+    <section class="verdict v-{a["verdict"]}">
+      <p class="vl">{VERDICTS[a["verdict"]][0]}</p>
+      <p class="vd">{e(VERDICTS[a["verdict"]][1])}</p>
+      <p class="vp"><span>今日の最安値</span><strong>{yen(a["current"]["price"])}</strong></p>
+      {meter(a, big=True)}
+    </section>
+    <div class="stats">
+      <div><span>90日の最安値</span><strong>{yen(a["min"])}</strong></div>
+      <div><span>90日の平均</span><strong>{yen(a["avg"])}</strong></div>
+      <div><span>90日の最高値</span><strong>{yen(a["max"])}</strong></div>
+    </div>
+    {chart_svg(a["days"], a["avg"], cls="wide demo-c")}{chart_svg(a["days"], a["avg"], 420, 320, "narrow demo-c")}
+    <p class="cap"><span class="k kc"></span>今日の値段　<span class="k km"></span>90日でいちばん安かった日　<span class="k ka"></span>平均</p>
+    <p class="small">※ 見本のための架空の値段です。実際の商品の値段ではありません。</p>
+  </div>
+</section>'''
 
 
 # ---------- 共通部品 ----------
@@ -342,6 +384,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
     </div>
   </nav>
 </header>
+<script>(function(){{var h=document.querySelector("header.site .head");function f(){{document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px");}}f();addEventListener("resize",f);}})();</script>
 <main class="wrap">
 {body}
 </main>
@@ -536,19 +579,42 @@ def build():
     </ul>
   </div>
   <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 320 220">
-      <rect x="8" y="8" width="304" height="204" rx="18" fill="#fff" opacity=".96"/>
-      <text x="30" y="44" class="ha-t">値段の動き</text>
-      <path d="M30 170 L30 70" stroke="#e6e1d6"/><path d="M30 170 L292 170" stroke="#e6e1d6"/>
-      <path d="M30 150 L292 150 M30 120 L292 120 M30 90 L292 90" stroke="#f0ece3"/>
-      <path d="M30 112 C60 90 80 96 104 104 S150 82 176 98 S220 126 240 120 S270 150 292 156" fill="none" stroke="#2c4f7c" stroke-width="4" stroke-linecap="round"/>
-      <path d="M30 118 L292 118" stroke="#9aa0a8" stroke-width="2" stroke-dasharray="6 6"/>
-      <circle cx="292" cy="156" r="9" fill="#c8102e" stroke="#fff" stroke-width="3"/>
-      <rect x="196" y="176" width="104" height="28" rx="14" fill="#e3f3e9" stroke="#1d7a46" stroke-width="2"/>
-      <text x="248" y="195" text-anchor="middle" class="ha-b">今が買い時</text>
+    <svg viewBox="0 0 360 270">
+      <defs>
+        <linearGradient id="ha-area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4b4fd1" stop-opacity=".28"/><stop offset="1" stop-color="#4b4fd1" stop-opacity="0"/></linearGradient>
+        <linearGradient id="ha-line" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7c7fe6"/><stop offset=".75" stop-color="#4b4fd1"/><stop offset="1" stop-color="#ff3d77"/></linearGradient>
+      </defs>
+      <rect x="6" y="6" width="348" height="258" rx="22" fill="#fff"/>
+      <circle cx="34" cy="38" r="5" fill="#ff5a3c"/>
+      <text x="46" y="43" class="ha-t">値段の動き</text>
+      <rect x="262" y="25" width="72" height="26" rx="13" fill="#f2f2fb"/>
+      <text x="298" y="43" text-anchor="middle" class="ha-s">直近90日</text>
+      <path d="M28 100 H332 M28 140 H332 M28 180 H332" stroke="#eef0f6"/>
+      <g transform="translate(0,12)">
+      <path class="ha-area" d="M28 128 C50 112 66 104 88 110 S124 132 146 120 S182 92 204 102 S236 132 254 126 S278 118 292 140 S312 178 320 184 L320 194 L28 194 Z" fill="url(#ha-area)"/>
+      <path class="ha-line" d="M28 128 C50 112 66 104 88 110 S124 132 146 120 S182 92 204 102 S236 132 254 126 S278 118 292 140 S312 178 320 184" fill="none" stroke="url(#ha-line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M28 122 H332" stroke="#9aa0b4" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <rect x="32" y="128" width="40" height="20" rx="10" fill="#f2f2fb"/>
+      <text x="52" y="142" text-anchor="middle" class="ha-s">平均</text>
+      <g class="ha-pulse"><circle cx="320" cy="184" r="16" fill="#ff3d77" opacity=".18"/></g>
+      <circle cx="320" cy="184" r="8" fill="#ff3d77" stroke="#fff" stroke-width="3"/>
+      </g>
+      <g class="ha-bubble">
+        <path d="M296 104 L316 184" stroke="#22253f" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <rect x="200" y="60" width="132" height="46" rx="12" fill="#22253f"/>
+        <text x="266" y="79" text-anchor="middle" class="ha-p1">今日の最安値</text>
+        <text x="266" y="98" text-anchor="middle" class="ha-p2">平均より15%安い</text>
+      </g>
+      <text x="28" y="218" class="ha-ax">90日前</text>
+      <text x="332" y="218" text-anchor="end" class="ha-ax">今日</text>
+      <rect x="28" y="228" width="132" height="28" rx="14" fill="#e3f3e9"/>
+      <path d="M42 242 l5 5 l9 -10" fill="none" stroke="#1d7a46" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="104" y="247" text-anchor="middle" class="ha-b">今が買い時</text>
+      <text x="332" y="247" text-anchor="end" class="ha-s">毎朝こうして判定します</text>
     </svg>
   </div>
 </section>
+{demo_html(updated or dt.date.today().isoformat())}
 {trend_teaser}
 <section>
   <div class="sec-head"><h2 class="sec">今日の買い時</h2>{f'<p class="upd">{icon("clock")}{jdate(updated)} 更新</p>' if updated else ""}</div>

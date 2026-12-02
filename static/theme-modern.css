@@ -116,3 +116,18 @@ nav.cats a.nav-trend .ic { color: #fff; }
 .glist a { border-radius: 20px; }
 
 .oshop { border-radius: 999px; border-color: #e7e9f2; box-shadow: 0 2px 8px rgba(43,47,119,.06); }
+
+/* トップ右上の「値段の動き」 */
+.hero-art .ha-t { font: 700 16px "BIZ UDPGothic", sans-serif; fill: #22253f; }
+.hero-art .ha-s { font: 700 12px "BIZ UDPGothic", sans-serif; fill: #6b6f86; }
+.hero-art .ha-ax { font: 12px "BIZ UDPGothic", sans-serif; fill: #9aa0b4; }
+.hero-art .ha-b { font: 700 14px "BIZ UDPGothic", sans-serif; fill: #1d7a46; }
+.hero-art .ha-p1 { font: 11px "BIZ UDPGothic", sans-serif; fill: #c9cbe0; }
+.hero-art .ha-p2 { font: 700 13px "BIZ UDPGothic", sans-serif; fill: #fff; }
+.hero-art .ha-line { stroke-dasharray: 420; stroke-dashoffset: 0; animation: ha-draw 1.6s ease-out both; }
+.hero-art .ha-area, .hero-art .ha-bubble { animation: ha-fade .8s ease-out 1.2s both; }
+.hero-art .ha-pulse { transform-origin: 320px 184px; animation: ha-pulse 2s ease-out 1.6s infinite; }
+@keyframes ha-draw { from { stroke-dashoffset: 420; } to { stroke-dashoffset: 0; } }
+@keyframes ha-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ha-pulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.8); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hero-art .ha-line, .hero-art .ha-area, .hero-art .ha-bubble, .hero-art .ha-pulse { animation: none; } }

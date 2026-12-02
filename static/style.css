@@ -255,7 +255,8 @@ footer.site a:hover { text-decoration: underline; }
   .tag { display: none; }
   .logo-text { font-size: 1.5rem; }
   .logo-mark { width: 40px; height: 40px; }
-  header.site { position: static; }
+  /* スマホではロゴの段だけ上に流れて、カテゴリの段は画面の上に残る */
+  header.site { position: sticky; top: calc(8px - var(--head-h, 64px)); }
   .hero { padding: 28px 22px; border-radius: 18px; }
   .hero h1 { font-size: 1.85rem; }
   .pc { display: none; }
@@ -338,3 +339,11 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .used-tag { font-size: .78rem; font-weight: 700; color: #555; background: #e2e2de; padding: 2px 8px; border-radius: 6px; margin-right: 8px; }
 .used-panel .btn.btn-sub { background: #fff; color: #333; border: 2px solid #bbb; box-shadow: none; }
 .used-panel .btn.btn-sub:hover { background: #f0f0ee; }
+
+/* トップの「こんなふうに表示します」 */
+.demo .demo-lead { margin: 0 0 12px; }
+.demo-marks { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.demo-marks li { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; background: #fff; border-radius: 12px; padding: 10px 12px; font-size: .85rem; line-height: 1.5; box-shadow: 0 2px 8px rgba(43,47,119,.06); }
+.demo-card { position: relative; background: #fff; border-radius: var(--radius); padding: 44px 20px 16px; box-shadow: 0 4px 16px rgba(43,47,119,.08); }
+.demo-tag { position: absolute; top: 12px; left: 16px; margin: 0; font-size: .8rem; font-weight: 700; color: var(--sub); background: #f1f1ee; padding: 2px 10px; border-radius: 999px; }
+@media (min-width: 760px) { .demo-marks { grid-template-columns: repeat(4, 1fr); } }
