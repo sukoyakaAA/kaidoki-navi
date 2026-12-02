@@ -36,6 +36,7 @@
 | `scripts/promote.py` | 控えリストの商品を表の商品に昇格させる（それまでの記録を引き継ぐので、昇格した日から判定とグラフが出る） |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
+- 値段の記録は**2年分（730日）**残す（`config/site.json` の `history_days`。2026-12-02 オーナーの方針）。判定とグラフは直近90日で出す。古い記録は去年との比較や買い時ガイドの根拠に使う。
 - 取得の間隔は `scripts/fetch_prices.py` の `INTERVAL`（2秒）。Yahoo!の回数の上限にかかったら `LIMIT_WAIT`（60秒）待ってやり直す。
 - トップページは各カテゴリ8商品まで（`build_site.py` の `TOP_PER_CAT`）。判定の出ている商品を優先し、「記録中」は後ろに並べる。
 - `config/site.json` の `vc_active` は `true`（2026-12-01 にバリューコマースのサイト審査が通った）。Yahoo!ショッピングへのリンクはバリューコマース経由の報酬リンクになっている。`false` にすると報酬リンクを外して商品ページへ直接つなぐ。

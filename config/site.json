@@ -4,7 +4,7 @@
   "description": "家電・ガジェット・日用品・消耗品の値段の動きを毎日記録し、今の価格が相場より安いかどうかをひと目でお知らせします。",
   "base_url": "https://sukoyakaaa.github.io/kaidoki-navi",
   "base_path": "/kaidoki-navi",
-  "history_days": 180,
+  "history_days": 730,
   "min_days_for_verdict": 14,
   "rakuten": {
     "endpoint": "https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20220601",
