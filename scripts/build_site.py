@@ -483,6 +483,10 @@ def build():
     # ---- トップ
     deals = sorted([pa for pa in items if pa[1]["verdict"] in ("best", "good")], key=rank)[:6]
     n_items = len(items)
+    # 実際に値段が取れているショップが2つ以上になったときだけ「◯ショップを比較」を出す（楽天がつながるまでは出さない）
+    live_sources = {s for _, a in items for s in a["current"]["offers"]}
+    shops_fact = (f'      <li>{icon("shop")}<span><strong>{len(live_sources)}</strong>ショップを比較</span></li>\n'
+                  if len(live_sources) >= 2 else "")
     n_days = max((len(a["days"]) for _, a in items), default=0)
     if deals:
         deals_html = f'<div class="cards">{"".join(card(p, a, 0) for p, a in deals)}</div>'
@@ -528,8 +532,7 @@ def build():
     <p class="lead">家電から日用品まで、毎日の値段を記録して<br class="pc">「今が買い時かどうか」をひと目でお知らせします。</p>
     <ul class="hero-facts">
       <li>{icon("tag")}<span><strong>{n_items}</strong>商品を記録中</span></li>
-      <li>{icon("shop")}<span><strong>{len(SOURCES)}</strong>ショップを比較</span></li>
-      <li>{icon("clock")}<span><strong>毎朝</strong>自動で更新</span></li>
+{shops_fact}      <li>{icon("clock")}<span><strong>毎朝</strong>自動で更新</span></li>
     </ul>
   </div>
   <div class="hero-art" aria-hidden="true">
