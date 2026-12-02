@@ -30,6 +30,10 @@ PRICES_DIR = ROOT / "data/prices"
 WATCH_DIR = ROOT / "data/watch"
 JST = dt.timezone(dt.timedelta(hours=9))
 YAHOO_ENDPOINT = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
+# 問い合わせの間隔（秒）。Yahoo!は短い時間の回数に上限があるので、余裕をもたせる
+INTERVAL = 2.0
+# 回数の上限にかかったときに待つ秒数（上限は1分ほどで戻る）
+LIMIT_WAIT = 60
 # 中古枠を出すカテゴリ（日用品・消耗品は中古で買うものではないので出さない）
 USED_CATEGORIES = {"kaden", "gadget"}
 # 楽天には新品・中古の区別がないので、出品名に含まれるこれらの言葉で中古と判断する
@@ -46,7 +50,7 @@ def http_get_json(url: str, headers: dict | None = None, retries: int = 3) -> di
                 return json.load(res)
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < retries - 1:
-                time.sleep(2 * (attempt + 1))
+                time.sleep(LIMIT_WAIT)  # 上限が戻るまで待ってから、同じ問い合わせをやり直す
                 continue
             body = e.read().decode("utf-8", "replace")[:300]
             raise RuntimeError(f"HTTP {e.code}: {body}") from e
@@ -159,7 +163,7 @@ def fetch_yahoo(product: dict, used: bool = False) -> dict | None:
     if r is None and product.get("keyword"):
         # JANで見つからない日は、keyword で探し直す（別商品を拾わないよう require_words / price_range と併用する）
         if product.get("jan"):
-            time.sleep(1.1)
+            time.sleep(INTERVAL)
         r = _yahoo_search(cid, product, {"query": product["keyword"]}, used)
     return r
 
@@ -206,7 +210,7 @@ def fetch_used(p: dict) -> tuple[dict | None, int]:
         except Exception as e:
             errors += 1
             print(f"[warn] {p['id']} {source}(中古): {e}", file=sys.stderr)
-        time.sleep(1.1)
+        time.sleep(INTERVAL)
     return (min(found, key=lambda x: x["price"]) if found else None), errors
 
 
@@ -226,7 +230,7 @@ def record(p: dict, out_dir: Path, today: str, cutoff: str, with_used: bool = Fa
         except Exception as e:  # 1商品・1ショップの失敗で全体を止めない
             errors += 1
             print(f"[warn] {p['id']} {source}: {e}", file=sys.stderr)
-        time.sleep(1.1)  # 各APIの毎秒1回程度の制限に合わせる
+        time.sleep(INTERVAL)  # 各APIの毎秒1回程度の制限に合わせる
     if len(entry) == 1:
         return False, errors
     if with_used and p.get("category") in USED_CATEGORIES:

@@ -61,7 +61,7 @@ def main() -> int:
                 print(f"[ok] {cat}/{q}: {len(rows)}")
             except Exception as e:  # 1件の失敗で全体を止めない
                 print(f"[warn] {cat}/{q}: {e}", file=sys.stderr)
-            time.sleep(1.1)
+            time.sleep(2.0)
     if result:
         (OUT_DIR / f"{today.isoformat()}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()

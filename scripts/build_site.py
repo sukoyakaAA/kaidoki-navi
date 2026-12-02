@@ -101,6 +101,9 @@ def used_panel(p: dict, cur: dict) -> str:
 </section>'''
 
 
+TOP_PER_CAT = 8
+
+
 def yen(n: float) -> str:
     return f"{int(round(n)):,}円"
 
@@ -472,7 +475,8 @@ def build():
         a = analyze(json.loads(f.read_text(encoding="utf-8")))
         if a:
             items.append((p, a))
-    order = {"best": 0, "good": 1, "usual": 2, "new": 3, "wait": 4}
+    # 判定の出ている商品を先に、「記録中」はいちばん後ろに並べる
+    order = {"best": 0, "good": 1, "usual": 2, "wait": 3, "new": 4}
     rank = lambda pa: (order[pa[1]["verdict"]], pa[1]["diff"] / pa[1]["avg"])
     updated = max((a["updated"] for _, a in items), default="")
 
@@ -496,7 +500,9 @@ def build():
         f'<button class="chip" data-cat="{c["id"]}" aria-pressed="false">{icon(c["id"])}{e(c["name"])}</button>' for c in CATS)
     groups = ""
     for c in CATS:
-        mine = sorted([pa for pa in items if pa[0]["category"] == c["id"]], key=lambda pa: (sub_order(pa[0]), rank(pa)))
+        # トップでは各カテゴリ8商品まで（判定の出ている商品を優先）。残りはカテゴリのページで見られる
+        mine = sorted([pa for pa in items if pa[0]["category"] == c["id"]], key=rank)[:TOP_PER_CAT]
+        mine.sort(key=lambda pa: (sub_order(pa[0]), rank(pa)))
         if mine:
             groups += (f'<div class="group" data-cat="{c["id"]}"><h3 class="gh">{icon(c["id"])}{e(c["name"])}'
                        f'<a href="{url(f"category/{c["id"]}.html", 0)}">{e(c["name"])}をもっと見る ›</a></h3>'
