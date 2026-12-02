@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 54800,
+   "shop": "バリュー・ショッピング",
+   "title": "パナソニック NR-B18C3-W [マットオフホワイト] 通常配送商品 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Fnrb18c3w-4550719035092.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/value-shopping_nrb18c3w-4550719035092",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55000,
+     "shop": "おかいものだいすきストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaco%2Fnrb18c3w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 56265,
+     "shop": "家電ランド ポパイネット Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000055904.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 500,
+   "shop": "LOHACO by アスクル",
+   "title": "キッチンペーパー 1パック（100カット×4ロール）激吸収キッチンタオル nepia（ネピア）王子ネピア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fnh10792%2F",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_nh10792",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 514,
+     "shop": "シャイニングストアNEXT",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiningstore-next%2Fno-31337-001.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 517,
+     "shop": "ジムエールYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshimiz%2F140378.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

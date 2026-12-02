@@ -19,5 +19,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 19900,
+   "shop": "ナノビッグ ヤフー店",
+   "title": "2027年モデル 掃除機 コードレス掃除機 RR35 自動ゴミ回収ステーション 自動ゴミ収集ドック 軽量 人気  自立 自走式 スティック クリーナー サイクロン 紙パック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanobig%2Fcleaner-cordless-rr35.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nanobig_cleaner-cordless-rr35",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19980,
+     "shop": "テレビショップ フュージョン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvfusion%2Fcleaner-cordless-rr35.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

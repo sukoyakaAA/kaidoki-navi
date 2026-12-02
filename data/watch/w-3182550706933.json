@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 5929,
+   "shop": "モコペットチャリティストア",
+   "title": "ロイヤルカナン インドア 4kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105175-00-00.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-105175-00-00",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5930,
+     "shop": "Pet館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9214406.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6000,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905078.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

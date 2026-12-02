@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 12560,
+   "shop": "NEXT!",
+   "title": "ALADDIN アラジン 遠赤グラファイトヒーター AEH-G1000B[G]グリーン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F2501000390828.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_2501000390828",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12580,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Faeh-g1000b-g.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12580,
+     "shop": "家電と雑貨のemon(えもん)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femon-shop%2Faeh-g1000b-g.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

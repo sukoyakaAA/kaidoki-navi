@@ -51,5 +51,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 1580,
+   "shop": "サンワダイレクト",
+   "title": "【ランキング1位常連】マウス ワイヤレスマウス 無線 5ボタン ブルーLEDセンサー 戻る進む カウント切り替え 左右対称 コスパ最強 静音 ボタン 400-MA097",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanwadirect%2F400-ma097.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sanwadirect_400-ma097",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1580,
+     "shop": "イーサプライ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesupply%2Fez4-ma097.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

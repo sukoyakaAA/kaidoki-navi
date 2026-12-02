@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 42980,
+   "shop": "ディーライズ2号",
+   "title": "★dyson / ダイソン Dyson Purifier Hot + Cool Gen1 HP10 BN [ブラック/ニッケル]【ヒーター・ストーブ】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000984664.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-rise2_p000000984664",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43780,
+     "shop": "東海ドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoukaikaden%2Fp000000984664.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44020,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000984664.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

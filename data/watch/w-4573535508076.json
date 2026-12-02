@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 66200,
+   "shop": "ファーストギア",
+   "title": "ダイキン工業(DAIKIN) ルームエアコン Eシリーズ 2.2kW -W (室内機 F226ATES-W 室外機 R226AES) おもに6畳用 2026年モデル S226ATES【在庫有り】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgochi-shop%2Fdai-s226ates-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gochi-shop_dai-s226ates-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 66660,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fnq-4573535508076.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 66800,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F272736.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

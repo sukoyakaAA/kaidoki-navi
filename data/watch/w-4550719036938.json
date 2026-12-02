@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 54990,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "Panasonic　エアコン　エオリア CS-226DFL-W [クリスタルホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F274555.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_274555",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 54990,
+     "shop": "住宅設備機器の小松屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 54990,
+     "shop": "コンパルト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

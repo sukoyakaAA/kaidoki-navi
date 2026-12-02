@@ -51,5 +51,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 5480,
+   "shop": "ライフスタイルYahoo!店",
+   "title": "Anker Soundcore 2  12W Bluetooth5.0 スピーカー 24時間連続再生 完全ワイヤレスステレオ対応/強化された低音 ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifestyle-007%2F72087.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lifestyle-007_72087",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5990,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3105.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

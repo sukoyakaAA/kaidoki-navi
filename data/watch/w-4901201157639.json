@@ -19,5 +19,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 3938,
+   "shop": "ベストワン",
+   "title": "3個セット UCC 職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド 7g×36袋",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk27220-a2510.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bestone1_yk27220-a2510",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3978,
+     "shop": "ぱーそなるたのめーる",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9665310.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4040,
+     "shop": "LARGO Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flargo1991%2Ffk27220-a2510.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

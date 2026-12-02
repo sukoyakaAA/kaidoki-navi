@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 32480,
+   "shop": "murauchi.co.jp",
+   "title": "Technics テクニクス EAH-AZ100-K ブラック ワイヤレスステレオインサイドホン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4549980797280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi_4549980797280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 32670,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980797280-35-43896.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 33516,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

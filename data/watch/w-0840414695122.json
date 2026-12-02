@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 3278,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "Amazon（アマゾン） B0DVJ64ZLT ストリーミングメディアプレーヤー　Amazon Fire TV Stick HD（第2世代）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F0840414695122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_0840414695122",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3754,
+     "shop": "らいぶshop2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F840414695122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3980,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0840414695122.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

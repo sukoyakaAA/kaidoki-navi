@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 24152,
+   "shop": "測定の森Yahoo!ショッピング店",
+   "title": "SHOKZ OpenRun Pro 2 SKZ-EP-000030 骨伝導イヤホン [ブラック][ラッピング可]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4571604940215.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sokuteikiya_4571604940215",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24152,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4571604940215.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24153,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4571604940215.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

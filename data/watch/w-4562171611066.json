@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-03",
+  "yahoo": {
+   "price": 3680,
+   "shop": "松屋フーズ公式 Yahoo!ショッピング店",
+   "title": "牛丼 松屋 牛めしの具プレミアム仕様 10個 牛丼の具 牛肉 ギフト おつまみ 牛丼 肉 食品 まつや 防災 備蓄",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatsuyafoods%2Fus10.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/matsuyafoods_us10",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3680,
+     "shop": "松屋フードコートヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatsuyafoodcourt2%2Fus10.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4865,
+     "shop": "エレフショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feleftheria-shop%2Fs-b00kd60q8m-20261018.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]
