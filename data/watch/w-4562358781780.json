@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 5680,
+   "shop": "angel-feather",
+   "title": "Nutro ニュートロ シュプレモ 小型犬用 成犬用 小粒 3kg ドライドッグフード チキン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flgo-2023%2F4562358781780-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lgo-2023_4562358781780-1",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5864,
+     "shop": "ペッツビレッジクロスヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F10011863.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5864,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F274774.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

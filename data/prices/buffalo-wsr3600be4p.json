@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 14880,
+   "shop": "PCあきんど",
+   "title": "バッファロー Wi-Fi 7対応 デュアルバンドWi-Fiルーター AirStation WSR3600BE4P-BK ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fwsr3600be4p-bk.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo_wsr3600be4p-bk",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14968,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fwsr3600be4p-bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14979,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4981254072752.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

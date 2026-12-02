@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 13600,
+   "shop": "アークストアー",
+   "title": "マキタ BL1860B 純正 バッテリー 18V 6.0Ah makita 国内正規品 リチウムイオンバッテリー 残量表示付 セットばらし品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-shop%2F0088381464031.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/arc-shop_0088381464031",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13600,
+     "shop": "アークストアーヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-store2%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13620,
+     "shop": "ビックキャッスル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbigcastle%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

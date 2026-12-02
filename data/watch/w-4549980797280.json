@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 32670,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "Technics（テクニクス） EAH-AZ100-K 完全ワイヤレスイヤホン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4549980797280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4549980797280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 32670,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980797280-35-43896.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 34240,
+     "shop": "らいぶshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4549980797280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

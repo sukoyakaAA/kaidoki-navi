@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-02",
+  "yahoo": {
+   "price": 1499,
+   "shop": "ウエノ電器 Yahoo!店",
+   "title": "水 ミネラルウォーター 500ml 24本 天然水 みず お水 ラベルレス バナジウム アイリスオーヤマ アイリスフーズ 代引不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F310787.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_310787",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1499,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F310787.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1499,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
