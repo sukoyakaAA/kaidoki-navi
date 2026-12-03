@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 44799,
+   "shop": "JHBストア",
+   "title": "ダイソン 空気清浄ファンヒーター Dyson Purifier Hot + Cool Gen1 ホワイト/ホワイト HP10WW hp10ww",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F5025155083178.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_5025155083178",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 44800,
+     "shop": "株式会社トレンドライン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrendline%2F5025155083178.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47780,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fhp10ww.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

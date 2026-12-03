@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 16370,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "【新品/取寄品】ワイヤレスノイズキャンセリングステレオヘッドセット ブラック WH-CH730N/B",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001115525.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40001115525",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 16487,
+     "shop": "らいぶshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16487,
+     "shop": "らいぶshop2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

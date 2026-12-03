@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 980,
+   "shop": "shizukawill(シズカウィル)",
+   "title": "iPhone12 ガラスフィルム 保護フィルム iPhone12 フィルム アイフォン12 アイホン12 液晶保護フィルム シズカウィル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizukawill%2Fap-ip12pglw-t.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/shizukawill_ap-ip12pglw-t",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1047,
+     "shop": "むさしのメディア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpointshoukadou%2Fch-4571567772830.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1047,
+     "shop": "ウルマックスジャパン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fulmax%2Fch-4571567772830.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

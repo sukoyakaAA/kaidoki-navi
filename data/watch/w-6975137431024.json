@@ -61,5 +61,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 22800,
+   "shop": "EENOUR公式 Yahoo!店",
+   "title": "【在庫一掃セール・セットがお得】 EENOUR 車載冷蔵庫 ポータブル冷蔵庫 18L バッテリー内蔵可 ポータブル冷凍庫 急速冷却 一人暮らし 車中泊 イーノウ D18",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-techpowershop%2F1820115001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-techpowershop_1820115001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25800,
+     "shop": "WhiteBank Japanショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwhitebankjapan-store%2F1820115001.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

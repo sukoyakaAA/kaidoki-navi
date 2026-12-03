@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 25000,
+   "shop": "GBFT Premium",
+   "title": "アイリスオーヤマ IRIS OHYAMA サーキュレーター 衣類乾燥除湿機 15畳 5.8L 静音 アイボリー IJDC-P60-C",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2F45-d2m5-9p83.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft_45-d2m5-9p83",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25000,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2F45-d2m5-9p83.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25000,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fi5-4967576648882.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

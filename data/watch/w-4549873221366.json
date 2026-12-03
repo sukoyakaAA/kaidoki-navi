@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 50235,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "HITACHI　エアコン　RAS-AJ2226S　白くまくん  [スターホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F275274.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_275274",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50235,
+     "shop": "タンタンショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftantan%2F3172568.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50750,
+     "shop": "カホーオンラインショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fras-aj2226s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

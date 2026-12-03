@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 14980,
+   "shop": "DSショップ",
+   "title": "Panasonic パナソニック MC-PJ25A-H 紙パック式掃除機 キャニスター 560W 軽量 コンパクト グレー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fds-syouten%2F4550719166802.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ds-syouten_4550719166802",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15133,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F1386461010.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15133,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F1386461010.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

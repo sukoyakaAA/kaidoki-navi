@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 2448,
+   "shop": "あくび",
+   "title": "送料無料 国産【 茅乃舎だし 8g×30袋 久原本家 】 焼きあご入り かやのや 無添加 あごだし 鰹節 昆布 本格的なだし お子様から　専用袋付き",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faiby%2Fp0c68taxhq.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aiby_p0c68taxhq",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2465,
+     "shop": "セレクトショップ南青山ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fselect-m-aoyama%2Fmas-45756-094.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2480,
+     "shop": "ブランド雑貨 ワールドインポート",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgarlandstore%2Ffood-037.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]
