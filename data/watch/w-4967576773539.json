@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 20330,
+   "shop": "家具インテリア館Yahoo!店",
+   "title": "冷蔵庫45L IRSD-5A-W IRSD-5AL-W IRSD-5A-B ホワイト右開き ホワイト左開き ブラック右開き アイリスオーヤマ 一人暮らし",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2Fm517557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sofort_m517557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20330,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm517557.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23800,
+     "shop": "文具堂 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2F7166412.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
