@@ -51,14 +51,21 @@
  {
   "date": "2026-12-04",
   "yahoo": {
-   "price": 2480,
-   "shop": "ビューティ&ペットライフ",
-   "title": "ねこぶだし 2本セット×450ml 根昆布だし 根昆布 日高昆布 昆布 北海道産 かつお節エキス お味噌汁 炒め物 濃縮タイプ 濃縮 凝縮 調味料 国内生産 送料無料",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fben-see%2Ffood-042-umaimonoichi-nekobudasi-450ml-nekobumiso-500g-2set.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ben-see_food-042-umaimonoichi-nekobudasi-450ml-nekobumiso-500g-2set",
+   "price": 2470,
+   "shop": "一期一会ヤフー店",
+   "title": "ねこぶだし 2本セット 450ml 出汁 こんぶ 根昆布 和風だし/とれたて美味いもの市 根こぶだし 根昆布だし 梅沢富美男 調味料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitigo-itie-y%2F2025a09009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/itigo-itie-y_2025a09009",
    "free_shipping": true,
    "ship": "free",
    "alts": [
+    {
+     "price": 2480,
+     "shop": "ビューティ&ペットライフ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fben-see%2Ffood-042-umaimonoichi-nekobudasi-450ml-nekobumiso-500g-2set.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
     {
      "price": 4600,
      "shop": "とれたて!美味いもの市",

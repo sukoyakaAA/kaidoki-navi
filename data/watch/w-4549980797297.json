@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 32477,
+   "shop": "らいぶshop",
+   "title": "イヤホン・ヘッドホン Technics EAH-AZ100-S [シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4549980797297.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/light-hikari_4549980797297",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 32478,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 32480,
+     "shop": "murauchi.co.jp",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

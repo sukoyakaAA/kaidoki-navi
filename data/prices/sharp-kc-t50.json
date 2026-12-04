@@ -100,13 +100,13 @@
    "title": "シャープ プラズマクラスター7000 加湿空気清浄機 空気清浄適用床面積（目安）:〜23畳 最大加湿量:500mL/h ホワイト系  KC-T50-W 中身新品メーカー保証あり",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fkc-t50-w-hakoitami.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/sanrex_kc-t50-w-hakoitami",
-   "free_shipping": true,
-   "ship": "free",
+   "free_shipping": false,
+   "ship": "conditional",
    "alts": [
     {
      "price": 20980,
-     "shop": "総合通販PREMOA Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+     "shop": "ホームショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0051.html",
      "free_shipping": true,
      "ship": "free"
     },

@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-04",
+  "yahoo": {
+   "price": 15800,
+   "shop": "BROTHER’S Inc.",
+   "title": "Audio Technica オーディオテクニカ ATH-CKS50TW2 BK (E) ワイヤレスイヤホン ノイズキャンセリング",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbrothersinc%2Fath-cks50tw2-bk.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/brothersinc_ath-cks50tw2-bk",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16984,
+     "shop": "onHOME(オンホーム)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonhome%2F179081.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16984,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

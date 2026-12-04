@@ -58,29 +58,38 @@
  {
   "date": "2026-12-04",
   "yahoo": {
-   "price": 14880,
-   "shop": "PCあきんど",
-   "title": "バッファロー Wi-Fi 7対応 デュアルバンドWi-Fiルーター AirStation WSR3600BE4P-BK ブラック",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fwsr3600be4p-bk.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo_wsr3600be4p-bk",
+   "price": 15400,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "BUFFALO　無線LANルーター　AirStation WSR3600BE4P-BK [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F269168.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_269168",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
-     "price": 14968,
-     "shop": "PCあきんどデジタル館",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fwsr3600be4p-bk.html",
+     "price": 15980,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fwsr3600be4p-bk.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
-     "price": 15400,
-     "shop": "オフィス王",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-king%2Fwsr3600be4p-bk.html",
-     "free_shipping": true,
-     "ship": "free"
+     "price": 16138,
+     "shop": "お宝マーケットヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj23%2F21422740.html",
+     "free_shipping": false,
+     "ship": "extra"
     }
    ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 15250,
+   "shop": "アンク",
+   "title": "バッファロー Wi-Fi 7(11be)対応デュアルバンドWi-Fiルーター WSR3600BE4P-BK",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fank-shop%2F1783882798-554.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1783882798-554",
+   "ship": "free"
   }
  }
 ]
