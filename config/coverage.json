@@ -1,0 +1,397 @@
+{
+ "_note": "2026-12-05 オーナーが「全部網羅したい」と指定した品目。各品目に最低3商品（target）を目標に、0件の品目から優先して埋める。ペット用品はカテゴリ追加の了承が出るまで控えリストで観測のみ。",
+ "items": [
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "炊飯器",
+   "season": "新生活(2〜3月)・新米(秋)",
+   "makers": "象印・タイガー・パナソニック・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "電子レンジ・オーブンレンジ",
+   "season": "新生活(2〜3月)",
+   "makers": "パナソニック・シャープ・日立・東芝",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "電気ケトル・電気ポット",
+   "season": "通年",
+   "makers": "ティファール・象印・タイガー",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "トースター",
+   "season": "新生活",
+   "makers": "パナソニック・アイリスオーヤマ・象印",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "ホットプレート・グリル鍋",
+   "season": "冬・年末年始",
+   "makers": "ブルーノ・象印・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "電気圧力鍋・自動調理鍋",
+   "season": "通年",
+   "makers": "シャープ・パナソニック・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "コーヒーメーカー",
+   "season": "通年",
+   "makers": "デロンギ・パナソニック・象印",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "キッチン家電",
+   "item": "ミキサー・ブレンダー",
+   "season": "通年",
+   "makers": "ブラウン・パナソニック・ティファール",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "大型家電",
+   "item": "冷蔵庫",
+   "season": "新生活(2〜3月)・型落ち(秋)",
+   "makers": "パナソニック・日立・三菱・シャープ・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "大型家電",
+   "item": "洗濯機・洗濯乾燥機",
+   "season": "新生活(2〜3月)・型落ち(秋)",
+   "makers": "パナソニック・日立・東芝・シャープ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "大型家電",
+   "item": "テレビ",
+   "season": "年末・型落ち(春)",
+   "makers": "ソニー・パナソニック・シャープ・ハイセンス・TCL",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "大型家電",
+   "item": "エアコン",
+   "season": "夏前(4〜6月)・型落ち(秋)",
+   "makers": "ダイキン・パナソニック・三菱・日立",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "生活家電",
+   "item": "掃除機（コードレス・キャニスター）",
+   "season": "年末・新生活",
+   "makers": "パナソニック・ダイソン・シャープ・マキタ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "生活家電",
+   "item": "ロボット掃除機",
+   "season": "年末・セール期",
+   "makers": "アイロボット・エコバックス・パナソニック",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "生活家電",
+   "item": "ドライヤー",
+   "season": "通年",
+   "makers": "パナソニック・ダイソン・シャープ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "生活家電",
+   "item": "アイロン・衣類スチーマー",
+   "season": "通年",
+   "makers": "パナソニック・ティファール",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "生活家電",
+   "item": "布団乾燥機",
+   "season": "冬・梅雨",
+   "makers": "アイリスオーヤマ・象印・シャープ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "空気清浄機",
+   "season": "花粉(2〜4月)",
+   "makers": "シャープ・ダイキン・パナソニック",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "加湿器",
+   "season": "冬(11〜2月)",
+   "makers": "象印・ダイニチ・シャープ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "ヒーター・ストーブ",
+   "season": "冬(11〜2月)",
+   "makers": "アラジン・ダイニチ・コロナ・デロンギ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "こたつ・電気毛布・ホットカーペット",
+   "season": "冬",
+   "makers": "山善・広電・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "扇風機・サーキュレーター",
+   "season": "夏(5〜8月)",
+   "makers": "アイリスオーヤマ・バルミューダ・山善",
+   "target": 3
+  },
+  {
+   "category": "家電",
+   "field": "季節家電",
+   "item": "除湿機・衣類乾燥除湿機",
+   "season": "梅雨(5〜7月)",
+   "makers": "シャープ・パナソニック・コロナ",
+   "target": 3
+  },
+  {
+   "category": "日用品",
+   "field": "キッチン用品",
+   "item": "フライパン・鍋",
+   "season": "新生活",
+   "makers": "ティファール・アイリスオーヤマ・パール金属",
+   "target": 3
+  },
+  {
+   "category": "日用品",
+   "field": "キッチン用品",
+   "item": "包丁・キッチンばさみ",
+   "season": "通年",
+   "makers": "貝印・グローバル",
+   "target": 3
+  },
+  {
+   "category": "日用品",
+   "field": "キッチン用品",
+   "item": "保存容器",
+   "season": "通年",
+   "makers": "iwaki・ジップロック・岩崎工業",
+   "target": 3
+  },
+  {
+   "category": "日用品",
+   "field": "キッチン用品",
+   "item": "水筒・ステンレスボトル",
+   "season": "春・秋",
+   "makers": "サーモス・象印・タイガー",
+   "target": 3
+  },
+  {
+   "category": "日用品",
+   "field": "寝具・タオル",
+   "item": "枕・布団・毛布",
+   "season": "季節の変わり目",
+   "makers": "西川・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "洗剤",
+   "item": "洗濯洗剤・柔軟剤",
+   "season": "通年(セールで動く)",
+   "makers": "花王・P&G・ライオン",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "洗剤",
+   "item": "食器用洗剤・食洗機用洗剤",
+   "season": "通年",
+   "makers": "花王・P&G・ライオン",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "洗剤",
+   "item": "住居用洗剤・トイレ用洗剤",
+   "season": "年末",
+   "makers": "花王・ジョンソン・ライオン",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "キッチン消耗品",
+   "item": "ラップ・アルミホイル・ポリ袋",
+   "season": "通年",
+   "makers": "旭化成・クレハ・日本サニパック",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "飲料",
+   "item": "水・炭酸水",
+   "season": "夏・備蓄",
+   "makers": "サントリー・アサヒ・い・ろ・は・す",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "飲料",
+   "item": "お茶・コーヒー（ペットボトル・粉）",
+   "season": "通年",
+   "makers": "伊藤園・サントリー・ネスレ",
+   "target": 3
+  },
+  {
+   "category": "消耗品",
+   "field": "食品",
+   "item": "お米",
+   "season": "新米(秋)・不作時",
+   "makers": "各産地",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "スマホまわり",
+   "item": "充電器・モバイルバッテリー",
+   "season": "通年(セールで動く)",
+   "makers": "Anker・エレコム・CIO",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "スマホまわり",
+   "item": "ケーブル・スマホスタンド",
+   "season": "通年",
+   "makers": "Anker・エレコム・サンワサプライ",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "オーディオ",
+   "item": "ワイヤレスイヤホン",
+   "season": "新製品発売時・セール期",
+   "makers": "ソニー・Anker(Soundcore)・Apple・JBL",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "オーディオ",
+   "item": "ヘッドホン・スピーカー",
+   "season": "セール期",
+   "makers": "ソニー・JBL・Bose",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "パソコンまわり",
+   "item": "マウス・キーボード",
+   "season": "新生活",
+   "makers": "ロジクール・エレコム",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "パソコンまわり",
+   "item": "モニター",
+   "season": "新生活・セール期",
+   "makers": "アイ・オー・データ・LG・Dell",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "パソコンまわり",
+   "item": "プリンター・インク",
+   "season": "年賀状(11〜12月)",
+   "makers": "エプソン・キヤノン・ブラザー",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "タブレット・端末",
+   "item": "タブレット・電子書籍リーダー",
+   "season": "新製品・セール期",
+   "makers": "Apple・Amazon・NEC",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "カメラまわり",
+   "item": "SDカード・USBメモリ",
+   "season": "通年",
+   "makers": "サンディスク・キオクシア",
+   "target": 3
+  },
+  {
+   "category": "ガジェット",
+   "field": "見守り・スマート家電",
+   "item": "スマートスピーカー・見守りカメラ",
+   "season": "セール期",
+   "makers": "Amazon・Google・TP-Link",
+   "target": 3
+  },
+  {
+   "category": "ペット用品（候補）",
+   "field": "フード",
+   "item": "ドッグフード（無添加をうたうもの）",
+   "season": "通年",
+   "makers": "—（メーカーの表示を確認して選ぶ）",
+   "target": 3
+  },
+  {
+   "category": "ペット用品（候補）",
+   "field": "フード",
+   "item": "キャットフード（無添加をうたうもの）",
+   "season": "通年",
+   "makers": "—（メーカーの表示を確認して選ぶ）",
+   "target": 3
+  },
+  {
+   "category": "ペット用品（候補）",
+   "field": "衛生用品",
+   "item": "ペットシーツ",
+   "season": "通年",
+   "makers": "ユニ・チャーム・アイリスオーヤマ",
+   "target": 3
+  },
+  {
+   "category": "ペット用品（候補）",
+   "field": "衛生用品",
+   "item": "猫砂",
+   "season": "通年",
+   "makers": "ユニ・チャーム・花王",
+   "target": 3
+  }
+ ]
+}
