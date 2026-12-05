@@ -121,5 +121,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 602,
+   "shop": "ホームセンターグッデイ",
+   "title": "スコッティ ファイン 3倍巻キッチンタオル 150カット 4ロール 日本製紙クレシア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhcgooday%2F7017919.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hcgooday_7017919",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 613,
+     "shop": "コーナンeショップ Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4901750332402.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 636,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901750332402.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

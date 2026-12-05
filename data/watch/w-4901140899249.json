@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 9095,
+   "shop": "工具の楽市",
+   "title": "Ｉｗａｔａｎｉ　カセットガスストーブ　マイ暖ｍｉｎｉ CB-STV-MIN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkougurakuichi%2F7310858.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kougurakuichi_7310858",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 10454,
+     "shop": "プロキュアエース",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2Fcbstvmincb2503pgset.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10690,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fcb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

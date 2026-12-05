@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 2572,
+   "shop": "特価COM",
+   "title": "シャープ(SHARP) IZ-C90MR 空気清浄機用 プラズマクラスターイオン発生ユニット",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4550556199063.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tokka_4550556199063",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 2572,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4550556199063.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 2674,
+     "shop": "ECカレント",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4550556199063.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

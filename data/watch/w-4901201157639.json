@@ -75,5 +75,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 3978,
+   "shop": "ぱーそなるたのめーる",
+   "title": "ＵＣＣ　職人の珈琲　ドリップコーヒー　深いコクのスペシャルブレンド　１セット（１０８袋：３６袋×３箱）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9665310.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9665310",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4438,
+     "shop": "専門店中江",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnakae-web%2F4901201119064-3c.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4438,
+     "shop": "いわゆるソフトドリンクのお店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoftdrink%2F4901201119064-3c.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

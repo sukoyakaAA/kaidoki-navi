@@ -121,5 +121,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 19350,
+   "shop": "ホームショッピング",
+   "title": "シャープ 空気清浄機 FU-S50-W ホワイト 〜14畳 SHARP プラズマクラスター 7000 薄型 コンパクトタイプ リビング 寝室などに（ラッピング不可/熨斗対応不可）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0020.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/homeshop_0899-sha-0020",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19350,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205750.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19350,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205750.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

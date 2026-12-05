@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 81989,
+   "shop": "クラシール",
+   "title": "あすつく対応  【レビュー特典付き】 ダイキン エアコン 10畳 S286ATES 単相100V 2026年モデル 2.8kW Eシリーズ ストリーマ コンパクト S286ATES-W DAIKIN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcraseal%2F026210.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/craseal_026210",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 82390,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fs286ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 82390,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fs286ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

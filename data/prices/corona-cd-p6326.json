@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 19800,
+   "shop": "XPRICE Yahoo!店",
+   "title": "除湿機 コンプレッサー式 コロナ 除湿器 CORONA CD-P6326(W) ホワイト Pシリーズ コンプレッサー式除湿機 木造7畳 コンクリ14畳まで",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4906128569138.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4906128569138",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4906128569138.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21280,
+     "shop": "ダイユーエイト.com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4906128569138.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

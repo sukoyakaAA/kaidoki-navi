@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 980,
+   "shop": "JetPrice",
+   "title": "国産 ミネラルウォーター 自然の恵み 天然水 500ml×24本 ミネラルウォーター 軟水 水 飲料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fba8134.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_ba8134",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1370,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F7159736.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1370,
+     "shop": "暮らし健康ネット館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2F7159736.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

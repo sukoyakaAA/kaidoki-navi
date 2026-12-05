@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 55000,
+   "shop": "エアコン・家電通販のたまたま Yahoo!店",
+   "title": "エアコン 6畳用 冷暖房 Panasonic 省エネ ルームエアコン 単相100V 2026年 eolia 快適 除湿 Fシリーズ CS-226DFL-W 耐久性 猛暑50℃対応 内部クリーン カビ抑制",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720rp26001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tamatama2019_0720rp26001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55000,
+     "shop": "住宅設備機器の小松屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55000,
+     "shop": "コンパルト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

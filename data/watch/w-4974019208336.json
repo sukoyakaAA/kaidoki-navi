@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 6436,
+   "shop": "MONAKA-STORE",
+   "title": "【SHARP 純正品】シャープ プラズマクラスター空気清浄機 交換イオンカートリッジ IZ-C100C2",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmonaka-store%2Fs-b09n3g182r-20260730.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/monaka-store_s-b09n3g182r-20260730",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7250,
+     "shop": "アイランド Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Failandstore%2F4974019208336.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7304,
+     "shop": "gourdストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourd-store%2Fgr-e907xdutqc.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

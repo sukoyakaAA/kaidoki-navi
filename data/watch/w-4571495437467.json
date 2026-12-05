@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 13400,
+   "shop": "でんでんショッピング ヤフー店",
+   "title": "冷蔵庫 右開きMRP35HD01BK ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fddshop%2F4571495437467.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ddshop_4571495437467",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13480,
+     "shop": "家電と雑貨のemon(えもん)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femon-shop%2Fmrp35hd01bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13480,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fmrp35hd01bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

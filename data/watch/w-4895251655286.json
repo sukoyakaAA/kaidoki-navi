@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 59800,
+   "shop": "アイディアマルシェ",
+   "title": "ポータブル電源 EcoFlow DELTA 3 Classic 1024Wh 定格出力1500W グレー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fidea-marche%2Fefdelta3c-jp-l.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/idea-marche_efdelta3c-jp-l",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 63990,
+     "shop": "はるかぜ商店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fharukaze-shouten%2Fecoflow-delta3-classic.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 77999,
+     "shop": "ほのぼのスタイル Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fease-style%2Fecoflow-delta3-classic.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 8432,
+   "shop": "JetPrice",
+   "title": "アイリスオーヤマ 大風量セラミックファンヒーター 首ふり室温センサー付 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb020hf.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_b020hf",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 8450,
+     "shop": "工具の楽市",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkougurakuichi%2F6743292.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 8780,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576705431.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

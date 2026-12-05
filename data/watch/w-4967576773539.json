@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 19800,
+   "shop": "メガストア Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 小型冷蔵庫 ミニ冷蔵庫 アイリスオーヤマ 安い サイズ 新品 静か 小さめ 黒 45L ミニ コンパクト 製氷 IRSD-5A-W IRSD-5AL-W IRSD-5A-B[OP]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm517557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m517557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20330,
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2Fm517557.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23800,
+     "shop": "文具堂 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2F7166412.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

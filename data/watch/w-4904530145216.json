@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 102551,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "レンジ 東芝 ER-D7000C(K) [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312915.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1312915",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 102552,
+     "shop": "JHBストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4904530145216.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 102600,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000978456.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

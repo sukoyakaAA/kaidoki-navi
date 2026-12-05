@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 16999,
+   "shop": "らいぶshop",
+   "title": "イヤホン・ヘッドホン SONY WH-CH730N ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4548736179714.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/light-hikari_4548736179714",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16999,
+     "shop": "らいぶshop2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 17000,
+     "shop": "TAYネットショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftaynet%2Fch730b.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

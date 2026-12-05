@@ -121,5 +121,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 9200,
+   "shop": "快適インテリアYahoo!店",
+   "title": "収納ボックス 6個セット Lサイズ 収納ケース チェスト 衣装ケース 引き出し BC-L 収納 おしゃれ アイリスオーヤマ 完成品 一人暮らし 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finskagu-y%2F1902205.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_1902205",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9480,
+     "shop": "収納宅配館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukusuku%2F1902205.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9480,
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F1902205.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

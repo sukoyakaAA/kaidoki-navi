@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 3999,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "パネルヒーター 足元 折りたたみ 遠赤外線 3面 足元ヒーター ペット 暖房 こたつ 暖房器具 TPH-002S-SG 万通商事",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7299445f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7299445f",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5980,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4573606160875.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5980,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2Fm7299445.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

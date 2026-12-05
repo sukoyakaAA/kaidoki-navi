@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 59670,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "DAIKIN　空気清浄機　MC757A-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F277688.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_277688",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59670,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4573535565956.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59670,
+     "shop": "ウエノ電器 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F7365379.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

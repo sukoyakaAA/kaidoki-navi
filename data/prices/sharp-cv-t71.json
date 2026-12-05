@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 20800,
+   "shop": "ホームショッピング",
+   "title": "シャープ 衣類乾燥除湿機 CV-T71-W ホワイト コンプレッサー式 SHARP 除湿器 CVT71W（ラッピング不可）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0059.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/homeshop_0899-sha-0059",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000208638.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208638.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

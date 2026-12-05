@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 39980,
+   "shop": "コジマYahoo!店",
+   "title": "Amazon　Kindle Paperwhite 16GB 最新モデル グラファイト　B0GV5VHTL6",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0840268907280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_0840268907280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39980,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F0840268907280-41-56026.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43480,
+     "shop": "ノア商社Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F0840268907280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

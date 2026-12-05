@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 50234,
+   "shop": "エアコン・家電通販のたまたま Yahoo!店",
+   "title": "エアコン 6畳用 冷暖房 日立 白くまくん コンパクト 単相100V シンプル 内部クリーン 2026年 AJシリーズ RAS-AJ2226S-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720rh24001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tamatama2019_0720rh24001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50235,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F275274.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50235,
+     "shop": "タンタンショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftantan%2F3172568.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

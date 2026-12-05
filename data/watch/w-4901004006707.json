@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "yahoo": {
+   "price": 4329,
+   "shop": "YY卓杯便Z",
+   "title": "アサヒ ビール スーパードライ 350ml 24缶 1ケース (24本) 1ケース限定2ケース一口不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyytakuhaibin-2%2F83000611.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yytakuhaibin-2_83000611",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 4485,
+     "shop": "リカーBOSS 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F828.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 4485,
+     "shop": "リカーBOSS",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F828.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]
