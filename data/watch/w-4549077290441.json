@@ -22,7 +22,22 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/himejiryutsuu_101-4549077290441",
    "free_shipping": false,
    "ship": "conditional",
-   "alts": []
+   "alts": [
+    {
+     "price": 1619,
+     "shop": "シャイニングストアNEXT",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiningstore-next%2Fauc-no-60337-001.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1622,
+     "shop": "ニットーネットストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnitto-netstore%2Fsa200173.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
   }
  }
 ]

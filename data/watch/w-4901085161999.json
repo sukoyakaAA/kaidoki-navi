@@ -68,15 +68,15 @@
    "alts": [
     {
      "price": 3798,
-     "shop": "リカーBOSS",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F1897.html",
+     "shop": "リカーBOSS 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F1897.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 3798,
-     "shop": "リカーBOSS 2号店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F1897.html",
+     "shop": "リカーBOSS",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F1897.html",
      "free_shipping": true,
      "ship": "free"
     }

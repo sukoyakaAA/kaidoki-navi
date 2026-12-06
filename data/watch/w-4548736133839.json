@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 3771,
+   "shop": "ベスト電器Yahoo!店",
+   "title": "ソニー WI-C100 BZ ワイヤレスステレオヘッドセット ネックバンドイヤホン ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F4416110018.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/best-denki_4416110018",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3771,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F4416110018.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3771,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F4416110018.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

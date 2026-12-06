@@ -154,26 +154,26 @@
   "date": "2026-12-06",
   "yahoo": {
    "price": 1540,
-   "shop": "ケーズデンキ Yahoo!ショップ",
-   "title": "Panasonic（パナソニック） WHS2524WP ザ・タップＺ　４コ口２ｍコード ホワイト",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4547441942767.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4547441942767",
+   "shop": "ECカレント",
+   "title": "パナソニック(Panasonic) WHS2524WP ホワイト ザ・タップZ 4個口 2m",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4547441942767.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eccurrent_4547441942767",
    "free_shipping": false,
    "ship": "conditional",
    "alts": [
+    {
+     "price": 1540,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4547441942767.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
     {
      "price": 1540,
      "shop": "ソフマップ Yahoo!店",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4547441942767.html",
      "free_shipping": false,
      "ship": "extra"
-    },
-    {
-     "price": 1540,
-     "shop": "ECカレント",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4547441942767.html",
-     "free_shipping": false,
-     "ship": "conditional"
     }
    ]
   }
