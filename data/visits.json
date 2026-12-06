@@ -1,1 +1,23 @@
-{}
+{
+ "2026-11-30": {
+  "pageviews": 10,
+  "pages": {
+   "/kaidoki-navi/": 10
+  }
+ },
+ "2026-12-01": {
+  "pageviews": 140,
+  "pages": {
+   "/kaidoki-navi/guide/kaden-calendar.html": 10,
+   "/kaidoki-navi/item/widehaiter-ex-45.html": 10,
+   "/kaidoki-navi/guide/index.html": 10,
+   "/kaidoki-navi/policy.html": 10,
+   "/kaidoki-navi/": 10,
+   "/kaidoki-navi/category/kaden.html": 30,
+   "/kaidoki-navi/category/shomo.html": 20,
+   "/kaidoki-navi/item/iris-ih-rice-55.html": 10,
+   "/kaidoki-navi/trend.html": 10,
+   "/kaidoki-navi/category/gadget.html": 20
+  }
+ }
+}
