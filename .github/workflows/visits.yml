@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # 前回いつ記録をコミットしたかを見るため
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,7 +33,11 @@ jobs:
         run: |
           git config user.name "kaidoki-bot"
           git config user.email "kaidoki-bot@users.noreply.github.com"
-          if [ -f data/visits.json ] && [ "$(TZ=Asia/Tokyo date +%H)" = "23" ]; then
+          # 1時間ごとの予約実行は GitHub 側で間引かれることが多く、23時ちょうどの回が来ない日がある。
+          # そのため「今日（日本時間）まだ記録をコミットしていなければコミットする」形にしている。
+          today=$(TZ=Asia/Tokyo date +%F)
+          last=$(git log -1 --format=%s -- data/visits.json | grep -o '[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}' || true)
+          if [ -f data/visits.json ] && [ "$last" != "$today" ]; then
             git add data/visits.json
             git diff --cached --quiet || git commit -m "アクセス数を記録 $(TZ=Asia/Tokyo date +%F)"
             git pull --rebase origin main && git push
