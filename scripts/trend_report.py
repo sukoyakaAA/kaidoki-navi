@@ -22,7 +22,9 @@ print(f"今日: {files[-1].stem} / 比較: {base_file.stem if base else 'なし�
 
 for cat, qs in latest.items():
     for q, rows in qs.items():
-        prev = {r["jan"] or r["name"]: r["rank"] for r in base.get(cat, {}).get(q, [])}
+        prev = {}
+        for r in base.get(cat, {}).get(q, []):  # 同じ商品が複数の出品で並ぶときは、いちばん上の順位で比べる
+            prev.setdefault(r["jan"] or r["name"], r["rank"])
         print(f"## {cat} / {q}")
         out = []
         for r in rows:
