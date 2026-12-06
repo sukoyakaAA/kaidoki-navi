@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 18800,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "シャープ 加湿空気清浄機 プラズマクラスター25000 ホワイト 18畳 KI-RS40-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040000002.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040000002",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19970,
+     "shop": "ショッププラスワン Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-plusone%2Fki-ns40-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20240,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000805689.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

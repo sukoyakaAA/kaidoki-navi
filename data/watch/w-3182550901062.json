@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 12380,
+   "shop": "セラフィーネット Yahoo!ショッピング店",
+   "title": "ロイヤルカナン ユリナリーS/O 猫用 4kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fserafinet-y%2Fs-3182550901062.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/serafinet-y_s-3182550901062",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12640,
+     "shop": "そらとかぜ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fburied-treasures%2F202530711500.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12640,
+     "shop": "良品廉価東京ベイ支店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryohinrenka%2F2842-001955.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

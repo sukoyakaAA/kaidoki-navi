@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 16984,
+   "shop": "ツクモYahoo!店",
+   "title": "オーディオテクニカ ワイヤレス イヤホン ノイズキャンセリング IP55 最大25時間 USB-C ATH-CKS50TW2 BK ブラック系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F4418525018.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsukumo-y2_4418525018",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16984,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4961310162696.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16984,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4961310162696.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

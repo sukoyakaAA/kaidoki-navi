@@ -105,5 +105,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 3820,
+   "shop": "ゾンネショップ",
+   "title": "ティファール 電気ケトル 「パフォーマ ロック」0.8L ホワイト KO1611JP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsonne-shop%2Fb0f48gb5cp.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sonne-shop_b0f48gb5cp",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5787,
+     "shop": "Mes penates",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmes-penates%2Fb0f48gb5cp.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

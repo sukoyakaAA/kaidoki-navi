@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 3015,
+   "shop": "Joshin web",
+   "title": "アイシステム カセットコンロ ブラック アイ・コンロ VA-35M 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4510149450834-24-8484.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4510149450834-24-8484",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3135,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4510149450834.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3280,
+     "shop": "くらし壱番館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiichibankan%2F4510149450834.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 43780,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "(長期無料保証) iRobot（アイロボット） F155260 Roomba Mini 掃除機&amp;床拭きロボット+AutoEmpty 充電ステーション 白（国内正規品）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F0885155053053.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_0885155053053",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43780,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0885155053053.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43780,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F1386570019.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

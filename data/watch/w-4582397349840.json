@@ -103,5 +103,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 12500,
+   "shop": "テレビショップ フュージョン",
+   "title": "2027新モデル 掃除機 コードレス 軽量 充電式 最高性能 人気 1位 自立 自走式 サイクロン式 クリーナー 布団 強力吸引 Orage RR11",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvfusion%2Fcleaner-cordless-rr11.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tvfusion_cleaner-cordless-rr11",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12500,
+     "shop": "ナノビッグ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanobig%2Fcleaner-cordless-rr11.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

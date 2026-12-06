@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 93100,
+   "shop": "おかいものだいすきストア",
+   "title": "日立 HITACHI エアコン 14畳程度 白くまくん RAS-AJ4026D-W RASAJ4026DW AJシリーズ 新品 2026年モデル メーカー保証付き 発送のみ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaco%2Frasaj4026dw.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/naco_rasaj4026dw",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 93659,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fhitachi260416-001-000035-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 94000,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fras-aj4026d-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

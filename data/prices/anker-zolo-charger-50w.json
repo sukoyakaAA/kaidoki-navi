@@ -103,5 +103,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 2990,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "充電器 Anker Zolo Charger (50W, 4 Ports) 急速充電対応 PD対応 PSE技術基準適合 折りたたみ式プラグ USB-C 50W アンカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121e.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a121e",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4114,
+     "shop": "ライフアンドグッツ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj26%2F22134339.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

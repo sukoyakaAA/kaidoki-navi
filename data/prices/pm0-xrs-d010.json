@@ -167,5 +167,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1788199518-229",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 8836,
+   "shop": "HIdaCURT Yahoo!ショッピング店",
+   "title": "±0 プラスマイナスゼロ ハンガースチーマー スタイルスチーマー ホワイト XRS-D010(W)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhidacurt%2Fb07vrx1xds.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hidacurt_b07vrx1xds",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9900,
+     "shop": "ホッチポッチ自由が丘WEB SHOP",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00011729-xrsd010.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9900,
+     "shop": "plywood",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F11139053.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 7250,
+   "shop": "アンク",
+   "title": "±0 プラスマイナスゼロ ハンガースチーマー スタイルスチーマー ホワイト XRS-D010(W)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fank-shop%2F1788199518-229.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1788199518-229",
+   "ship": "free"
+  }
  }
 ]

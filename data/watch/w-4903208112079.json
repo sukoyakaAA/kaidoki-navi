@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 2750,
+   "shop": "ラフィネ キッチン&生活雑貨",
+   "title": "( 壁付け サニタリーホルダー タワー ) tower 山崎実業 公式 オンライン 通販 サイト トイレ 収納 ツーウェイ おむつ 生理用品 昼用 夜用 ナプキン 薄型 厚型",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-raffine%2Fyama-hw-tw-au-1134.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/n-raffine_yama-hw-tw-au-1134",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3520,
+     "shop": "ヤマソロ ホームライフ店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-alamode-ys%2F3605-l110.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3520,
+     "shop": "ヤマソロ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-alamode%2F3605-l110.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

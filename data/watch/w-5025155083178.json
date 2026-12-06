@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 41140,
+   "shop": "リファン Yahoo!ショップ",
+   "title": "ボーナスストアPlus【新品未開封】Dyson Purifier Hot+Cool Gen1 HP10WW ホワイト/ホワイト 空気清浄機 ファンヒーター 扇風機 ダイソン 本体",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frefun%2Fmcl2pd5th8poffus.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/refun_mcl2pd5th8poffus",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42000,
+     "shop": "JHBストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F5025155083178.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44800,
+     "shop": "株式会社トレンドライン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrendline%2F5025155083178.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

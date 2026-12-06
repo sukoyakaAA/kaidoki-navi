@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 15999,
+   "shop": "リコメン堂インテリア館",
+   "title": "冷蔵庫 2ドア 50L simplus コンパクト セカンド冷蔵庫 冷凍冷蔵庫 コンパクト 一人暮らし オフィス 右開き SP-50LD2 【メーカー保証1年】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Feu-4589668450120.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rcmdin_eu-4589668450120",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19999,
+     "shop": "リコメン堂生活館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdse%2Feu-4589668450120.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19999,
+     "shop": "リコメン堂ホームライフ館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdhl%2Feu-4589668450120.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

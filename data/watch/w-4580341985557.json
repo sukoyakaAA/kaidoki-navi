@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 34700,
+   "shop": "キムラヤテック ヤフー店",
+   "title": "ハイセンス HR-D16F 2ドア冷蔵庫 162L 右開き ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F3105186013.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-wellness_3105186013",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34700,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F3105186013.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 34700,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F3105186013.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

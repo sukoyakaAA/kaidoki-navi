@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 4480,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ペットシーツ ワイド 厚型 レギュラー 吸収量up＆長時間消臭 厚手 ペットシート ワイド 200枚 400枚 犬 猫 トイレ シート シーツ おしっこシート シーツ大容量",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2Fm1315433.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_m1315433",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4680,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2Fm1315433.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4980,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fp315349.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

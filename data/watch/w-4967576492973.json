@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 1399,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1480,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4967576492973x24.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1485,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fwkw7560%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

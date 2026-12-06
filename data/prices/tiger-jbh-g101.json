@@ -185,5 +185,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b01hc98w74-a3o1ho1r2nxwg0-3-20261130",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 8620,
+   "shop": "タウンモールNEO",
+   "title": "炊飯器 5合炊き タイガー JBH-G101W 一人暮らし用 TIGER マイコン 炊飯ジャー 炊きたて 5.5合 JBH-G101-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-jbh-g101-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-jbh-g101-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8630,
+     "shop": "住まいるドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsmile-com%2F4904710418932.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 8720,
+     "shop": "タウンモール TownMall",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmall%2Fy-jbh-g101-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 10021,
+   "shop": "MahanA Elua",
+   "title": "タイガー魔法瓶 炊飯器 5合 一人暮らし ロングセラー 黒遠赤厚釜 マイコン 調理メニュー付き 炊きたて ホワイト JBH-G101W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-mahanaelua%2Fb01hc98w74-a3o1ho1r2nxwg0-3-20261130.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b01hc98w74-a3o1ho1r2nxwg0-3-20261130",
+   "ship": "free"
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 1399,
+   "shop": "999ショップ",
+   "title": "ワイヤレス イヤホン Bluetooth 6.0 FIPRIN 7192 ステレオ ブルートゥース オープン記念 最新版iPhone 16 15 14 13 x Plus android",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonetooth%2Fwirelessheadset01.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/onetooth_wirelessheadset01",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1480,
+     "shop": "才谷屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farakawa5656%2Fbtshs206.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1480,
+     "shop": "ONETOOTHショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonetoothshop%2Fbtshs206.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

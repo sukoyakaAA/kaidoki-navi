@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 24380,
+   "shop": "ゾンネショップ",
+   "title": "タイガー魔法瓶(TIGER) 炊飯器 IH式 5.5合 炊きたて 遠赤黒厚釜 冷凍ご飯メニュー 少量高速メニュー JPW-H100K ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsonne-shop%2Fb0c5s7r3lb.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sonne-shop_b0c5s7r3lb",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24545,
+     "shop": "Loloefigo",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floloefigo%2F2720250901221559.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24809,
+     "shop": "吉兵衛店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei-0409%2Fkichibeeababb3c8e3.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

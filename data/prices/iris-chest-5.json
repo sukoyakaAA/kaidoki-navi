@@ -149,5 +149,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 10406,
+   "shop": "LOHACO by アスクル(直送品グループ1)",
+   "title": "アイリスオーヤマ チェスト 完成品  5段 日本製 幅56×奥行41.5×高さ100cm ウッドトップチェスト HG-555 ホワイト/ペアー 1台（直送品）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fa055281%2F",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco3_a055281",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10480,
+     "shop": "快適インテリアYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finskagu-y%2F250131.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10800,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4967576275941-25-45644.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

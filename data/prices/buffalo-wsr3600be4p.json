@@ -128,5 +128,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1783882798-554",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 15400,
+   "shop": "オフィス王",
+   "title": "BUFFALO　バッファロー 無線ルーター WSR3600BE4P-BK ブラック リテール品(正規製品)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-king%2Fwsr3600be4p-bk.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/office-king_wsr3600be4p-bk",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15980,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fwsr3600be4p-bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16138,
+     "shop": "お宝マーケットヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj23%2F21422740.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 17770,
+   "shop": "takeweb",
+   "title": "シャープ　プラズマクラスター加湿空気清浄機 KC-40TH7-W【 限定セール 】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4974019243337.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takeden-toshi_4974019243337",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17777,
+     "shop": "くらしEX 厳選米と生活家電のお店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040000003.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18500,
+     "shop": "株式会社ECメゾン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecmaison%2Fcompass1741160827.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

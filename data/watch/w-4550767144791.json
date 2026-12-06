@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 13190,
+   "shop": "ダイユーエイト.com",
+   "title": "【在庫有・即納】ゴリラのゴリ霧中 加湿器 スチーム式 熱帯雨林モード搭載 最大約1000ml/h ハイパワー加湿 2.8Lタンク プレハブ14畳 木造8.5畳対応 GRK-2601WH",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4550767144791.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8_4550767144791",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13200,
+     "shop": "セレクトショップAQUA・アクア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-inc%2F34001111.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13200,
+     "shop": "リコメン堂生活館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdse%2Fds-grk-2601.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

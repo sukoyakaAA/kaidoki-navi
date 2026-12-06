@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-06",
+  "yahoo": {
+   "price": 23246,
+   "shop": "らいぶshop",
+   "title": "イヤホン・ヘッドホン Shokz OpenRun Pro 2 SKZ-EP-000030 [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4571604940215.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/light-hikari_4571604940215",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 23247,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4571604940215.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23263,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001056546.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]
