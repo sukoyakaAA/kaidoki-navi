@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 20380,
+   "shop": "サンサン マーケット",
+   "title": "象印　加湿器 EE-DG50 HA（グレー）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fee-dg50-ha.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sanrex_ee-dg50-ha",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 20570,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F276154.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20600,
+     "shop": "デジ倉",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdejikura%2F4974305232540.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

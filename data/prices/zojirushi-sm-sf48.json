@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 2412,
+   "shop": "あきばおー ヤフーショップ",
+   "title": "象印 SM-SF48-AD ステンレスマグ 480ml ネイビー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4974305219671.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibaoo_4974305219671",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2500,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fsm-sf48-ad.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2500,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fsm-sf48-ad.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

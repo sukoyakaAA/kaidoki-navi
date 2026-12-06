@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 6724,
+   "shop": "アールツー",
+   "title": "SHARP 純正品シャープ プラズマクラスター空気清浄機 イオンカートリッジ IZ-C100C2",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-ru2%2Farutsuae55ec0263.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/a-ru2_arutsuae55ec0263",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7250,
+     "shop": "アイランド Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Failandstore%2F4974019208336.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7304,
+     "shop": "gourdストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourd-store%2Fgr-e907xdutqc.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

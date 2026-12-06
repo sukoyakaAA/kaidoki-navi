@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 125290,
+   "shop": "DJI公式ストア",
+   "title": "SALE! 新商品 ポータブル電源 大容量 蓄電池 DJI Power Auro 2000 Elite 2016Wh 2000W リン酸鉄リチウムイオン LFP キャンプ 車中泊 防災 停電対策 アウトドア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdji-store%2F6937224168091.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dji-store_6937224168091",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 125290,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F6937224168091.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 125290,
+     "shop": "ソフマップ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F6937224168091.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

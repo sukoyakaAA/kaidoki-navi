@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 12950,
+   "shop": "アイランド Yahoo!店",
+   "title": "パナソニック F-GMU01-K ナノイーＸ発生器 ブラック イオン発生器",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Failandstore%2F4549980550977.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ailandstore_4549980550977",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13050,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4549980550977.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13050,
+     "shop": "ソフマップ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4549980550977.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

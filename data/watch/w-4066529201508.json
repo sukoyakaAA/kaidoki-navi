@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 12978,
+   "shop": "BASE CAMP 8",
+   "title": "【在庫有・即納】ケルヒャー KARCHER モバイル高圧洗浄機 OC ハンディ コンパクト 1.328-123.0 ハンディエア 持ち運び コードレス",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4066529201508.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/basecamp8_4066529201508",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12980,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4066529201508.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12980,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4066529201508-a.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

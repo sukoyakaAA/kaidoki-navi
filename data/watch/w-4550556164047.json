@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 37800,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "SHARP シャープ 衣類乾燥 除湿機 コンプレッサー方式 ハイパワータイプ プラズマクラスター7000 省エネ 強力除湿 部屋干し 消臭 CVT190 除湿器 CV-T190-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040127970.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040127970",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 40635,
+     "shop": "ハルシステムヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhalsystem%2F8016485.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 40763,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001075900.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

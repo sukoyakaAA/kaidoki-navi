@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 9980,
+   "shop": "コメリドットコム",
+   "title": "ＡＮＫＥＲイヤホン　Ｐ４２ｉ　Ｄ１２０５Ｎ１１",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4571651019155.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/komeri_4571651019155",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 9990,
+     "shop": "AB-Next",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fappbankstore%2F4571651019155.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9990,
+     "shop": "デンキチWeb Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkichiweb%2F4571651019155.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 47260,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "ファンヒーター ダイソン AM15WS HF1 remote link pre-heat [ホワイト/シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311828.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1311828",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47300,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000927447.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47611,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001101012.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 7370,
+   "shop": "UGペット.com",
+   "title": "プロフェッショナル・バランス 1歳から 6kg(500g×12)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fugpet%2F62522.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ugpet_62522",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 7370,
+     "shop": "みるきぃうぇい",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fm-way%2Ffd132.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7645,
+     "shop": "ペットの専門店コジマ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan-ya%2F01059433.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

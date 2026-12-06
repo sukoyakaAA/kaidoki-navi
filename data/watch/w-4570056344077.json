@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 22880,
+   "shop": "flaner",
+   "title": "選べる特典付/NIPLIFE 加湿器 URURA＋ ウルラプラス｜スチーム式加湿器 3L 大容量 90秒でスチーム開始 最大300mL/h 約24畳対応 NL-UR26W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fflaner-y%2Ff10024813.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/flaner-y_f10024813",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22880,
+     "shop": "NIPLUX Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnissoplus%2Fnl-ur25w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22880,
+     "shop": "NIPLUX 公式ストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniplux%2Fnl-ur26w-nb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

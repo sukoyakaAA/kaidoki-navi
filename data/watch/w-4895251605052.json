@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 138000,
+   "shop": "株式会社トレンドライン",
+   "title": "エコフロー EcoFlow DELTA2 Max EFDELTA2Max-JP ポータブル電源 キャンプ 防災 新品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrendline%2F4895251605052.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/trendline_4895251605052",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 209980,
+     "shop": "EcoFlow公式 Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Fdelta2max.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 224070,
+     "shop": "Qiiccky Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fqiiccky%2F4895251605052.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

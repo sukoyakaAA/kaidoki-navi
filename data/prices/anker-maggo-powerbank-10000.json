@@ -124,5 +124,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 9990,
+   "shop": "AB-Next",
+   "title": "モバイルバッテリー アンカー anker iPhone 軽量 クリスマス 10000mah 土日発送 送料無料 MagSafe Anker MagGo Power Bank 15W Qi2 認証 ギフト ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fappbankstore%2F4571411223051.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/appbankstore_4571411223051",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9990,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1664.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

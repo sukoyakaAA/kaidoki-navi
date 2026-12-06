@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 11000,
+   "shop": "総合通販PREMOA Yahoo!店",
+   "title": "空気清浄機 シャープ FU-SC01-W プラズマクラスター7000 ホワイト系 〜6畳 SHARP ペットニオイ対策 花粉 寝室 玄関 キッチン 新生活 FUSC01 fusc01",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000320903.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000320903",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11000,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000320903.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11000,
+     "shop": "くらしEX 厳選米と生活家電のお店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040125839.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

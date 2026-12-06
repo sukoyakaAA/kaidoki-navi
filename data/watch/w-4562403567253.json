@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 5880,
+   "shop": "XPRICE Yahoo!店",
+   "title": "アイリスオーヤマ 低温製法米のおいしいごはん 国産米100% 200g×10パック×4【40食】 メーカー直送",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4562403567253.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4562403567253",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 6109,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4562403567253.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6198,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4562403567253.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

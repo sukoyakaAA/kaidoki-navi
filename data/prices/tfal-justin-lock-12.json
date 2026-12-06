@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 4180,
+   "shop": "ぱーそなるたのめーる",
+   "title": "ティファール　電気ケトル　ジャスティン　ロック　１．２Ｌ　ホワイト　ＫＯ５９０１ＪＰ　１台",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F1680377.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_1680377",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4299,
+     "shop": "daily-3.com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-3%2Ftfa9810-l1.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4780,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Frh71281%2F",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

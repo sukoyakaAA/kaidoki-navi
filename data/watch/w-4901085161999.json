@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 3780,
+   "shop": "FELICITY ヤフーショップ",
+   "title": "伊藤園 タリーズコーヒー バリスタズ ブラック 390ml 缶 24本 1ケース 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fito0180.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_ito0180",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3798,
+     "shop": "リカーBOSS 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F1897.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3798,
+     "shop": "リカーBOSS",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F1897.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 1178,
+   "shop": "YY卓杯便Z",
+   "title": "友桝飲料 蛍の郷の天然水 ミネラルウォーター 500ml ペットボトル×24本 (1ケース) 送料無料 (一部地域除く)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyytakuhaibin-2%2F83004165.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yytakuhaibin-2_83004165",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1328,
+     "shop": "YY卓杯便",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyytakuhaibin%2F83004165.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1425,
+     "shop": "味園サポート ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb95-140.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

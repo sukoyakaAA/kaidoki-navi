@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 9980,
+   "shop": "XPRICE Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 47L MAXZEN 小型 1ドア 右開き マクスゼン JR047HM01WH ホワイト コンパクト 単身ミニ 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4571495432783.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4571495432783",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10380,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4571495432783.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11580,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fjr047hm01wh.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

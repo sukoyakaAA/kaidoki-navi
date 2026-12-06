@@ -19,5 +19,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 24700,
+   "shop": "アイルズストアオンライン 適格請求書対応",
+   "title": "【即発送】EcoFlow RIVER 3 ポータブル電源 230Wh AC定格300W /サージ600W ※北海道沖縄発送不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fisles-store%2F0465-021513.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/isles-store_0465-021513",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 30900,
+     "shop": "EcoFlow公式 Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Friver2.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

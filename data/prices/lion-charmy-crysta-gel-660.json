@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 508,
+   "shop": "街の雑貨屋さん Yahoo!店",
+   "title": "食洗機用洗剤 チャーミー CHARMY クリスタ クリアEXジェル スイートオレンジの香り つめかえ 大型（660ｇ）/ ライオン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4903301380801.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/matinozakka_4903301380801",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 545,
+     "shop": "くすりのエビス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffines-f%2F4903301380801.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 547,
+     "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758981429-1-e.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 110755,
+   "shop": "PC&家電CaravanYU Yahoo!店",
+   "title": "アンカー・ジャパン A1763521 Anker Solix C1000 Gen 2 Portable Power Station オフホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-express%2F4571651001358.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-express_4571651001358",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 118100,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fjwj4738%2F",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 119510,
+     "shop": "PLUS YU",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusyu%2F4571651001358.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 12100,
+   "shop": "ホッチポッチ自由が丘WEB SHOP",
+   "title": "フードプロセッサー 電動 レコルト recolte コードレス カプセルカッター ボンヌ RCP-7 特典付 大根おろし 小型 氷も砕ける ブレンダー フードカッター 離乳食",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00014805-cordless-bonne.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hotchpotch_00014805-cordless-bonne",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12100,
+     "shop": "INOBUN　イノブン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finobun%2F079616.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12100,
+     "shop": "セレクトショップAQUA・アクア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-inc%2F100001101.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

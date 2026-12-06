@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 24000,
+   "shop": "エクセラープラス",
+   "title": "【新品(開封のみ・箱きず・やぶれ)】 アイリスオーヤマ サーキュレーター付き衣類乾燥除湿機 IJDC-P60-C アイボリー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100068369.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/excellar-plus_1100068369",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 24600,
+     "shop": "エクセラー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar%2F1100068369.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25000,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fi5-4967576648882.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

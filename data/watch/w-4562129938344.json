@@ -124,5 +124,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 2399,
+   "shop": "グラントマトYahoo!ショッピング店",
+   "title": "8年産米100％使用 きらっとごはん 白米 5kg(5kg×1袋) 送料無料 米 お米 米 5kg お米 5kg (沖縄・離島追加送料)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrantomato%2F4562129938344.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/grantomato_4562129938344",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2399,
+     "shop": "会津CROPS",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938344-2.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -103,5 +103,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 69800,
+   "shop": "takeweb",
+   "title": "シャープ　プラズマクラスター加湿空気清浄機 KI-TX75-W【限定セール】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4550556135696.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takeden-toshi_4550556135696",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 69800,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fwxx7126%2F",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 74000,
+     "shop": "サンサン マーケット",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fki-tx75-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
