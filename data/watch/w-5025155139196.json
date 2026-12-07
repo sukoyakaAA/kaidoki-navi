@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 60280,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "(長期無料保証) dyson（ダイソン） SV46 ABL2 Dyson V12 Detect Slim Absolute",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F5025155139196.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_5025155139196",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 65970,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F5025155139196.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 68780,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313849.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
