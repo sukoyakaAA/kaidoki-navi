@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 490,
+   "shop": "ヤマダデンキ Yahoo!店",
+   "title": "クレハ NEWクレラップ レギュラー 30cmX50m",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F8618115017.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamada-denki_8618115017",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 490,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F8618115017.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 490,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F8618115017.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

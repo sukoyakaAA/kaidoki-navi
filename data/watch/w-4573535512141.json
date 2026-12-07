@@ -40,15 +40,15 @@
    "alts": [
     {
      "price": 119000,
-     "shop": "GBFT Online",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs3-66at-csww.html",
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs3-66at-csww.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 119000,
-     "shop": "GBFT Premium",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs3-66at-csww.html",
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs3-66at-csww.html",
      "free_shipping": true,
      "ship": "free"
     }

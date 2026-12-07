@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 54800,
+   "shop": "PCあきんど",
+   "title": "エプソン ビジネスプロジェクター スタンダードモデル ベーシックシリーズ EB-E12 EPSON",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Feb-e12.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo_eb-e12",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55980,
+     "shop": "ラディカルベース Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fradical%2F4988617529908.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55980,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000912170.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

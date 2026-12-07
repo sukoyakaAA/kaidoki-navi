@@ -142,25 +142,25 @@
  {
   "date": "2026-12-07",
   "yahoo": {
-   "price": 497,
-   "shop": "ジムエールYahoo!店",
-   "title": "王子ネピア ネピア激吸収キッチンタオル４ロール ０",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshimiz%2F140378.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/shimiz_140378",
+   "price": 382,
+   "shop": "ホームセンターグッデイ",
+   "title": "ネピア 激吸収 キッチンタオル 4ロール 100カット キッチンペーパー 王子ネピア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhcgooday%2F7020384.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hcgooday_7020384",
    "free_shipping": false,
    "ship": "extra",
    "alts": [
     {
-     "price": 500,
-     "shop": "LOHACO by アスクル",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fnh10792%2F",
+     "price": 399,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901121335032.html",
      "free_shipping": false,
-     "ship": "extra"
+     "ship": "conditional"
     },
     {
-     "price": 514,
-     "shop": "シャイニングストアNEXT",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiningstore-next%2Fno-31337-001.html",
+     "price": 420,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901121335032.html",
      "free_shipping": false,
      "ship": "extra"
     }

@@ -114,20 +114,20 @@
  {
   "date": "2026-12-07",
   "yahoo": {
-   "price": 3470,
-   "shop": "e-zoa",
-   "title": "Amazon アマゾン Fire TV Stick HDモデル B0DVJ64ZLT(2681524)",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015927624.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/e-zoa_itm0015927624",
+   "price": 3980,
+   "shop": "コジマYahoo!店",
+   "title": "Amazon　FireTV Stick HD (2026)　B0DVJ64ZLT",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0840414695122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_0840414695122",
    "free_shipping": false,
    "ship": "extra",
    "alts": [
     {
-     "price": 3980,
-     "shop": "コジマYahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0840414695122.html",
-     "free_shipping": false,
-     "ship": "extra"
+     "price": 4299,
+     "shop": "らいぶshop2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F840414695122.html",
+     "free_shipping": true,
+     "ship": "free"
     },
     {
      "price": 4300,

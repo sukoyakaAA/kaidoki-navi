@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-07",
+  "yahoo": {
+   "price": 795,
+   "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+   "title": "さらさ 無添加 洗濯用洗剤 やさしい柑橘系の香り 詰め替え用 760g (約31日分) (1個)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758975225-1-e.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/minoku-value_1758975225-1-e",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 798,
+     "shop": "Vドラッグヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4987176304131-1.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 807,
+     "shop": "あきばおー ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4987176304131.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

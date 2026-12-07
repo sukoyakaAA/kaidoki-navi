@@ -124,17 +124,17 @@
    "alts": [
     {
      "price": 4485,
-     "shop": "リカーBOSS 2号店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F828.html",
-     "free_shipping": false,
-     "ship": "extra"
-    },
-    {
-     "price": 4485,
      "shop": "リカーBOSS",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F828.html",
      "free_shipping": false,
      "ship": "extra"
+    },
+    {
+     "price": 4487,
+     "shop": "四国うまいもんや Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshikokuumaimonya%2F003-501018-024.html",
+     "free_shipping": true,
+     "ship": "free"
     }
    ]
   }

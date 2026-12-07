@@ -86,14 +86,21 @@
  {
   "date": "2026-12-07",
   "yahoo": {
-   "price": 24545,
-   "shop": "Loloefigo",
-   "title": "タイガー魔法瓶(TIGER) 炊飯器 IH式 5.5合 炊きたて JPW-H100K ブラック",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floloefigo%2F2720250901221559.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/loloefigo_2720250901221559",
+   "price": 17800,
+   "shop": "タイガー魔法瓶Yahoo!ショッピング店",
+   "title": "炊飯器 5合炊き タイガー IH炊飯器 日本製 お手入れ2点 ブラック パン焼き 遠赤黒厚釜 ケーキ JPW-H100",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fjpw-h100k.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_jpw-h100k",
    "free_shipping": true,
    "ship": "free",
    "alts": [
+    {
+     "price": 24545,
+     "shop": "Loloefigo",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floloefigo%2F2720250901221559.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
     {
      "price": 24809,
      "shop": "吉兵衛店",
