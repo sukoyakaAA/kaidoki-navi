@@ -821,7 +821,9 @@ def build():
             cat = g.get("category")
             cta = ""
             if cat in CATNAME:
-                mine = sorted([pa for pa in items if pa[0]["category"] == cat], key=rank)[:3]
+                pick = g.get("products") or []  # 記事で取り上げる商品（id）。指定がなければカテゴリの上位3件
+                mine = ([pa for i in pick for pa in items if pa[0]["id"] == i][:6] if pick
+                        else sorted([pa for pa in items if pa[0]["category"] == cat], key=rank)[:3])
                 if mine:
                     cta = (f'<section><div class="sec-head"><h2 class="sec">記録中の{e(CATNAME[cat])}の値段をチェック</h2>'
                            f'<a class="more-link" href="{url(f"category/{cat}.html", 1)}">{e(CATNAME[cat])}をもっと見る ›</a></div>'
