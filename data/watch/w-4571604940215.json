@@ -142,25 +142,25 @@
  {
   "date": "2026-12-08",
   "yahoo": {
-   "price": 23252,
-   "shop": "電子問屋",
-   "title": "【ラッピング可】【即日発送】【新品】Shokz ショックス OpenRun Pro 2 SKZ-EP-000030 ブラック",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4571604940215.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_4571604940215",
+   "price": 21540,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "SHOKZ ショックス OpenRun Pro 2-Black SKZ-EP-000030 ブラック 新世代骨伝導イヤホン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001116120.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40001116120",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
-     "price": 23263,
-     "shop": "秋葉原　アウトレットプラザ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001056546.html",
-     "free_shipping": false,
-     "ship": "extra"
+     "price": 22500,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4571604940215.html",
+     "free_shipping": true,
+     "ship": "free"
     },
     {
-     "price": 24090,
-     "shop": "アキバ倉庫",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4571604940215.html",
+     "price": 22680,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000887802.html",
      "free_shipping": true,
      "ship": "free"
     }

@@ -180,15 +180,15 @@
    "alts": [
     {
      "price": 7780,
-     "shop": "メガストア Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F314623.html",
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F314623.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 7780,
-     "shop": "ゆにでのこづち Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F314623.html",
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F314623.html",
      "free_shipping": true,
      "ship": "free"
     }

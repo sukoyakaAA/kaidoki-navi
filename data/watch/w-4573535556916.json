@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 100000,
+   "shop": "JHBストア",
+   "title": "ダイキン 加湿ストリーマ空気清浄機  ツインストリーマ MCK907A-T ブラウン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4573535556916.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4573535556916",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 101000,
+     "shop": "ニッチ・リッチ・キャッチ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitsuyoshi%2Fdkn2-mck907a-0-t.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 101000,
+     "shop": "ニッチ・エクスプレス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn2-mck907a-0-t.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

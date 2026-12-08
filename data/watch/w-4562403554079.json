@@ -207,16 +207,16 @@
    "ship": "free",
    "alts": [
     {
-     "price": 4880,
-     "shop": "ウエノ電器 Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F1901114.html",
+     "price": 4700,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fjjx7520%2F",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 4880,
-     "shop": "収納宅配館 Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukusuku%2F1901114.html",
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F1901114.html",
      "free_shipping": true,
      "ship": "free"
     }

@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 3880,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ロイヤルカナン 猫 ブリティッシュショートヘアー 成猫用 2kg 正規品 キャットフード",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7068113.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_7068113",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3980,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905180.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4006,
+     "shop": "スイートペットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F108927151.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
