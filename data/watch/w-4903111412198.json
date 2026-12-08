@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 1019,
+   "shop": "Goodsaniaマック土居店",
+   "title": "シルコット 99.99％ 除菌 ウェットティッシュ 詰替 40枚×8個パック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4903111412198.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4903111412198",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1020,
+     "shop": "yamatoya",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduskinyamatoya%2F000136-5.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1043,
+     "shop": "ORANGE TOOL TOKIWA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Forangetool%2F2001458.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

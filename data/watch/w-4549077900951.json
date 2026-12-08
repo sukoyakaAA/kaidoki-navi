@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 53627,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "Panasonic(パナソニック) NH-D503-W ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F254660016989400.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_254660016989400",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 53920,
+     "shop": "デンキチWeb Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkichiweb%2F4549077900951.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55118,
+     "shop": "Den-Mart",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fden-mart%2F54669.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

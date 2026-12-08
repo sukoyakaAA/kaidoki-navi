@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 59580,
+   "shop": "eightloop 2nd",
+   "title": "ダイキン MC757A-W 空気清浄機 ストリーマ搭載 空気清浄22畳まで ホワイト 新品 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4573535565956.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eightloop2nd_4573535565956",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59670,
+     "shop": "ウエノ電器 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F7365379.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59670,
+     "shop": "照明とエアコン イエプロYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F7365379.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

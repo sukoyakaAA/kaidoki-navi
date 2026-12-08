@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 60280,
+   "shop": "Dyson公式Yahoo!ショッピング店",
+   "title": "掃除機 コードレス掃除機 ダイソン Dyson V12 Detect Slim Absolute SV46ABL2",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F637345-01.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dyson_637345-01",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 65879,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F5025155139196.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 65880,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313849.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

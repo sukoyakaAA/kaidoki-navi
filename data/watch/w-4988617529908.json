@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 52999,
+   "shop": "モバイル販売",
+   "title": "【新品】EPSON EB-E12【日曜日以外即日発送】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4988617529908.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaikyou_4988617529908",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 54800,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Feb-e12.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55970,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4988617529908.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

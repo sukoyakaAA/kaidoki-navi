@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 61340,
+   "shop": "ディーライズ2号",
+   "title": "★dyson / ダイソン Dyson Purifier Hot + Cool HP2 De-NOx HP12 WG [ホワイト/ゴールド]【ヒーター・ストーブ】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000890794.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-rise2_p000000890794",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 62259,
+     "shop": "JHBストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F5025155100547.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 62260,
+     "shop": "pandora-a3",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora-a3%2F5025155100547-4913.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

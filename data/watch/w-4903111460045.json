@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 991,
+   "shop": "Goodsaniaマック土居店",
+   "title": "シルコット ノンアルコール 除菌 ウェットティッシュ 詰替 43枚×8個",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4903111460045.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4903111460045",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 992,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4903111460045.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1028,
+     "shop": "工具ランドヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-5641103.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

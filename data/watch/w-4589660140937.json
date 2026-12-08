@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 1000,
+   "shop": "ティーライフshop 健康茶自然食品",
+   "title": "ルイボスティー 101包 ノンカフェイン お茶  ルイボス茶 大容量 水出し ティーバッグ 黒豆茶 100包 グリーンルイボスティー 50包 1000円ポッキリ ティーライフ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftealife%2F90199-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tealife_90199-2",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1080,
+     "shop": "FRESH ROASTER珈琲問屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftonya%2F56541.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1080,
+     "shop": "珈茶問屋アンジェ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fange-yokohama%2F56541.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

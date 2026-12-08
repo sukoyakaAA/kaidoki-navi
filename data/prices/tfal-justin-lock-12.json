@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 3650,
+   "shop": "くらし屋 Yahoo!ショッピング店",
+   "title": "ティファール T-fal 電気ケトル ジャスティン ロック 1.2L KO5901JP ホワイト KO5901JP 5908JP 590AJP 5902JP 5903JP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiya%2F201-9680700.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiya_201-9680700",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 4080,
+     "shop": "ソムリエ@ギフト Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsomurie%2Ft-fal-350.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4080,
+     "shop": "家具のソムリエ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpatie%2Ft-fal-350.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

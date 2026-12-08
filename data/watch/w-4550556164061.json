@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 54000,
+   "shop": "EZUセレクト",
+   "title": "シャープ 衣類乾燥除湿機 ハイブリッド方式 プラズマクラスター25000 ホワイト CV-TH150-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fezu-select%2F4550556164061.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ezu-select_4550556164061",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 77800,
+     "shop": "家電と雑貨のemon(えもん)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femon-shop%2Fcv-th150-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 77800,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fcv-th150-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

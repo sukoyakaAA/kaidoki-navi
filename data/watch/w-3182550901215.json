@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 12510,
+   "shop": "katopinストア",
+   "title": "【猫S/Oオルファライト4kg】【療法食】ロイヤルカナン 猫用 ユリナリーS/O オルファクトリーライト ドライ 4kg 送料無料(沖縄除く)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkatopin%2F6.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/katopin_6",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13230,
+     "shop": "ペットケアストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F88house%2F0000-000606.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13230,
+     "shop": "そらとかぜ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fburied-treasures%2F202522610116.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

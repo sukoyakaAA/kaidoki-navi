@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 4430,
+   "shop": "日本市場",
+   "title": "電気ストーブ ヒーター 小型 足元 転倒OFFスイッチ 出力切替2段階 簡単操作 ホワイト 幅30.5cm DS-D086(W) 山善 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnihoitiba%2Fyh-4983771149740.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nihoitiba_yh-4983771149740",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 4480,
+     "shop": "くらしのeショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Fq6650.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5510,
+     "shop": "G-ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fg--shop%2Fb0145ynpda.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

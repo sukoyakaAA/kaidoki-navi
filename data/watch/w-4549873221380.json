@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 66000,
+   "shop": "キューブファクトリー",
+   "title": "日立/Hitachi ルームエアコン 白くまくん AJシリーズ RAS-AJ2826S(W)(RAS-AJ2826S-W + RAC-AJ2826S) 主に10畳用 単相100V 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fhitachi202.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_hitachi202",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 67000,
+     "shop": "ダンドリープロYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdandorie%2F155419000000.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 67500,
+     "shop": "アットウイングドットコムYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatwing-y%2Fd553.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

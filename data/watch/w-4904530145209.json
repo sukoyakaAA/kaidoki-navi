@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 101639,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "レンジ 東芝 ER-D7000C(W) [ルナホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312916.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1312916",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 101640,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F273675.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 102500,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4904530145209.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

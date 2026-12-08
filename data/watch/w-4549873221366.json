@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 50190,
+   "shop": "家電と住設のイークローバー",
+   "title": "《在庫あり》◆15時迄出荷OK！日立 ルームエアコン【RAS-AJ2226S W】スターホワイト 2026年 AJシリーズ 白くまくん 単相100V 6畳程度 (旧品番 RAS-AJ2225S W)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fhitachi260416-001-000028-l.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/clover8888_hitachi260416-001-000028-l",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50190,
+     "shop": "あいあいショップさくら",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fiisakura39%2Fhitachi260416-001-000028-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50235,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F275274.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

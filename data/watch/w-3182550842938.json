@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 3960,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ロイヤルカナン 猫 ユリナリー 2kg ユリナリーケア FCN キャットフード 健康な尿を維持したい成猫用 生後12ヵ月齢以上の成猫用",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7012816.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_7012816",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3980,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905171.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4202,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F194534.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

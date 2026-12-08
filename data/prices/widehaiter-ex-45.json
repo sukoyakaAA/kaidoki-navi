@@ -205,5 +205,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 2260,
+   "shop": "通販 多摩SHOP",
+   "title": "花王 ワイドハイター EXパワー 4.5L",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftuuhan-tamashop%2F4901301509819.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tuuhan-tamashop_4901301509819",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2268,
+     "shop": "かいごのもり",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkawamurafukushi%2Fy-4901301509819.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2280,
+     "shop": "パッケージ・マルシェ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F21356.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

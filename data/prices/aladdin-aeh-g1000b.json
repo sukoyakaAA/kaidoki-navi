@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 12580,
+   "shop": "PCあきんどデジタル館",
+   "title": "アラジン 電気ストーブ 遠赤グラファイトヒーター 暖房 AEH-G1000B(G) グリーン AEH-G1000B-G Aladdin",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Faeh-g1000b-g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo-y_aeh-g1000b-g",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12580,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Faeh-g1000b-g.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12580,
+     "shop": "家電と雑貨のemon(えもん)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femon-shop%2Faeh-g1000b-g.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

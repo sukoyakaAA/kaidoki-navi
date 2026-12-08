@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 58950,
+   "shop": "しあわせ設備Next",
+   "title": "★最短出荷 事業者様限定 ★『 RAS-AJ2526S-W 』日立　ルームエアコン　8畳程度　単相100V　HITACHI 　ボッシュ BOSCH　ホワイト　AJシリーズ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiawasesetubinext%2Fras-aj2526s.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/shiawasesetubinext_ras-aj2526s",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 58950,
+     "shop": "アットウイングドットコムYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatwing-y%2Fd552.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 58950,
+     "shop": "あいあいショップさくら",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fiisakura39%2Fhitachi260416-001-000029-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

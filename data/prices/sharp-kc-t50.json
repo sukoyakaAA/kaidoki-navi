@@ -239,5 +239,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080212433",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 20980,
+   "shop": "ホームショッピング",
+   "title": "シャープ 加湿空気清浄機 KC-T50-W ホワイト 〜13畳 最大加湿量 500ml/h SHARP 加湿器 空気清浄機 KCT50W（ラッピング不可/熨斗対応不可）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0051.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/homeshop_0899-sha-0051",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20980,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20980,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 20878,
+   "shop": "ソフマップ中古専門ヤフー店",
+   "title": "〔中古〕SHARP(シャープ) 〔展示品〕 プラズマクラスター加湿空気清浄機 ホワイト系 KC-T50-W ［適用畳数：23畳 ／最大適用畳数(加湿)：14畳］〔258-ud〕",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fu-sofmap%2F2133080212433.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080212433",
+   "ship": "free"
+  }
  }
 ]

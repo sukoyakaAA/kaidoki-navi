@@ -50,5 +50,26 @@
    "ship": "free",
    "alts": []
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 28499,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』HUAWEI（ファーウェイ） FreeClip 2 [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F6942103169434.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_6942103169434",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28500,
+     "shop": "HUAWEI 公式 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhuaweistore%2F55037342.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

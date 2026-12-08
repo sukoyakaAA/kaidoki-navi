@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 27889,
+   "shop": "電子問屋",
+   "title": "【即日発送】【新品】Dyson ダイソン 掃除機 サイクロン式スティック V8 Slim Fluffy SV25 SLM シルバー ニッケル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F5025155139639.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_5025155139639",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 27900,
+     "shop": "エンドレスYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fendless%2F5025155139639.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 27900,
+     "shop": "相吉名品館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faikichimeihinkan%2F5025155139639.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

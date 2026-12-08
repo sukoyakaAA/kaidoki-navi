@@ -232,5 +232,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 9900,
+   "shop": "ホッチポッチ自由が丘WEB SHOP",
+   "title": "プラスマイナスゼロ ±0 スチームアイロン スタイルスチーマー XRS-D010 衣類スチーマー 特典付 ハンディ かけたまま コンパクト 軽量 除菌 消臭 シワ伸ばし",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00011729-xrsd010.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hotchpotch_00011729-xrsd010",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9900,
+     "shop": "plywood",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F11139053.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9900,
+     "shop": "チャゲ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchage%2F3621-003074.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

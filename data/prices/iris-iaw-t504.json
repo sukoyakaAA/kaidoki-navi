@@ -146,5 +146,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/recycle-sakasyo_260950",
    "ship": "extra"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 29800,
+   "shop": "ゆにでのこづち Yahoo!店",
+   "title": "全自動洗濯機 5.0kg IAW-T504 ホワイト アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F574712.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/unidy-y_574712",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29800,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F574712.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29800,
+     "shop": "収納宅配館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukusuku%2F574712.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 21780,
+   "shop": "いいものリサイクル サカショー",
+   "title": "洗濯機 全自動洗濯機 アイリスオーヤマ 5kg 2025年製 IAW-T504 ホワイト 簡易乾燥付き 室内搬入無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecycle-sakasyo%2F260950.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/recycle-sakasyo_260950",
+   "ship": "extra"
+  }
  }
 ]

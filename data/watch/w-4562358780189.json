@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 5308,
+   "shop": "ペットフォレストヤフー店",
+   "title": "◇ニュートロ　ナチュラルチョイス　小型犬用　成犬用　チキン＆玄米　3kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358780189.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petforestvalor_pf-4562358780189",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5309,
+     "shop": "ペッツビレッジクロスヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F10009943.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5309,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F274737.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

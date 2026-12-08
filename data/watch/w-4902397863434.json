@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 4560,
+   "shop": "ペッツマム 2号店",
+   "title": "24個セット ニュートロ シュプレモ トレイ 成犬用 全犬種用 100g 総合栄養食 ×24個セット",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetsmum2%2F4902397863434-24.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petsmum2_4902397863434-24",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4560,
+     "shop": "ペッツマム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetsmum%2F4902397863434-24.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4560,
+     "shop": "ペッツビレッジクロスヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55103011ku.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

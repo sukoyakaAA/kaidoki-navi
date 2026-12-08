@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "yahoo": {
+   "price": 13690,
+   "shop": "デジ倉",
+   "title": "ケルヒャー モバイル高圧洗浄機 OC5 Handy ハンディジェット モバイルセンジョウキOC5ハンディ (在庫あり) コードレス KARCHER認定販売店",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdejikura%2F4066529179692.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dejikura_4066529179692",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14198,
+     "shop": "照明専門店ライトエキスパート",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-expert%2F341k00044.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14198,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4066529179692.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
