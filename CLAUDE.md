@@ -35,6 +35,7 @@
 | `data/watch/` | 控えリストの値段の記録 |
 | `scripts/watch_report.py` | 控えリストのうち、記録が14日以上あり、ランキングが上がっている商品の一覧 |
 | `scripts/promote.py` | 控えリストの商品を表の商品に昇格させる（それまでの記録を引き継ぐので、昇格した日から判定とグラフが出る） |
+| `scripts/indexnow.py` | 毎朝の公開のあと、サイトマップのURLを IndexNow（Bing など。Edge の検索は Bing）に知らせる。鍵は `config/site.json` の `indexnow_key`（公開してよい値）で、サイト直下に `<鍵>.txt` として出している |
 | `.github/workflows/discover.yml` | 商品候補の収集（`config/discover.json` を push すると自動で動く） |
 
 - 値段の記録は**2年分（730日）**残す（`config/site.json` の `history_days`。2026-12-02 オーナーの方針）。判定とグラフは直近90日で出す。古い記録は去年との比較や買い時ガイドの根拠に使う。

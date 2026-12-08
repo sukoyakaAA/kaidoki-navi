@@ -72,3 +72,8 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: 検索エンジンに更新を知らせる（IndexNow）
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python scripts/indexnow.py

@@ -870,6 +870,9 @@ def build():
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (OUT / "llms.txt").write_text(llms_txt(items), encoding="utf-8")
+    if SITE.get("indexnow_key"):  # IndexNow（Bing など）用の鍵ファイル。公開してよい値
+        k = SITE["indexnow_key"]
+        (OUT / f"{k}.txt").write_text(k, encoding="utf-8")
     print(f"built {len(items)} items -> {OUT}")
 
 
