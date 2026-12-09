@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 11891,
+   "shop": "e-toolショッピング",
+   "title": "マキタ MUB1200 100V ブロワ 集じん機 集じん容量25L",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-tool-shopping%2F0088381729598.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-tool-shopping_0088381729598",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 11891,
+     "shop": "e-toolヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-tool-aaa%2F0088381729598.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 12247,
+     "shop": "高橋本社Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakahashihonsha%2Fmub1200.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

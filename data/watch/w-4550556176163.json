@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 49940,
+   "shop": "LIFE LUCK ヤフー店",
+   "title": "加湿器 大容量 シャープ KI-UX70 加湿空気清浄機 21畳 プラズマクラスター 16畳 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifeluck%2Fki-ux70.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lifeluck_ki-ux70",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50765,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21792702.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 51780,
+     "shop": "デンキヤ2 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkiya2%2Ffuux70w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 54500,
+   "shop": "おかいものだいすきストア",
+   "title": "パナソニック Panasonic 冷蔵庫 片開き2ドア NR-B18C3-W NRB18C3W 180L マットオフホワイト 送料込み 発送のみ  メーカー保証付き 新品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaco%2Fnrb18c3w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/naco_nrb18c3w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 54500,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Fnrb18c3w-4550719035092.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 56265,
+     "shop": "家電ランド ポパイネット Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000055904.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

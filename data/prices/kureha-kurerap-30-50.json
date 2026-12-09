@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 497,
+   "shop": "MプライスYahoo!店",
+   "title": "クレハ NEWクレラップ レギュラー お徳用　（30cm*50m）☆日用品※お取り寄せ商品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmprice-shop%2F4901422153502.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mprice-shop_4901422153502",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 498,
+     "shop": "SCB",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fscbmitsuokun1972%2F4901422153502.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 498,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901422153502.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

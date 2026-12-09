@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 23980,
+   "shop": "XPRICE Yahoo!店",
+   "title": "除湿機 衣類乾燥 アイリスオーヤマ デシカント式 衣類乾燥除湿機 サーキュレーター 家庭用 アイボリー 除湿器 除湿 乾燥 IJDC-P60-C メーカー直送",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4967576648882.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4967576648882",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24000,
+     "shop": "エクセラープラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100068369.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 24600,
+     "shop": "エクセラー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar%2F1100068369.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

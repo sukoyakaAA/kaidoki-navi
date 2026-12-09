@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 10480,
+   "shop": "XPRICE Yahoo!店",
+   "title": "イオン発生機 シャープ SHARP IG-MX15-B ブラック系 車載用 プラズマクラスターNEX イオン発生器 消臭 花粉 低消費電力 USB電源搭載 低騒音 igmx15 IGMX15",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000208584.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_2980000208584",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10480,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208584.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10480,
+     "shop": "ショップチャンネル Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000755804.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

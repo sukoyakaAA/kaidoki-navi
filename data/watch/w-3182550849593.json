@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 5650,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ロイヤルカナン ミニ インドア パピー 4kg ジッパー付き 正規品  室内で生活する小型犬 10ヶ月齢まで 子犬用 ドッグフード",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9214348.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_9214348",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5656,
+     "shop": "モコペットチャリティストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2F50677.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6000,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52901012.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

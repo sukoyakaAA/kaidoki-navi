@@ -117,5 +117,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 1399,
+   "shop": "才谷屋 Yahoo!店",
+   "title": "モバイルバッテリー 大容量 小型 軽量 薄型 13000mAh 3台同時充電 FIPRIN 6803 PSE モバ充 スマホ  iPhone 17 16 15 Android meta quest ポイント利用 タイプc",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farakawa5656%2Ffiprinktjdall.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/arakawa5656_fiprinktjdall",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1480,
+     "shop": "ONETOOTHショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonetoothshop%2F6897set.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

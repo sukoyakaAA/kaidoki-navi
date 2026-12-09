@@ -290,5 +290,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0b9wmn1yk-a9uxpu7b77qd9-3-20261130",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 17800,
+   "shop": "イートレンドヤフー店",
+   "title": "炊飯器 アイリスオーヤマ RC-PDA50-B [圧力IHジャー炊飯器 5.5合]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1243766.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/etrend-y_1243766",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18818,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4967576631099.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18818,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4967576631099.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 12728,
+   "shop": "MahanA Elua",
+   "title": "炊飯器 5.5合 計量カップ しゃもじ 1230W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-mahanaelua%2Fb0b9wmn1yk-a9uxpu7b77qd9-3-20261130.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0b9wmn1yk-a9uxpu7b77qd9-3-20261130",
+   "ship": "free"
+  }
  }
 ]

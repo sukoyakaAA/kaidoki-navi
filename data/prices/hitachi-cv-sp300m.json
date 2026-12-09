@@ -100,5 +100,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133074561707",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 27700,
+   "shop": "ショップチャンネル Yahoo!店",
+   "title": "日立 掃除機 パワかるサイクロン 日本製 強力パワー＆軽量ボディ CV-SP300M サイクロン式クリーナー 強い吸引力 緑色LEDライト 軽量仕様 自走機能",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000823236001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/shopch_4000823236001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28920,
+     "shop": "うさマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fusamart%2F9000001016346.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35800,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fcv-sp300m-n.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 25168,
+   "shop": "ソフマップ中古専門ヤフー店",
+   "title": "〔中古〕HITACHI(日立) 〔中古品〕 キャニスター掃除機 ライトゴールド CV-SP300M-N ［サイクロン式 ／コード式 ／水拭き対応］〔348-ud〕",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fu-sofmap%2F2133074561707.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133074561707",
+   "ship": "free"
+  }
  }
 ]

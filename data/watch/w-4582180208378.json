@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 19800,
+   "shop": "ZOZOTOWN Yahoo!店",
+   "title": "ノベルティ付き！「recolte レコルト」自動調理ポット ラージ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F104000208.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/zozo_104000208",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 19800,
+     "shop": "アンジェ インテリア雑貨",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fangers%2F168696.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19800,
+     "shop": "BEAUTYPARK Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faisopo%2Frecolte-pot-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

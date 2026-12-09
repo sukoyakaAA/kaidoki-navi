@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 1485,
+   "shop": "ココチのくらし雑貨店",
+   "title": "ディスペンサー キッチン洗剤 ボトル 液体 片手 tower タワー 山崎実業 キッチン 浮かせる収納 ホワイト ブラック 片手で出せるディスペンサー タワー tower",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zakkaya%2F073052139.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-zakkaya_073052139",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1485,
+     "shop": "モノギャラリー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmonogallery%2F074a-453.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1485,
+     "shop": "ママチー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmamachi%2F074a-453.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

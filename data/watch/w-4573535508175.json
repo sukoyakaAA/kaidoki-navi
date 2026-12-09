@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 82399,
+   "shop": "リコメン堂インテリア館",
+   "title": "ダイキン S286ATES-W 10畳 2.8kW 2026年モデル エアコン Eシリーズ DAIKIN 単相100V ダイキンエアコン ルームエアコン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fnq-4573535508175.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rcmdin_nq-4573535508175",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 83300,
+     "shop": "管材堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanzaido%2Fs286ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 83423,
+     "shop": "カホーオンラインショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fs286ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

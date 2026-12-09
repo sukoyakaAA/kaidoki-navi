@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 6307,
+   "shop": "ナチュラルスタイル for Pets",
+   "title": "正規品　ロイヤルカナン　猫ドライ　ステアライズド　4kg　避妊・去勢　成猫用(生後12ヵ月〜7歳)　避妊・去勢で太りやすい猫に　キャットフード　ロイカナ　FHN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550927383.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tokoton-dogfood_3182550927383",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 6377,
+     "shop": "モコペットチャリティストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-164082-00-00.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6380,
+     "shop": "Pet館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7185359.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

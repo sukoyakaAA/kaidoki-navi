@@ -61,5 +61,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 14960,
+   "shop": "NIPLUX Yahoo!店",
+   "title": "【1年保証付き】スーミンピロー ジェル枕 まくらカバー付き NIPLIFE SOOMIN PILLOW 肩こり 首こり ストレートネック 横向き 二段階高さ クリスマス プレゼント",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnissoplus%2Fnl-sp25.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nissoplus_nl-sp25",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14960,
+     "shop": "NIPLUX 公式ストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniplux%2Fnl-sp25-nb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

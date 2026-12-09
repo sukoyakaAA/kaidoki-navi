@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 1628,
+   "shop": "XPRICE Yahoo!店",
+   "title": "ドウシシャ NGHS-81BK シングルハンガー ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4549549938765.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4549549938765",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1743,
+     "shop": "睦SHOP・ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanuaryshop%2Fqez174753190958227.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1870,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4549549938765.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

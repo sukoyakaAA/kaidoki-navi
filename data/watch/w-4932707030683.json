@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 2580,
+   "shop": "イエステムオンラインストア",
+   "title": "[4種 各10袋 計40杯 (A-10) ] ドトールコーヒー DOUTOR ドリップパック アソート アロマブレンド / 深煎りブレンド / モカブレンド / キリマンジャロ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyestem%2F0435-010503.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yestem_0435-010503",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3375,
+     "shop": "味園サポート ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb59-53.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3466,
+     "shop": "ニシマショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnishimashop%2Fnsccb7839d4b.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

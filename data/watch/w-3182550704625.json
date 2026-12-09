@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 3630,
+   "shop": "ペットファミリー アニマルボンズ",
+   "title": "ロイヤルカナン FHN インドア 室内で生活する成猫用 2kg (52905077) ※お一人様5個まで [猫 キャット ドライフード]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905077.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52905077",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3642,
+     "shop": "ナチュラルスタイル for Pets",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550704625.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3644,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F75318.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

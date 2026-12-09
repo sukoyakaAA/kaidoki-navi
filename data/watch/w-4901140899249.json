@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 10579,
+   "shop": "ライフマーケットPLUS Yahoo!店",
+   "title": "イワタニ Iwatani カセットガスストーブ マイ暖miniミニ CB-STV-MIN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fcb-stv-min.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/life-ma_cb-stv-min",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10579,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fcb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10680,
+     "shop": "タウンモールNEO",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

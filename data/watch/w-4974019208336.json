@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 7200,
+   "shop": "アイランド Yahoo!店",
+   "title": "シャープ IZ-C100C2 プラズマクラスター空気清浄機 交換イオンカートリッジ 純正品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Failandstore%2F4974019208336.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ailandstore_4974019208336",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7301,
+     "shop": "アールツー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-ru2%2Farutsuae55ec0263.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7304,
+     "shop": "gourdストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourd-store%2Fgr-e907xdutqc.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

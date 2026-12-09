@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 878,
+   "shop": "山本工房",
+   "title": "シズカウィル iPhone12 用 / iPhone12 Pro 用 ガラスフィルム 強化ガラス 気泡レス 保護フィルム フィルム 液晶保護",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbookmiyako%2F20261002001930-00654.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bookmiyako_20261002001930-00654",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 980,
+     "shop": "shizukawill(シズカウィル)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizukawill%2Fap-ip12pglw-t.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1047,
+     "shop": "ウルマックスジャパン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fulmax%2Fch-4571567772830.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

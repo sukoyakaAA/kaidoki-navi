@@ -47,5 +47,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 15800,
+   "shop": "テスコム公式Yahoo!店",
+   "title": "【在庫限り残り僅か】 電子レンジ オーブンレンジ 18L フラットテーブル あたため コンパクト 一人暮らし 1年保証 TRH30A-W テスコム 公式店 日本メーカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftescom-shop%2Ftrh30.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tescom-shop_trh30",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17380,
+     "shop": "エレコムダイレクトショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felecom%2F4975302833013.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25810,
+     "shop": "LOHACO by アスクル(直送品グループ1)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fwaw4069%2F",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

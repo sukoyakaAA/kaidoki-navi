@@ -166,5 +166,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 1590,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "ケーブル Anker Zolo USB-C &amp; USB-C ケーブル (240W, 高耐久ナイロン) USB PD対応 高耐久ナイロン素材採用 iPhone 18 / 17 / 16 / Galaxy iPad Pro アンカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa8060.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a8060",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2450,
+     "shop": "PodPark Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpodpark%2F4571651000931.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

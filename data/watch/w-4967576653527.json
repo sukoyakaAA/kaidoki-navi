@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 42800,
+   "shop": "XPRICE Yahoo!店",
+   "title": "冷凍庫 小型 家庭用 66L 右開き アイリスオーヤマ セカンド冷凍庫 ホワイト IUSN-7A-W 新生活 一人暮らし メーカー直送",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4967576653527.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4967576653527",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4967576653527.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 49120,
+     "shop": "MAXZEN Direct Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaxzen%2F4967576653527.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

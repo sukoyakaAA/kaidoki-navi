@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 3980,
+   "shop": "ペットファミリー アニマルボンズ",
+   "title": "ロイヤルカナン FHN キトン 成長後期の子猫用 2kg (52905070) ※お一人様5個まで [猫 キャット ドライフード]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905070.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52905070",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4006,
+     "shop": "スイートペットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77687270.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4007,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F75294.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

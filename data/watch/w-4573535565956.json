@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 59560,
+   "shop": "ハウズ Yahoo!店",
+   "title": "ダイキン ストリーマ空気清浄機 2027年モデル 〜22畳 MC757A-W ホワイト PM2.5対応 2710070135165【代引き支払い不可】【北海道・沖縄・離島は送料別途】-FC-",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhows-yho%2F4573535565956.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hows-yho_4573535565956",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59580,
+     "shop": "eightloop 2nd",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4573535565956.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59670,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2F7365379.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 56144,
+   "shop": "JHBストア",
+   "title": "ダイソン 空気清浄ファンヒーター Dyson Purifier Hot+Cool HP2 De-NOx ホワイト/ゴールド HP12WG  hp12wg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F5025155100547.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_5025155100547",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 56145,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fhp-12wg-gggg.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 56145,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fhp-12wg-gggg.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

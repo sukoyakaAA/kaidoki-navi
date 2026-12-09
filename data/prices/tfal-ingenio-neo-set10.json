@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 13800,
+   "shop": "くらし屋 Yahoo!ショッピング店",
+   "title": "ティファール T-fal インジニオ・ネオ IHパレットアミ ミントグリーン セット10 L834SA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiya%2F201-9303900.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiya_201-9303900",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13800,
+     "shop": "daily-3.com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-3%2Ftfa3142-10.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13938,
+     "shop": "ソムリエ@ギフト Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsomurie%2Ft-fal-433.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

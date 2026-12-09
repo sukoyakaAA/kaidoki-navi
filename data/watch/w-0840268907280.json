@@ -117,5 +117,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-09",
+  "yahoo": {
+   "price": 39979,
+   "shop": "電子問屋",
+   "title": "【ラッピング可】【即日発送】【新品】Amazon アマゾン 電子書籍リーダー Kindle Paperwhite 16GB 2026モデル B0GV5VHTL6 グラファイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840268907280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_0840268907280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39980,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F0840268907280-41-56026.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
