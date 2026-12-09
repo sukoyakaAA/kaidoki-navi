@@ -22,7 +22,7 @@
 | `scripts/check_data.py` | 価格データの点検 |
 | `scripts/clean_used.py` + `.github/workflows/clean_used.yml` | これまでの記録から中古の出品を取り除く後片付け（手動実行。2026-12-02 に一度実行） |
 | `static/style.css` + `static/theme-modern.css` | デザイン。`config/site.json` の `theme` で今どき風テーマ（明るい配色・オレンジ〜ピンクの差し色）を重ねている |
-| `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開 |
+| `.github/workflows/update.yml` | 毎朝の価格取得→サイト生成→公開。GitHubの予約実行は混雑で飛ばされることがあるので、6:17のほかに予備として8:47と11:37にも予約している（その日の「価格データ更新」が済んでいれば何もしない） |
 | `scripts/check_visits.py` | Cloudflare Web Analytics から閲覧数を取得して `data/visits.json` に記録。初めての閲覧があったら Issue でオーナーに通知 |
 | `.github/workflows/visits.yml` | 閲覧数の記録（1時間ごと） |
 | `scripts/fetch_trends.py` | Yahoo!ショッピングの高評価トレンドランキングを毎朝取得して `data/trends/<日付>.json` に保存（`config/trends.json` のキーワードごとに30位まで。`_candidates` は新カテゴリ候補の観測用） |

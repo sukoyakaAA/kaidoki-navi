@@ -3,6 +3,8 @@ name: 価格の取得とサイト更新
 on:
   schedule:
     - cron: "17 21 * * *"   # 毎日 日本時間 6:17
+    - cron: "47 23 * * *"   # 予備：日本時間 8:47（GitHubの予約実行が飛ばされた日のため）
+    - cron: "37 2 * * *"    # 予備：日本時間 11:37
   workflow_dispatch:         # Actions 画面から手動実行
   push:
     branches: [main]
@@ -25,13 +27,24 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: 今日の分が済んでいるか確認（予備の予約実行のとき）
+        id: chk
+        run: |
+          d=$(TZ=Asia/Tokyo date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && git log -n 50 --format=%s | grep -q "価格データ更新 $d"; then
+            echo "done=true" >> "$GITHUB_OUTPUT"; echo "今日の分は済んでいるので何もしません"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.chk.outputs.done != 'true'
         with:
           python-version: "3.12"
 
       - name: 価格を取得
-        if: github.event_name != 'push'
+        if: steps.chk.outputs.done != 'true' && (github.event_name != 'push')
         env:
           RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
           RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
@@ -42,7 +55,7 @@ jobs:
         run: python scripts/fetch_prices.py
 
       - name: ランキングを取得
-        if: github.event_name != 'push'
+        if: steps.chk.outputs.done != 'true' && (github.event_name != 'push')
         env:
           YAHOO_CLIENT_ID: ${{ secrets.YAHOO_CLIENT_ID }}
           VC_SID: ${{ secrets.VC_SID }}
@@ -50,11 +63,11 @@ jobs:
         run: python scripts/fetch_trends.py
 
       - name: 控えリストを更新
-        if: github.event_name != 'push'
+        if: steps.chk.outputs.done != 'true' && (github.event_name != 'push')
         run: python scripts/update_watchlist.py
 
       - name: 価格データを保存
-        if: github.event_name != 'push'
+        if: steps.chk.outputs.done != 'true' && (github.event_name != 'push')
         run: |
           git config user.name "kaidoki-bot"
           git config user.email "kaidoki-bot@users.noreply.github.com"
@@ -64,16 +77,20 @@ jobs:
           git pull --rebase origin main && git push
 
       - name: サイトを生成
+        if: steps.chk.outputs.done != 'true'
         run: python scripts/build_site.py
 
       - uses: actions/configure-pages@v5
+        if: steps.chk.outputs.done != 'true'
       - uses: actions/upload-pages-artifact@v4
+        if: steps.chk.outputs.done != 'true'
         with:
           path: site
       - id: deploy
+        if: steps.chk.outputs.done != 'true'
         uses: actions/deploy-pages@v5
 
       - name: 検索エンジンに更新を知らせる（IndexNow）
-        if: github.event_name != 'push'
+        if: steps.chk.outputs.done != 'true' && (github.event_name != 'push')
         continue-on-error: true
         run: python scripts/indexnow.py
