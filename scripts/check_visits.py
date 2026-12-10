@@ -70,9 +70,26 @@ def fetch_days(days: int = 30) -> dict[str, dict]:
     return out
 
 
-def first_visit_issue_exists(repo: str, gh: dict) -> bool:
-    items = get_json(f"https://api.github.com/repos/{repo}/issues?state=all&labels=first-visit&per_page=1", gh)
+# 運営者の閲覧を数えない設定（?owner=1）にした日。これより後の閲覧を「お客さんの閲覧」として数える
+REAL_SINCE = "2026-12-02"
+
+
+def issue_exists(repo: str, gh: dict, label: str) -> bool:
+    items = get_json(f"https://api.github.com/repos/{repo}/issues?state=all&labels={label}&per_page=1", gh)
     return bool(items)
+
+
+def open_real_visit_issue(repo: str, gh: dict, day: str, info: dict) -> None:
+    top = sorted(info["pages"].items(), key=lambda x: -x[1])[:5]
+    pages = "\n".join(f"- `{p}`：{n}回" for p, n in top)
+    body = (f"@{OWNER} お客さんの閲覧、1人目がやってきました 🎉\n\n"
+            f"- 日付（UTC）：{day}\n- 閲覧数：{info['pageviews']}回\n\n見られたページ：\n{pages}\n\n"
+            f"サイト：{SITE_URL}\n\n"
+            "※ 運営者の端末（`?owner=1` を開いた端末）からの閲覧は数えていません。\n"
+            "※ Cloudflare の集計は間引いて数えるため、閲覧数は10回単位になることがあります。\n"
+            "※ この Issue は閉じてかまいません。")
+    post_json(f"https://api.github.com/repos/{repo}/issues",
+              {"title": "🎉 お客さんの閲覧がありました！", "body": body, "labels": ["real-visit"]}, gh)
 
 
 def open_issue(repo: str, gh: dict, day: str, info: dict) -> None:
@@ -102,10 +119,14 @@ def main() -> int:
     repo = os.environ.get("GITHUB_REPOSITORY")
     if total > 0 and repo and os.environ.get("GITHUB_TOKEN"):
         gh = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}
-        if not first_visit_issue_exists(repo, gh):
+        if not issue_exists(repo, gh, "first-visit"):
             first = min(d for d, e in hist.items() if e["pageviews"] > 0)
             open_issue(repo, gh, first, hist[first])
             print("はじめてのアクセスを通知しました")
+        real = [d for d, e in hist.items() if d >= REAL_SINCE and e["pageviews"] > 0]
+        if real and not issue_exists(repo, gh, "real-visit"):
+            open_real_visit_issue(repo, gh, min(real), hist[min(real)])
+            print("お客さんの閲覧を通知しました")
     return 0
 
 
