@@ -215,10 +215,10 @@
     },
     {
      "price": 3578,
-     "shop": "爽快ドリンク専門店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukaidrink%2F4902102107358.html",
-     "free_shipping": true,
-     "ship": "free"
+     "shop": "爽快ドラッグ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4902102107358.html",
+     "free_shipping": false,
+     "ship": "extra"
     }
    ]
   }

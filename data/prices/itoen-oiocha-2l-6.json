@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 1166,
+   "shop": "味園サポート ヤフー店",
+   "title": "伊藤園 お〜いお茶 緑茶 2Lペットボトル×6本入｜ 送料別",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb7-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/misono-support_b7-2",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1358,
+     "shop": "くすりのエビス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffines-f%2F4901085614730-6.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1428,
+     "shop": "薬のファインズファルマ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffinespharma%2F4901085614730-6.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
+ }
+]

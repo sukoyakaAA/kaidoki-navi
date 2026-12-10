@@ -151,16 +151,16 @@
    "ship": "extra",
    "alts": [
     {
-     "price": 1028,
-     "shop": "工具ランドヤフーショップ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-5641103.html",
+     "price": 1015,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F2874673014.html",
      "free_shipping": false,
      "ship": "extra"
     },
     {
-     "price": 1043,
-     "shop": "ORANGE TOOL TOKIWA",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Forangetool%2F5641103.html",
+     "price": 1015,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F2874673014.html",
      "free_shipping": false,
      "ship": "extra"
     }

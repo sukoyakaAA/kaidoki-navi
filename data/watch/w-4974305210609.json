@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 22497,
+   "shop": "GBFT Premium",
+   "title": "ZOJIRUSHI 象印 もちつき機 力もち マイコン全自動 ホワイト BS-ED10-WA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2F9w-4bny-71wv.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft_9w-4bny-71wv",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22497,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2F9w-4bny-71wv.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22497,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fbs-ed10-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

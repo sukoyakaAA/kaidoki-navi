@@ -199,17 +199,17 @@
   "date": "2026-12-11",
   "yahoo": {
    "price": 9420,
-   "shop": "ケーズデンキ Yahoo!ショップ",
-   "title": "Panasonic（パナソニック） DS-FAS1200-H セラミックファンヒーター グレー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4549980971604.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4549980971604",
+   "shop": "コジマYahoo!店",
+   "title": "パナソニック　Panasonic　セラミックファンヒーター 1150W 防滴仕様 切タイマー付き チャコール　DS-FAS1200-H",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4549980971604.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4549980971604",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
      "price": 9420,
-     "shop": "コジマYahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4549980971604.html",
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4549980971604.html",
      "free_shipping": true,
      "ship": "free"
     },

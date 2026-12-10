@@ -26,5 +26,42 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 5980,
+   "shop": "照明とエアコン イエプロYahoo!店",
+   "title": "セラミックヒーター 即暖 人感センサー コンパクト 軽量 転倒時 消し忘れ 自動オフ セラミックファンヒーター PCH-125D-W アイリスオーヤマ *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F7141523.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_7141523",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5980,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7141523.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5980,
+     "shop": "ウエノ電器 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2Fp7141523.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 7097,
+   "shop": "プールトップ9",
+   "title": "アイリスオーヤマ セラミックファンヒーター 人感センサー付 (1200W/600W 2段階切替) ホワイト PCH-125D-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjiatentusp4%2F20211219002554-04439us.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jiatentusp4_20211219002554-04439us",
+   "ship": "free"
+  }
  }
 ]
