@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 5919,
+   "shop": "ペッツビレッジクロスヤフー店",
+   "title": "公認店 ニュートロ ナチュラル チョイス 避妊 去勢 超小型犬 小型犬 成犬用 3kg チキン＆玄米 生後8ヶ月以上 NATURAL CHOICE",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F10025149.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_10025149",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5919,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F274758.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 5919,
+     "shop": "charm 第2ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanetgarden%2F274758.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

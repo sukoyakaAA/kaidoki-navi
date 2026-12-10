@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 14800,
+   "shop": "マイルーム Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 2ドア 小型 58L コンパクト 右開き 耐熱トップテーブル 家庭用 新生活 会社 セカンド冷蔵庫 KnotiaVita 冷凍冷蔵庫 RF-S58WD *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2Fm7355987.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joylight_m7355987",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15800,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7355987f.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 17800,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm7355987.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

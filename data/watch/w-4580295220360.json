@@ -82,5 +82,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 1298,
+   "shop": "charm 第2ヤフー店",
+   "title": "国産ペットシーツ　薄型レギュラー　１６０枚　１回交換タイプ（４５ｃｍ×３４ｃｍ）　お一人様４点限り",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanetgarden%2F214000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chanetgarden_214000",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1298,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F214000.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 8680,
+   "shop": "アイテンプ 生活雑貨店",
+   "title": "カークランド ドッグフード サーモン＆ポテト 成犬用 15.87kg ネイチャーズドメイン グレインフリー いぬ ペット 食品 えさ コストコ 470974",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitemp-yh%2Fi-co144.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/itemp-yh_i-co144",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 8866,
+     "shop": "亀山商店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkameyamastore%2Fcos-567128.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9343,
+     "shop": "Cocomo Market",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjun-shoten%2F0096619470976-blue.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

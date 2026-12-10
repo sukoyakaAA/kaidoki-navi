@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 41174,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "SHARP（シャープ） KI-US50-W 加湿空気清浄機 空清：主に23畳、加湿：主に17畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4550556176187.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4550556176187",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 41580,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4550556176187.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 41580,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4550556176187.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

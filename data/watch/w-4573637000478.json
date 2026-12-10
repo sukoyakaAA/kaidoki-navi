@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 51458,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "三菱(ミツビシ) MJ-P180ZX-W ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F255500008555000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_255500008555000",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 51460,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Fmjp180zxw-4573637000478.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 51473,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

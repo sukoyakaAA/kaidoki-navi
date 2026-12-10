@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 20980,
+   "shop": "サンドラッグe-shop",
+   "title": "【台数限定特価】加湿空気清浄機 シャープ KC-50TH7 W ホワイト系 プラズマクラスター7000 花粉対策 薄型 HEPAフィルター 花粉",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4974019243191.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4974019243191",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 21100,
+     "shop": "ショップチャンネル Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000756697001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24800,
+     "shop": "くらしのeショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2F89745.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

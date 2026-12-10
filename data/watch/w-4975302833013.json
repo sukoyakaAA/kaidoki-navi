@@ -75,5 +75,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 17380,
+   "shop": "エレコムダイレクトショップ",
+   "title": "テスコム オーブンレンジ 電子レンジ フラットテーブル式 電熱器具 レンジ・オーブン・グリルの計18種類 メニュー ホワイト  TESCOM TRH30A-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felecom%2F4975302833013.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/elecom_4975302833013",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25810,
+     "shop": "LOHACO by アスクル(直送品グループ1)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fwaw4069%2F",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

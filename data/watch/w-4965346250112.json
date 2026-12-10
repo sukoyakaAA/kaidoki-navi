@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 1300,
+   "shop": "クリックル",
+   "title": "国産 ミネラルウォーター ピュアの森 500ml 24本 天然水 軟水 ペットボトル  ファスティング 断食 水断食 ブラックフライデー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvicpure50024.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vicpure50024",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1495,
+     "shop": "eジャパン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fejapan%2F024-4965346250112t.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1811,
+     "shop": "エレフショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feleftheria-shop%2Fs-b06xj5tzsv-20261018.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 3879,
+   "shop": "モコペットチャリティストア",
+   "title": "ロイヤルカナン ブリティッシュ ショートヘアー 2kg / ブリティッシュ ショートヘアー 成猫用(生後12ヵ月齢から12歳まで) / ジッパー有り[正規品]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-149012-00-00.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-149012-00-00",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3880,
+     "shop": "Pet館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7068113.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3980,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905180.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

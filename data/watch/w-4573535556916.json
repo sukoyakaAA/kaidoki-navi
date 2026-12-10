@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 100000,
+   "shop": "JHBストア",
+   "title": "ダイキン 加湿ストリーマ空気清浄機  ツインストリーマ MCK907A-T ブラウン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4573535556916.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4573535556916",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 102000,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4573535556916.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 109780,
+     "shop": "ソフマップ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4573535556916.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

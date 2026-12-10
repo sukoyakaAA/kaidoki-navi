@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 29898,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』Panasonic(パナソニック) Technics EAH-AZ100-S [シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549980797297.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_4549980797297",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29899,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29899,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

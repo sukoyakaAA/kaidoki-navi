@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 20359,
+   "shop": "JHBストア",
+   "title": "象印マホービン　ZOJIRUSHI  スチーム式加湿器 グレー EE-DG50-HA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4974305232540.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4974305232540",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20360,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20360,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

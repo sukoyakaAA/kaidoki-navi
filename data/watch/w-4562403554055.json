@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 4680,
+   "shop": "食福堂",
+   "title": "パックご飯 150g 30食 アイリス 低温製法米 CM パックごはん レトルトご飯 パック 非常食 保存食 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomenokura%2F1901113.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/komenokura_1901113",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4680,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4680,
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

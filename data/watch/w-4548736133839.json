@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 3352,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "SONY（ソニー） WI-C100 BZ Ｂｌｕｅｔｏｏｔｈヘッドホン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4548736133839.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4548736133839",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3770,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4548736133839.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 3770,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4548736133839.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

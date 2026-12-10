@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 2604,
+   "shop": "アカリカ Yahoo!店",
+   "title": "電気敷き毛布 洗える 暖かい あったか 足元 140×80 ダニ シングル テクノス EM-510M",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakarica%2Fed3957361.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akarica_ed3957361",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2604,
+     "shop": "測定器・工具のイーデンキ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fedenki%2Fed3957361.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2604,
+     "shop": "電子部品のebuhin",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febuhin%2Fed3957361.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

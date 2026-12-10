@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 19800,
+   "shop": "ホッチポッチ自由が丘WEB SHOP",
+   "title": "スープメーカー レコルト recolte 自動調理ポット ラージ RSY-3 大容量 全自動 スープ 作る 家電 豆乳メーカー ポタージュ スムージー 離乳食 洗いやすい ギフト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00015379-cooking-pot-large.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hotchpotch_00015379-cooking-pot-large",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19800,
+     "shop": "セレクトショップAQUA・アクア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-inc%2F100001541.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19800,
+     "shop": "plywood",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F20149424.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

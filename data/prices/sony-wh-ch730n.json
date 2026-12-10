@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 17000,
+   "shop": "TAYネットショップ",
+   "title": "ソニー SONY ワイヤレスノイズキャンセリングヘッドホン WH-CH730N B ブラック Bluetooth 6.0 LE Audio 最大50時間再生 折りたたみ 軽量 マルチポイント",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftaynet%2Fch730b.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/taynet_ch730b",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17300,
+     "shop": "アキバ倉庫",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 17819,
+     "shop": "Electric UNAGI",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felectricunagi%2F1311-008400.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

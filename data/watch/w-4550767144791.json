@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 13200,
+   "shop": "セレクトショップAQUA・アクア",
+   "title": "加湿器 選べる豪華特典 スチーム式 上から給水 大容量 2.8L ゴリラのゴリ霧中 ドウシシャ スチーム加湿器 1000ml/h スピード加湿 加熱式 上部給水 お手入れ簡単",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-inc%2F34001111.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aqua-inc_34001111",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13200,
+     "shop": "リコメン堂ホームライフ館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdhl%2Fds-grk-2601.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13200,
+     "shop": "リコメン堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fds-grk-2601.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

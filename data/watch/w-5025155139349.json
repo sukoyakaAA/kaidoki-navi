@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 47889,
+   "shop": "電子問屋",
+   "title": "【即日発送】【新品】Dyson ダイソン コードレススティッククリーナー サイクロン式 V12 Detect Slim Fluffy SV46 FF2 イエロー/アイアン/ニッケル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F5025155139349.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_5025155139349",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47900,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313794.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47950,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000989502.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

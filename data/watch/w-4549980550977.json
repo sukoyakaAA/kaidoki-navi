@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 13050,
+   "shop": "コジマYahoo!店",
+   "title": "パナソニック　Panasonic　ナノイーＸ発生器 ブラック (適用畳数：1畳 車載・省スペース用)　F-GMU01-K",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4549980550977.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4549980550977",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13050,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980550977-22-9796.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13200,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F1392979011.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 30243,
+   "shop": "爽快ドラッグ",
+   "title": "東芝 角皿式 スチームオーブンレンジ 23L ER-Y60(W) ( 1台 )/ 東芝(TOSHIBA)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4904530119965.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4904530119965",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34870,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fer-y60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37350,
+     "shop": "スーパーぎおん ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgioncard%2Fer-y60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

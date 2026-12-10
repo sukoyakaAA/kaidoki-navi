@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-10",
+  "yahoo": {
+   "price": 10380,
+   "shop": "ディスカウントショップとーるりーす",
+   "title": "イワタニ　カセットガスストーブ マイ暖mini　マイ暖ミニ　CB-STV-MIN　iwatani　岩谷産業",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fto-rulease%2F1-240001019676.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/to-rulease_1-240001019676",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10579,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fcb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10579,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fcb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
