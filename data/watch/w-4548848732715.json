@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 57250,
+   "shop": "B-サプライズ",
+   "title": "除湿機 ダイキン カライエ 乾燥 水捨て不要 デシカント方式 自動運転 住まい向け 壁掛 JKT10VS",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fb-surprisep%2F4548848732715.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/b-surprisep_4548848732715",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 58462,
+     "shop": "インボイス対応 アサヒデンキヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F79333.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 60060,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000663477.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

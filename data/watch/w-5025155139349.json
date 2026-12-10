@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 47837,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "掃除機 ダイソン Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313794.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1313794",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47838,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F5025155139349.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47888,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F5025155139349.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

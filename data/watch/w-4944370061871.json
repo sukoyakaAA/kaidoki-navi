@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3278,
+   "shop": "コジマYahoo!店",
+   "title": "ライフオンプロダクツ　充電式ホットスカーフ アイボリー　LCAWA018-IV",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4944370061871.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4944370061871",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3278,
+     "shop": "YO-KO Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyo-ko%2Flcawa018.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 3278,
+     "shop": "インテリアショップ roomy",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Froomy%2Fhnw2005-sx01c-1.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 49500,
+   "shop": "キューブファクトリー",
+   "title": "日立/Hitachi ルームエアコン 白くまくん AJシリーズ RAS-AJ2226S(W)(RAS-AJ2226S-W+RAC-AJ2226S) 主に6畳 100V 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fh-hitachi200.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_h-hitachi200",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50170,
+     "shop": "あいあいショップさくら",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fiisakura39%2Fhitachi260416-001-000028-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50170,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fhitachi260416-001-000028-l.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

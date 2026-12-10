@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3190,
+   "shop": "爽快ドラッグ",
+   "title": "オキシクリーン EX 粉末タイプ 正規輸入品 ( 3270g )/ オキシクリーン(OXI CLEAN)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4571169853869.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4571169853869",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3190,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fj508794%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3190,
+     "shop": "グラフィコ公式 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgraphico%2Foxn242073.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

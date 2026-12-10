@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 94070,
+   "shop": "ライフマーケットYahoo!店",
+   "title": "HITACHI 日立 白くまくん RAS-AJ4026D-W ルームエアコン 4.0kW 2026年モデル 14畳程度 単相200V 軒先配送のみ 北海道・沖縄・離島配送不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fras-aj4026d-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/life-marketkyoto_ras-aj4026d-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 94070,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fras-aj4026d-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 94070,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fras-aj4026d-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

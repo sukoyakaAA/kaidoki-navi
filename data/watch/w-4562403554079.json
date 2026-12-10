@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3480,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "パックご飯 200g レンジアップ 5点セット レトルトご飯 レトルトカレー パックごはん 惣菜 もつ煮込み 牛すじ大根 鶏もも大根 カレー 仕送り まとめ買い",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1917344.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1917344",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4700,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fjjx7520%2F",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4880,
+     "shop": "収納宅配館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukusuku%2F1901114.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

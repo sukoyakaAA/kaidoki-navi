@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 46880,
+   "shop": "家電と住宅設備の取替ドットコム",
+   "title": "エアコン 6畳  冷暖房 東芝 TMシリーズ RAS-2215TM-W 単相100V コンパクト 高さ250mm",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftorikae-com%2Fras-2215tm-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/torikae-com_ras-2215tm-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 46980,
+     "shop": "家電と住宅設備のジュプロ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-jyupro%2Fras-2215tm-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 46980,
+     "shop": "リフォームの生活堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseikatsudo%2Fras-2215tm-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

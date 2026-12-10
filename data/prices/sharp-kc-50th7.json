@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 19800,
+   "shop": "家電バンク Yahoo!店",
+   "title": "シャープ 空気清浄機　KC-50TH7",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkadenbank%2Fkc-50th7.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kadenbank_kc-50th7",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20980,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4974019243191.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21100,
+     "shop": "ショップチャンネル Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000756697001.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

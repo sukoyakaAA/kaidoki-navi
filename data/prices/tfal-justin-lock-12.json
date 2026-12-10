@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 4499,
+   "shop": "daily-3.com",
+   "title": "ティファール 電気ケトル ジャスティン ロック 1.2L 大容量 ロック機能 自動電源OFF 空焚き防止 1200ml KO5901JP/KO5908JP/KO590AJP/KO5902JP/KO5903JP T-fal",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-3%2Ftfa9810-l1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daily-3_tfa9810-l1",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4780,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Frh71281%2F",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4869,
+     "shop": "あまいろ堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famairodou%2F2022yr12mt18daywq069ic0dc6z38np.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

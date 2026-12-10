@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 42800,
+   "shop": "コジマYahoo!店",
+   "title": "ハイセンス　冷蔵庫 ２ドア 右開き １６２Ｌ　HR-D16F ホワイト（標準設置無料）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580341985557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4580341985557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42800,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4580341985557-21-18844.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 42801,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F3105186013.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

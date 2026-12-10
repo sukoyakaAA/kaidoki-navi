@@ -145,5 +145,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3980,
+   "shop": "おむつケーキ 出産祝い GIFT-ONE",
+   "title": "本日分購入特典※今も受付中 おむつケーキ ラルフローレン 出産祝い RALPHLAUREN 今治タオル オーガニック 2段 男の子 女の子 ベビーソックス 名入れ クリスマス",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgift-one%2Fpolo-ralph-lauren-2d-cake.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gift-one_polo-ralph-lauren-2d-cake",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4310,
+     "shop": "出産祝い おむつケーキ研究所",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fomutsufactory%2Fpolo-ralph-lauren-2d-cake.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

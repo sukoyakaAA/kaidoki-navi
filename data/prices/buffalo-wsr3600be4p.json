@@ -268,5 +268,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 15400,
+   "shop": "ディーショップワン Yahoo!店",
+   "title": "バッファロー Wi-Fi 無線LANルーター デュアルバンド対応 AirStation WSR3600BE4P-BK ブラック BUFFALO",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone-y%2F4981254072752.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dshopone-y_4981254072752",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15400,
+     "shop": "D-SHOP ONE",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone%2F4981254072752.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15400,
+     "shop": "オフィス王",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-king%2Fwsr3600be4p-bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

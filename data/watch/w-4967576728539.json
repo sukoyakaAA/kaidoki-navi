@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 60280,
+   "shop": "LOHACO by アスクル(直送品グループ1)",
+   "title": "アイリスオーヤマ 冷凍冷蔵庫 235L IRSN-HF24A-W ホワイト 1台（直送品）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fuw58542%2F",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco3_uw58542",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 61760,
+     "shop": "ソフマップ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4967576728539.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64800,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2Fm7617566.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

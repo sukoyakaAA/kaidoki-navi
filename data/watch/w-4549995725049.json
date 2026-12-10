@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 12800,
+   "shop": "セレクト高木瀬",
+   "title": "Apple AirPods 5 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3530(充電ケース)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fserekuto-takagise%2Fa3530.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/serekuto-takagise_a3530",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 21170,
+     "shop": "ジェーシカモバイル2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjcka-mobile2%2F4549995725048.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21180,
+     "shop": "アキバ倉庫",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2Fout-4549995725049.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

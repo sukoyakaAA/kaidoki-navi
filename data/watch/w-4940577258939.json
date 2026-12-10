@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 12050,
+   "shop": "家電と住設のイークローバー",
+   "title": "特価品！数量限定！《在庫あり》◆15時迄出荷OK！∞TOTO キッチン用水栓金具【TKS05301J】GGシリーズ 台付シングル混合水栓(台付き1穴) 一般地・寒冷地共用",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Ftoto-20190205-25-b-sale.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/clover8888_toto-20190205-25-b-sale",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 12258,
+     "shop": "aqua plus アクアプラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-plus%2Ftks05301j.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 12320,
+     "shop": "家電と住設のイークローバー スグクル3号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover5678%2Ftoto-20190205-25-b-sale.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

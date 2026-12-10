@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 5480,
+   "shop": "照明とエアコン イエプロYahoo!店",
+   "title": "ストーブ カーボンヒーター 暖房機 ヒーター 電気 カーボンヒーター2灯 薄型スリムタイプ CHM-3302 TEKNOS (B)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F9845897.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_9845897",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5480,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2Fm7133260.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5480,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2Fm7133260.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

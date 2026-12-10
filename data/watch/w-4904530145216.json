@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 104999,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "レンジ 東芝 ER-D7000C(K) [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312915.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1312915",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 105000,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F273674.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 105000,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F68233.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 11199,
+   "shop": "リコメン堂",
+   "title": "simplus 1ドア冷蔵庫 47L 自動霜取り機能付 左右開き SP-47LD 一人暮らし 小型 コンパクト シンプラス レビュー報告でトング",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Feu-4589668450069.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_eu-4589668450069",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13036,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Feu-4589668450069.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13499,
+     "shop": "リコメン堂ホームライフ館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdhl%2Feu-4589668450069.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

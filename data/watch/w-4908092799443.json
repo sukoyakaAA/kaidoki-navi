@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 26800,
+   "shop": "ふとんの蔵Yahoo!店",
+   "title": "羽毛布団 シングル ロング 西川 ダウン85％ 掛け布団 収納ケース付 日本製 ダウンパワー350DP以上 西川株式会社 ギフト可 シングルサイズ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffutonno-kura%2Fw111031n.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/futonno-kura_w111031n",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29800,
+     "shop": "西川など寝具専門店こだわり安眠館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmoufukan%2F3sa-ka02002215.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29800,
+     "shop": "こだわり安眠館 ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuton%2F3sa-ka02002215.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

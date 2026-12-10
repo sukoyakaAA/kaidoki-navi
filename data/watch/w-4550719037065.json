@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 64350,
+   "shop": "コンパルト",
+   "title": "【在庫有り】【CS-256DFL-W】パナソニック エオリアシリーズ インバーター冷暖房除湿タイプ ルームエアコン クリスタルホワイト 8畳用 2.5kW 単相100V 2026年",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40711.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/comparte_40711",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 64350,
+     "shop": "住宅設備機器の小松屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40711.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64350,
+     "shop": "キューブファクトリー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fpanasonic872.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

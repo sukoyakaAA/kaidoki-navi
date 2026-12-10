@@ -145,5 +145,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 49900,
+   "shop": "JESIMAIK Yahoo!ショッピング店",
+   "title": "JESIMAIK インバーター発電機 発電機 インバーター 1800W 14kg 軽量 コンパクト 59dB 低騒音 エンジン 小型 家庭用 介護施設 JM1800Xi",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ferakulife%2F1820319001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/erakulife_1820319001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 79900,
+     "shop": "WhiteBank Japanショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwhitebankjapan-store%2F1830108001.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

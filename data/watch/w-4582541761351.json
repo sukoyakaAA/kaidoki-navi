@@ -243,5 +243,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 2470,
+   "shop": "一期一会ヤフー店",
+   "title": "ねこぶだし 2本セット 450ml 出汁 こんぶ 根昆布 和風だし/とれたて美味いもの市 根こぶだし 根昆布だし 梅沢富美男 調味料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitigo-itie-y%2F2025a09009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/itigo-itie-y_2025a09009",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2580,
+     "shop": "ビューティ&ペットライフ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fben-see%2Ffood-042-umaimonoichi-nekobudasi-450ml-nekobumiso-500g-2set.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4600,
+     "shop": "とれたて!美味いもの市",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fumaimonoichi%2F206101.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

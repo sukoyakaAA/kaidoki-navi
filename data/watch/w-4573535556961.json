@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 39500,
+   "shop": "FactoryShop",
+   "title": "台数限定　ダイキン　ストリーマ空気清浄機　ACM557A-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecycle-hisasyo%2Facm557a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/recycle-hisasyo_acm557a",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39500,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Facm557aw-4573535556961.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39800,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Facm557a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

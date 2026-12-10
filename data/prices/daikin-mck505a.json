@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 36180,
+   "shop": "イートレンドヤフー店",
+   "title": "空気清浄機 ダイキン MCK505A-W [加湿ストリーマ空気清浄機 (ホワイト)]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1278124.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/etrend-y_1278124",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 36180,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4573535366584.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 36180,
+     "shop": "ソフマップ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4573535366584.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

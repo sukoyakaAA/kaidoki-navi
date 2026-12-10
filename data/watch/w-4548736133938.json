@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3352,
+   "shop": "ツクモYahoo!店",
+   "title": "ソニー WI-C100 LZ ワイヤレスステレオヘッドセット ネックバンドイヤホン ブルー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F4416112012.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsukumo-y2_4416112012",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3770,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4548736133938.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 3770,
+     "shop": "ECカレント",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4548736133938.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

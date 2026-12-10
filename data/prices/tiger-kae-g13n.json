@@ -58,5 +58,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 7480,
+   "shop": "タイガー魔法瓶Yahoo!ショッピング店",
+   "title": "WEB限定 トースター オーブントースター うまパン 3枚焼き おしゃれ タイガー 新生活 プレゼント KAE-G13N ギフト 超PayPay祭",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fkae-g13n.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_kae-g13n",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8197,
+     "shop": "ぺこストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic01m8k78u7.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 8197,
+     "shop": "あまいろ堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famairodou%2F2022yr12mt18daywq069ic01m8k78u7.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

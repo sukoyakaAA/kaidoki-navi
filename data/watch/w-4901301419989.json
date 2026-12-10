@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 504,
+   "shop": "ウエルシア",
+   "title": "花王　ワイドハイターＥＸパワー詰替大　820ml",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fehac%2F4901301419989.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ehac_4901301419989",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 512,
+     "shop": "ケンコーライフ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenkoo-life%2F103-4901301419989.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 515,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4901301419989-73-30000846.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

@@ -208,5 +208,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 166491,
+   "shop": "ナノズ ヤフー店",
+   "title": "ポータブル電源 DELTA 3 MAX 2048Wh 1台 取り寄せ商品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanos%2F4895251658225.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nanos_4895251658225",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 209980,
+     "shop": "EcoFlow公式 Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Fdelta3max.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

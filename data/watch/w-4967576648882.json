@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 25000,
+   "shop": "リコメン堂インテリア館",
+   "title": "衣類乾燥除湿機 アイリスオーヤマ サーキュレーター 5.8L アイボリー IJDC-P60-C サーキュレーター付き衣類乾燥除湿機 タイマー付き デシカント式",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fi5-4967576648882.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rcmdin_i5-4967576648882",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25300,
+     "shop": "tool-darake",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftool-darake%2F20240423001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25800,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm296522.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

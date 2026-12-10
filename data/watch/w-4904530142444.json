@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 69679,
+   "shop": "ライフマーケットYahoo!店",
+   "title": "東芝 TOSHIBA ルームエアコン RAS-2816TL-W 冷暖房主に10畳用 2.8kW 2026年モデル TLシリーズ 家庭用 軒先配送のみ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fras-2816tl-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/life-marketkyoto_ras-2816tl-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 69679,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fras-2816tl-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 69679,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fras-2816tl-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

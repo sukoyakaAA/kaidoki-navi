@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 25050,
+   "shop": "サンバイカル ヤフー店",
+   "title": "リンナイ SRC-365E ガスファンヒーター　都市ガス　木造 11畳　コンクリート 15畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4951309309713.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal_4951309309713",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25051,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fsrc-365e-13a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25056,
+     "shop": "ファーストギア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgochi-shop%2Fri-src-365e-13a.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 10480,
+   "shop": "コメリドットコム",
+   "title": "マキタ　１００Ｖブロワ／集じん機　ＭＵＢ１２００",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F0088381729598.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/komeri_0088381729598",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11891,
+     "shop": "e-toolヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-tool-aaa%2F0088381729598.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 11891,
+     "shop": "e-toolショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-tool-shopping%2F0088381729598.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

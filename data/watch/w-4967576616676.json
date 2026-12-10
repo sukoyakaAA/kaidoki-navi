@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 14080,
+   "shop": "メガストア Yahoo!店",
+   "title": "除湿機 衣類乾燥 小型 衣類乾燥機 アイリスオーヤマ 除湿乾燥機 衣類乾燥除湿機 デシカント式 家庭用 省エネ 梅雨対策 除湿器 IJD-P20 *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm273564.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m273564",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14080,
+     "shop": "文具堂 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2Fm273564.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14970,
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2Fm273564.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

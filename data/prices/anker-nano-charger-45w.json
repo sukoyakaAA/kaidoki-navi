@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 3990,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "充電器 Anker Nano Charger (45W, Display, スイングプラグ) 45W USB-C急速充電器 iPad Galaxy MacBook Air対応 PSE技術基準適合 アンカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121d.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a121d",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4627,
+     "shop": "PC&家電CaravanYU Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-express%2F4571651014112.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4890,
+     "shop": "PLUS YU",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusyu%2F4571651014112.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

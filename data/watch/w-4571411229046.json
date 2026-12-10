@@ -19,5 +19,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-11",
+  "yahoo": {
+   "price": 4990,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "モバイルバッテリー Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) 20000mAh 20K 大容量 30W出力 USB-C 一体型 18 / 17 / 16 / 15 ア",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1689.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1689",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5290,
+     "shop": "アリスモールYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5016-d0.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
