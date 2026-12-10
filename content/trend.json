@@ -1,145 +1,133 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
  "sections": [
   {
-   "title": "電子レンジと冷蔵庫が上昇",
-   "comment": "「電子レンジ」「一人暮らし 冷蔵庫」のランキングでは、この1週間（11/30→12/6）で順位を大きく上げた商品や、新しく入った商品があります。",
+   "title": "年末の大掃除に、掃除機",
+   "comment": "「掃除機」のランキングでは、この1週間（12/4→12/11）でダイソンのコードレス掃除機が順位を上げ、日立とアイロボットの商品が新しく上位に入りました。",
    "items": [
     {
-     "name": "シャープ 過熱水蒸気オーブンレンジ 26L RE-SS26B",
-     "jan": "4974019201238",
-     "price": 27800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019201238.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019201238",
-     "badge": "↑21位",
-     "rank_note": "12/6時点",
-     "comment": "「電子レンジ」ランキングで11/30の24位から3位へ（この出品のレビュー141件・平均4.55）。",
-     "product_id": "sharp-re-ss26b"
+     "name": "ダイソン コードレス掃除機 V12 Detect Slim Fluffy SV46FF2",
+     "jan": "5025155139349",
+     "price": 49800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F637631-01.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_637631-01",
+     "badge": "↑7位",
+     "rank_note": "12/11時点",
+     "comment": "「掃除機」ランキングで12/4の12位から5位へ（この出品のレビュー74件・平均4.64）。"
     },
     {
-     "name": "シャープ ウォーターオーブンレンジ ヘルシオ 30L AX-XJ1",
+     "name": "日立 サイクロン式掃除機 パワかるサイクロン CV-SP300M",
+     "jan": "4549873192468",
+     "price": 27700,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000823236001.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/shopch_4000823236001",
+     "badge": "新登場",
+     "rank_note": "12/11時点",
+     "comment": "「掃除機」ランキングに12/11時点で新しく入り13位（この出品のレビュー38件・平均4.63）。",
+     "product_id": "hitachi-cv-sp300m"
+    },
+    {
+     "name": "アイロボット ロボット掃除機 ルンバ Plus 575 Combo + AutoWash",
+     "jan": "0885155054753",
+     "price": 69800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firobotstore-jp%2Fr285060.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/irobotstore-jp_r285060",
+     "badge": "新登場",
+     "rank_note": "12/11時点",
+     "comment": "「掃除機」ランキングに12/11時点で新しく入り11位（この出品のレビュー139件・平均4.59）。"
+    }
+   ]
+  },
+  {
+   "title": "加湿空気清浄機と暖房",
+   "comment": "「空気清浄機」のランキングでは、シャープの加湿空気清浄機2機種がこの1週間で順位を上げました。「季節家電」には、イワタニのカセットガスストーブが新しく入っています。",
+   "items": [
+    {
+     "name": "シャープ 加湿空気清浄機 プラズマクラスター7000 KC-50TH7",
+     "jan": "4974019243191",
+     "price": 21100,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000756697001.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/shopch_4000756697001",
+     "badge": "↑24位",
+     "rank_note": "12/11時点",
+     "comment": "「空気清浄機」ランキングで12/4の30位から6位へ（この出品のレビュー62件・平均4.71）。",
+     "product_id": "sharp-kc-50th7"
+    },
+    {
+     "name": "シャープ 加湿空気清浄機 プラズマクラスター7000 KC-40TH7",
+     "jan": "4974019243337",
+     "price": 18480,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040000003.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040000003",
+     "badge": "↑7位",
+     "rank_note": "12/11時点",
+     "comment": "「空気清浄機」ランキングで12/4の14位から7位へ。"
+    },
+    {
+     "name": "イワタニ カセットガスストーブ マイ暖mini CB-STV-MIN",
+     "jan": "4901140899249",
+     "price": 10298,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-cb-stv-min",
+     "badge": "新登場",
+     "rank_note": "12/11時点",
+     "comment": "「季節家電」ランキングに12/11時点で新しく入り3位（この出品のレビュー11件・平均4.27）。"
+    }
+   ]
+  },
+  {
+   "title": "新生活に向けて、炊飯器・レンジ・冷蔵庫",
+   "comment": "「新生活 家電」「電子レンジ」「一人暮らし 冷蔵庫」のランキングで、シャープの炊飯器・オーブンレンジとハイセンスの冷蔵庫が順位を上げたり、新しく入ったりしています。",
+   "items": [
+    {
+     "name": "ハイセンス 2ドア冷凍冷蔵庫 162L HR-D16F",
+     "jan": "4580341985557",
+     "price": 47300,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2F51960.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_51960",
+     "badge": "↑12位",
+     "rank_note": "12/11時点",
+     "comment": "「一人暮らし 冷蔵庫」ランキングで12/4の16位から4位へ（この出品のレビュー460件・平均4.36）。",
+     "product_id": "hisense-hr-d16f"
+    },
+    {
+     "name": "シャープ ジャー炊飯器 3合 KS-CF05B-B",
+     "jan": "4974019149837",
+     "price": 7280,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019149837.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019149837",
+     "badge": "新登場",
+     "rank_note": "12/11時点",
+     "comment": "「新生活 家電」ランキングに12/11時点で新しく入り12位（この出品のレビュー106件・平均4.67）。",
+     "product_id": "sharp-ks-cf05b"
+    },
+    {
+     "name": "シャープ ウォーターオーブンレンジ ヘルシオ 30L AX-XJ1-B",
      "jan": "4974019155524",
      "price": 39800,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019155524.html",
      "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019155524",
-     "badge": "↑20位",
-     "rank_note": "12/6時点",
-     "comment": "「電子レンジ」ランキングで11/30の27位から7位へ（この出品のレビュー30件・平均4.77）。"
-    },
-    {
-     "name": "東芝 角皿式スチームオーブンレンジ ER-Y60",
-     "jan": "4904530119965",
-     "price": 23670,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Farx5363%2F",
-     "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_arx5363",
-     "badge": "新登場",
-     "rank_note": "12/6時点",
-     "comment": "「電子レンジ」ランキングに12/6時点で新しく入り9位。",
-     "product_id": "toshiba-er-y60"
-    },
-    {
-     "name": "ハイセンス 2ドア冷凍冷蔵庫 162L HR-D16F",
-     "jan": "4580341985557",
-     "price": 34800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2F51960.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_51960",
-     "badge": "↑20位",
-     "rank_note": "12/6時点",
-     "comment": "「一人暮らし 冷蔵庫」ランキングで11/30の24位から4位へ（この出品のレビュー460件・平均4.36）。"
+     "badge": "↑6位",
+     "rank_note": "12/11時点",
+     "comment": "「電子レンジ」ランキングで12/4の20位から14位へ（この出品のレビュー31件・平均4.77）。",
+     "product_id": "sharp-ax-xj1"
     }
    ]
   },
   {
-   "title": "暖房と空気清浄機",
-   "comment": "「季節家電」「空気清浄機」のランキングでは、空気清浄機能のついたファンヒーターが新しく上位に入り、シャープの加湿空気清浄機が1位を続けています。",
+   "title": "年末のまとめ買い",
+   "comment": "「ミネラルウォーター」「収納用品」のランキングでは、ケースの水とトイレットペーパーが1位に上がりました。「洗剤」には、漂白剤の詰め替え2個セットが新しく入っています。",
    "items": [
     {
-     "name": "ダイソン 空気清浄ファンヒーター Purifier Hot+Cool Gen1 HP10",
-     "jan": "5025155112533",
-     "price": 44899,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F586364-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_586364-01",
-     "badge": "新登場",
-     "rank_note": "12/6時点",
-     "comment": "「季節家電」ランキングに12/6時点で新しく入り2位（この出品のレビュー272件・平均4.57）。",
-     "product_id": "dyson-hp10"
-    },
-    {
-     "name": "シャープ 加湿空気清浄機 プラズマクラスター7000 KC-T50",
-     "jan": "4550556135856",
-     "price": 20980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205811",
-     "badge": "空気清浄機 1位",
-     "rank_note": "12/6時点",
-     "comment": "「空気清浄機」ランキングで1位（11/30も1位）（この出品のレビュー133件・平均4.62）。",
-     "product_id": "sharp-kc-t50"
-    },
-    {
-     "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-S50",
-     "jan": "4550556111393",
-     "price": 19350,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205750.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205750",
-     "badge": "空気清浄機 3位",
-     "rank_note": "12/6時点",
-     "comment": "「空気清浄機」ランキングで3位（11/30も3位）（この出品のレビュー180件・平均4.67）。",
-     "product_id": "sharp-fu-s50"
-    }
-   ]
-  },
-  {
-   "title": "調理家電の上位",
-   "comment": "「調理家電」ランキングでは、自動調理ポットが1位を続け、電気ケトルとカセットコンロが順位を上げています。",
-   "items": [
-    {
-     "name": "レコルト 自動調理ポット ラージ RSY-3",
-     "jan": "4582180208361",
-     "price": 19800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F20149424.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/plywood_20149424",
-     "badge": "調理家電 1位",
-     "rank_note": "12/6時点",
-     "comment": "「調理家電」ランキングで1位（11/30も1位）（この出品のレビュー529件・平均4.8）。",
-     "product_id": "recolte-rsy-3"
-    },
-    {
-     "name": "ティファール 電気ケトル ジャスティン ロック 1.2L KO5901JP",
-     "jan": "3045387293086",
-     "price": 4299,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-3%2Ftfa9810-l1.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/daily-3_tfa9810-l1",
-     "badge": "↑9位",
-     "rank_note": "12/6時点",
-     "comment": "「調理家電」ランキングで11/30の13位から4位へ（この出品のレビュー613件・平均4.58）。",
-     "product_id": "tfal-justin-lock-12"
-    },
-    {
-     "name": "イワタニ カセットコンロ アイコレクト VA-35M",
-     "jan": "4510149450834",
-     "price": 3285,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4510149450834.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4510149450834",
-     "badge": "新登場",
-     "rank_note": "12/6時点",
-     "comment": "「調理家電」ランキングに12/6時点で新しく入り7位（この出品のレビュー134件・平均4.63）。"
-    }
-   ]
-  },
-  {
-   "title": "まとめ買いの定番",
-   "comment": "紙製品のランキングでは、日本製紙クレシア「スコッティ」のティッシュ・トイレットペーパー・キッチンタオルが上位に並んでいます。",
-   "items": [
-    {
-     "name": "スコッティ ティシュー 200組 5箱×2パック",
-     "jan": "4901750417352",
-     "price": 876,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2F2064400%2F",
-     "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_2064400",
-     "badge": "↑4位",
-     "rank_note": "12/6時点",
-     "comment": "「ティッシュペーパー」ランキングで11/30の7位から3位へ（この出品のレビュー5,975件・平均4.66）。"
+     "name": "アイリスオーヤマ 富士山の天然水 ラベルレス 500ml×48本",
+     "jan": "4967576543859",
+     "price": 2980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
+     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
+     "badge": "↑2位",
+     "rank_note": "12/11時点",
+     "comment": "「ミネラルウォーター」ランキングで12/4の3位から1位へ（この出品のレビュー7,913件・平均4.65）。"
     },
     {
      "name": "スコッティ フラワーパック 3倍長持ち ダブル 6ロール×2パック",
@@ -147,21 +135,20 @@
      "price": 1526,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fp410405%2F",
      "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_p410405",
-     "badge": "トイレットペーパー 2位",
-     "rank_note": "12/6時点",
-     "comment": "「トイレットペーパー」ランキングで2位（11/30は1位）（この出品のレビュー6,459件・平均4.73）。当サイトでは48ロール入りの値段を記録しています。",
+     "badge": "↑2位",
+     "rank_note": "12/11時点",
+     "comment": "「収納用品」ランキングで12/4の3位から1位へ（この出品のレビュー6,459件・平均4.73）。当サイトでは48ロール入りの値段を記録しています。",
      "product_id": "scottie-flower-48"
     },
     {
-     "name": "スコッティ ファイン 3倍巻キッチンタオル 4ロール×2パック",
-     "jan": "4901750332402",
-     "price": 1190,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2F6167970%2F",
-     "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_6167970",
-     "badge": "↑1位",
-     "rank_note": "12/6時点",
-     "comment": "「タオル」ランキングで11/30の2位から1位へ（この出品のレビュー1,767件・平均4.65）。当サイトでは4ロールの値段を記録しています。",
-     "product_id": "scottie-fine-kitchen-4"
+     "name": "花王 ワイドハイターEXパワー 詰め替え 820ml×2個",
+     "jan": "4901301419989",
+     "price": 988,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Few94600%2F",
+     "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_ew94600",
+     "badge": "新登場",
+     "rank_note": "12/11時点",
+     "comment": "「洗剤」ランキングに12/11時点で新しく入り14位（この出品のレビュー86件・平均4.67）。"
     }
    ]
   }
