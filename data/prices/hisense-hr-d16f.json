@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 34700,
+   "shop": "Joshin web",
+   "title": "(標準設置無料 設置Aエリアのみ) ハイセンス 162L 2ドア冷蔵庫 ホワイト(右開き) Hisense HR-D16F 一人暮らし 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4580341985557-21-18844.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4580341985557-21-18844",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34800,
+     "shop": "くらしのeショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2F51960.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37470,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580341985557.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

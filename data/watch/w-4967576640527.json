@@ -215,5 +215,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 7980,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "セラミックファンヒーター 人感センサー 大風量 スリム セラミックヒーター ヒーター 電気ストーブ  暖房 温風 冬 スリム KCH-SM121 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh296306f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h296306f",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7980,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2Fm296306.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7990,
+     "shop": "デンキチWeb Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkichiweb%2F4967576640527.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

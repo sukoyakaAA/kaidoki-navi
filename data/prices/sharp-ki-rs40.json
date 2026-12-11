@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 20890,
+   "shop": "World Free Store",
+   "title": "シャープ SHARP 加湿空気清浄機 ホワイト系 KI-RS40-W 適用畳数：18畳 最大適用畳数(加湿)：12畳 PM2.5対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbakuyasuearth%2F4974019179933.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bakuyasuearth_4974019179933",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 21500,
+     "shop": "家電の友",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkadennotomo%2F24.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21740,
+     "shop": "卸直売スリー1ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fthree-1%2Fki-rs40-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

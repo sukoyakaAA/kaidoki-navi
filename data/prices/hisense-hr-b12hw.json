@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 25700,
+   "shop": "XPRICE Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 124L ハイセンス 2ドア 右開き Hisense HR-B12HW ホワイト コンパクト 静音 省エネ 強化ガラス棚 冷凍冷蔵 ミニ 新生活 エクプラ特選",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4580341987995.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4580341987995",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25700,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs2-g7yo-jw3d.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25700,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs2-g7yo-jw3d.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 14770,
+   "shop": "LifeStage Nana! Yahoo!店",
+   "title": "EE-RV35-WA 象印 スチーム式加湿器 ホワイト フィルター不要 350mL/h タンク容量2.2L トリプル安心設計 ZOJIRUSHI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fee-rv35-wa.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/l-nana_ee-rv35-wa",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14770,
+     "shop": "日本橋CHACHA!ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-chacha%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14770,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1080,
+   "shop": "家具インテリア館Yahoo!店",
+   "title": "水 2リットル 6本 ミネラルウォーター 6本 水 2L 6本 ミネラルウォーター 2L みず 天然水 2L 箱買い バナジウム 富士山の天然水 アイリスオーヤマ 代引き不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F311547.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sofort_311547",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1160,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F311615-cp.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1199,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F310789.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 5930,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ロイヤルカナン 猫 4kg インドア キャットフード キャット 室内猫 成猫用 キャットフード 猫用 フード 猫",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9214406.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_9214406",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5930,
+     "shop": "モコペットチャリティストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105175-00-00.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6000,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905078.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

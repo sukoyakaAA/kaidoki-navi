@@ -231,5 +231,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/wit-yyshop_r000000024293",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 16984,
+   "shop": "キムラヤテック ヤフー店",
+   "title": "オーディオテクニカ ワイヤレス イヤホン ノイズキャンセリング IP55 最大25時間 USB-C ATH-CKS50TW2 BK ブラック系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F4418525018.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-wellness_4418525018",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16984,
+     "shop": "ベスト電器Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16984,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

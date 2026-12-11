@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 31714,
+   "shop": "プロキュアエース",
+   "title": "BUFFALO USB3.2(Gen.1)対応外付けHDD 4TB ブラック  ▼384-7742 HD-LE4U3-BB  1個",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F384-7742.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/procure-a_384-7742",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 32021,
+     "shop": "ファーストPRO-TOOLヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffirst-protool%2Ftrusco-3847742.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 32219,
+     "shop": "工具ランドヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-3847742.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

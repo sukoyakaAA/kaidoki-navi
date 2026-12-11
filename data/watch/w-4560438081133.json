@@ -180,5 +180,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1399,
+   "shop": "999ショップ",
+   "title": "モバイルバッテリー 大容量 軽量 薄型  13000mAh 2台同時充電 PSE 5v/2a スマホ携帯充電器 iPhone 16 15 14 13 Android 送料無料 ポケモンGO 父の日 セール",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonetooth%2Ffiprinktjdall.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/onetooth_fiprinktjdall",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1399,
+     "shop": "才谷屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farakawa5656%2Ffiprinktjdall.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1399,
+     "shop": "FIPRIN",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffiprin%2Fgroup2252.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

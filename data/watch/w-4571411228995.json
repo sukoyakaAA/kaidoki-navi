@@ -79,5 +79,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 27990,
+   "shop": "はるかぜ商店",
+   "title": "在庫限り Anker Eufy Robot Vacuum Auto-Empty C10 ロボット掃除機 ブラック T2292511",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fharukaze-shouten%2Fanker-eufy-c10.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/harukaze-shouten_anker-eufy-c10",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29990,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Ft2292.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

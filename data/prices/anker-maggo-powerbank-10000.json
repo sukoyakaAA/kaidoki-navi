@@ -257,5 +257,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 7080,
+   "shop": "アリスモールYahoo!店",
+   "title": "18ヵ月保証 Anker Model:A1664N21 Anker MagGo Power Bank 10000mAh, Slim ホワイト 薄型 モバイルバッテリー Qi2 ラッピング対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5017-w0.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5017-w0",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9990,
+     "shop": "AB-Next",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fappbankstore%2F4571411223051.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9990,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1664.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

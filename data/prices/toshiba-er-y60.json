@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 23670,
+   "shop": "LOHACO by アスクル",
+   "title": "（セール）東芝 オーブンレンジ スチームオーブンレンジ 23L 電子レンジ フラット ER-Y60(W) グランホワイト 1個",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Farx5363%2F",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_arx5363",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28950,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000835158.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29640,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000835158.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

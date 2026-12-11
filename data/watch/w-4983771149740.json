@@ -145,5 +145,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 4480,
+   "shop": "くらしのeショップ",
+   "title": "ストーブ 電気ストーブ 800/400W 切替式 DS-D086 ヒーター 電気ヒーター 小型ヒーター 足もと 足元暖房 シンプル おしゃれ コンパクト 山善",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Fq6650.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_q6650",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5510,
+     "shop": "G-ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fg--shop%2Fb0145ynpda.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5510,
+     "shop": "ゾンネショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsonne-shop%2Fb0145ynpda.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

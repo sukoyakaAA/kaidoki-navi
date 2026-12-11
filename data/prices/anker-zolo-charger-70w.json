@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 6280,
+   "shop": "株式会社ECメゾン",
+   "title": "【新品】Anker Zolo Charger (70W, 4 Ports)【 PD対応/PSE技術基準適合】iPhone シリーズ/Air MacBook Windows PC iPad Galaxy Android スマートフォン ノート",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecmaison%2Fcompass1777343850.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecmaison_compass1777343850",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 6490,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121c.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6730,
+     "shop": "Bサプライズ(ベイシア電器)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisiadenki%2F4571651007817.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

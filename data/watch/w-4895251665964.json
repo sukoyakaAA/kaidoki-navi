@@ -54,5 +54,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 39700,
+   "shop": "ほのぼのスタイル Yahoo!店",
+   "title": "EcoFlow 600W Alternator Charger 走行充電器 カーチャージャー バッテリー充電器 エコフロー 2年保証 車中泊 蓄電池 充電 防災 アウトドア キャンプ 地震 津波",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fease-style%2Fecoflow-alternator-charger600.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ease-style_ecoflow-alternator-charger600",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43109,
+     "shop": "オートバックスYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fautobacs%2F4895251665964.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

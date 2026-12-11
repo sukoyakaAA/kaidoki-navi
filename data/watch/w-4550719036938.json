@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 54450,
+   "shop": "キューブファクトリー",
+   "title": "パナソニック エオリア Fシリーズ CS-226DFL-W (室内機：CS-226DFL-W + 室外機：CU-226DFL) エアコン 2026年モデル 6畳用 100V",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fpanasonic852.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_panasonic852",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55000,
+     "shop": "住宅設備機器の小松屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55000,
+     "shop": "コンパルト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40708.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

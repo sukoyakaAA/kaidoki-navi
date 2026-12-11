@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 3300,
+   "shop": "ココチのくらし雑貨店",
+   "title": "米びつ 5kg 密閉 ライス ストッカー 米 お米 ライスストッカー 保存 計量カップ シンク下 密閉 シンク下米びつ タワー 5kg 計量カップ付 tower ホワイト ブラッ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zakkaya%2F073033770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-zakkaya_073033770",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3300,
+     "shop": "びーんず生活雑貨デポ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyh-beans%2F0970459.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3300,
+     "shop": "ハンガー&インテリアTAMATOSHI",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatoshi%2F100-0227.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

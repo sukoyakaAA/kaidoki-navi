@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 8250,
+   "shop": "ECカレント",
+   "title": "SwitchBot(スイッチボット) W5302300 SwitchBot 空気清浄機 花粉除去率99.97％最大25畳 ペットにも優しい防水テーブル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F0810150541793.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eccurrent_0810150541793",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8800,
+     "shop": "イーベスト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febest%2F0810150541793.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 12100,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F0810150541793.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

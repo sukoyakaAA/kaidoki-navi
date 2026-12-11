@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 7280,
+   "shop": "カメラのキタムラヤフー店",
+   "title": "シャープ ジャー炊飯器 KS-CF05B-B ブラック系 [0.5~3合炊き] SHARP メーカー公認店 新生活 プレゼント ギフト　",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019149837.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019149837",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8778,
+     "shop": "石田百貨",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-online%2F20251116160123-01440.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 8863,
+     "shop": "てのりんた",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenorinta%2Ftr139948c109.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

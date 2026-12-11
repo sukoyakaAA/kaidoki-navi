@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1850,
+   "shop": "リカーBOSS 2号店",
+   "title": "あすつく 送料無料 コカ・コーラ い・ろ・は・す ラベルレス 560ml×1ケース/24本 いろはす 水",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F25314.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_25314",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1850,
+     "shop": "リカーBOSS",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F25314.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2287,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fx628622%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

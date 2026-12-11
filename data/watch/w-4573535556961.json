@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 39500,
+   "shop": "ディスクグループ",
+   "title": "DAIKIN ACM557A-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F3937102529.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/diskgroup_3937102529",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39500,
+     "shop": "FactoryShop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecycle-hisasyo%2Facm557a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39500,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Facm557aw-4573535556961.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

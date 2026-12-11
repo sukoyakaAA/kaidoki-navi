@@ -317,5 +317,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1619,
+   "shop": "カネマサかなものe-shop",
+   "title": "アイリスオーヤマ ステンレスケータイボトル スクリュー SKB-S500 500ml ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanemasa-k%2Firis-skb-s500-wt.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kanemasa-k_iris-skb-s500-wt",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1815,
+     "shop": "爽快ドラッグ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4967576697620.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1848,
+     "shop": "LOHACO by アスクル(直送品グループ1)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fxr30713%2F",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

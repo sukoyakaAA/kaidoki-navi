@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 39734,
+   "shop": "ECJOY!",
+   "title": "SHARP シャープ KI-US50 加湿空気清浄機 プラズマクラスター25000搭載 プレハブ洋室17畳 木造和室10畳 ホワイト系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21792704.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecj_21792704",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 41580,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4550556176187.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 41580,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4550556176187.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 58080,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "ダイキン MCK556A-W ストリーマ空気清浄機　加湿機能付 空清：主に25畳、加湿：主に14畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4573535484486.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4573535484486",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 58800,
+     "shop": "家電と雑貨のemon(えもん)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femon-shop%2Fmck556a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 58800,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fmck556a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

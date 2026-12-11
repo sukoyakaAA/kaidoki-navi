@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 3838,
+   "shop": "ダイユーエイト.com ヤフー店",
+   "title": "【在庫有・即納】iwaki パック＆レンジ 7点セット PSC-PRN-G7 グリーン　耐熱ガラス 保存容器 食品 保存 キャニスター",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4905284148690.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8-y_4905284148690",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3850,
+     "shop": "DENDEN Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgardenliving-y%2Fm7090728.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3850,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2Fm7090728.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

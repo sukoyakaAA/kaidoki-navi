@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 18900,
+   "shop": "ダイユーエイト.com ヤフー店",
+   "title": "【在庫有・即納】シャープ 加湿 セラミックヒーター HX-TK12-W 足元ロング温風 プラズマクラスター フィルター自動洗浄 加湿量 650mL/h 日本製",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4550556142700.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8-y_4550556142700",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18970,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4550556142700.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18980,
+     "shop": "ホームショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0067.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

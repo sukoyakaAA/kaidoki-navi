@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 11600,
+   "shop": "ディスクグループ",
+   "title": "ANKER Soundcore Liberty 5 A3957N11 [ミッドナイトブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F3942639967.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/diskgroup_3942639967",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11660,
+     "shop": "アリスモールYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12200,
+     "shop": "トライスリー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4571411228452.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

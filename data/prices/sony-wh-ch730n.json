@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 17300,
+   "shop": "アキバ倉庫",
+   "title": "ワイヤレスヘッドホン WH-CH730N (ブラック)/SONY",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4548736179714.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibasoko_4548736179714",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17819,
+     "shop": "Electric UNAGI",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felectricunagi%2F1311-008400.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19059,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001115525.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

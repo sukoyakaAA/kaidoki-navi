@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 58950,
+   "shop": "アットウイングドットコムYahoo!店",
+   "title": "日立　ルームエアコン　白くまくん　8畳　RAS-AJ2526S-W(d552)※北海道、東北、沖縄、離島は配送不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatwing-y%2Fd552.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/atwing-y_d552",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59000,
+     "shop": "ダンドリープロYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdandorie%2F155418000000.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59000,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F275414.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

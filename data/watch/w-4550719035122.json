@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 52800,
+   "shop": "NEXT!",
+   "title": "Panasonic パナソニック 冷蔵庫 2ドア 180L 右開き インバーター搭載 NR-B18C3 K[関東1都3県限定]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4550719035122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_4550719035122",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 52800,
+     "shop": "murauchi.co.jp",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4550719035122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 53290,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4550719035122.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

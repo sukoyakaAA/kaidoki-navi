@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 29738,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "ワイヤレスイヤホン パナソニック EAH-AZ100-S [シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311881.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1311881",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29739,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29780,
+     "shop": "ノア商社Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 44980,
+   "shop": "イーマックスジャパン",
+   "title": "エアコン 6畳用 アイリスオーヤマ 2026年モデル Sシリーズ ホワイト 省エネ 節電 エコ クーラー 暖房 IHF-2202S-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-maxjapan%2Fihf-2202s-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-maxjapan_ihf-2202s-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 44990,
+     "shop": "エアコン・家電通販のたまたま Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720ri0009.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 45560,
+     "shop": "Home-darner",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhome-darner%2Fhm-00078.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

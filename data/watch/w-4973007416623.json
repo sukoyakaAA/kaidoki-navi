@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1930,
+   "shop": "クレールオンラインショップ",
+   "title": "カーメイト SA203 メモリーキーパー USB R80 USB 給電式 メモリーバックアップ 電源 メモリー消失防止 交換作業時",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcreer-net%2Fcarmate-sa203.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/creer-net_carmate-sa203",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1980,
+     "shop": "オートウイング Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fautowing%2Fsa203.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1981,
+     "shop": "カー用品卸問屋ニューフロンテア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcnf%2Fcm-sa203.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

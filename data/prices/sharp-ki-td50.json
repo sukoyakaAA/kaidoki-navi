@@ -299,5 +299,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 40310,
+   "shop": "GIGA ヤフー店",
+   "title": "SHARP（シャープ）KI-TD50-W　除加湿空気清浄機 　ホワイト系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67799.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/giga-web2_67799",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 40311,
+     "shop": "ハルシステムヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhalsystem%2F8016536.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 40360,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000907037.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

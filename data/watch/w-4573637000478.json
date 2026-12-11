@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 51429,
+   "shop": "GBFT Online",
+   "title": "三菱電機 除湿機 MJ-P180ZX-W サラリPro 衣類乾燥 18L コンプレッサー式 大容量",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fmj-p180-zxww.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft-online_mj-p180-zxww",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 51429,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 51429,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fmj-p180zx-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

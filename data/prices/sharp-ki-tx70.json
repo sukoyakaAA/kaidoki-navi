@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 41610,
+   "shop": "ECJOY!",
+   "title": "SHARP シャープ KI-TX70 加湿空気清浄機 プラズマクラスターNEXT搭載 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21020976.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecj_21020976",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 42000,
+     "shop": "サンサン マーケット",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fki-tx70-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43800,
+     "shop": "ぱーそなるたのめーる",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F3627417.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

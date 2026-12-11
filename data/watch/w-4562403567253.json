@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 5880,
+   "shop": "メガストア Yahoo!店",
+   "title": "パックご飯 200g 40食 アイリスオーヤマ 米 米 低温製法米 保存食 ご飯パック レトルトご飯 ご飯 レンチンご飯 防災 非常食 災害食",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310717.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310717",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5880,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4562403567253.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6109,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4562403567253.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

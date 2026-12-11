@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 101404,
+   "shop": "JHBストア",
+   "title": "東芝　TOSHIBA 過熱水蒸気オーブンレンジ 30L フラット 石窯ドーム カラータッチ液晶 ルナホワイト ER-D7000C-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4904530145209.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4904530145209",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 101409,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4904530145209.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 101500,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312916.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

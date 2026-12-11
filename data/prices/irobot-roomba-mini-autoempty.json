@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 43779,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "掃除機 アイロボット ルンバ Mini +AutoEmpty 充電ステーション F155260 [白]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1312593",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43780,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F0885155053053.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43780,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F0885155053053.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 154800,
+   "shop": "MITENE Premium",
+   "title": "EcoFlow エコフロー DELTA 3 MAX Plus EFD3MP-JP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fefd3mp-jp.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mitene_efd3mp-jp",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 154800,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fefd3mp-jp.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 157850,
+     "shop": "EcoFlow公式 Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Fdelta3maxpluseb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

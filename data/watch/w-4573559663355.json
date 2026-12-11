@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 3399,
+   "shop": "フリーライフ Yahoo!ショッピング店",
+   "title": "収納ボックス 収納ケース XL 82L 折りたたみ 収納 ふた付き キャスター付き 5面開き ホワイト 白 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffreelife%2Fzk-snb02-xl.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/freelife_zk-snb02-xl",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4680,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Flf-box-604233.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4680,
+     "shop": "リコメン堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Flf-box-604233.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

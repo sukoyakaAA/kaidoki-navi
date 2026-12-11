@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1008,
+   "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+   "title": "シルコット 除菌ウェットティッシュ ノンアルコールタイプ 43枚入 (×8個パック 詰め替え用) (1個)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758953978-1-e.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/minoku-value_1758953978-1-e",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1011,
+     "shop": "Goodsaniaマック土居店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4903111460045.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1028,
+     "shop": "工具ランドヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-5641103.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

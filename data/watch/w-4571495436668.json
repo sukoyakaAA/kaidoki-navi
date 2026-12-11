@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 32980,
+   "shop": "XPRICE Yahoo!店",
+   "title": "期間限定ポイント5倍！ 冷凍庫 小型 家庭用 93L 右開き MAXZEN フリーザー セカンド冷凍庫 ブラック JF93HD01BK 幅36cm スリム スリム冷凍庫 新生活 一人暮らし",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4571495436668.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4571495436668",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34080,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4571495436668.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35480,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fjf93hd01bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

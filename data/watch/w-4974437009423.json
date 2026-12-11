@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 73002,
+   "shop": "サンバイカル ヤフー店",
+   "title": "ゼネラル インバーター冷暖房エアコン ノクリア AS-C286T 冷房8〜12畳　暖房8〜10畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4974437009423.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal_4974437009423",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 73002,
+     "shop": "サンバイカルプラス ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal2%2F4974437009423.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 73002,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67606.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

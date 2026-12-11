@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "yahoo": {
+   "price": 1458,
+   "shop": "Joshin web",
+   "title": "ナノックスワン ニオイ専用替 つめかえ用ウルトラジャンボ 1530g ライオン 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4903301350712-73-30000843.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4903301350712-73-30000843",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1482,
+     "shop": "青空BLUE",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faozorablue%2F4903301350712.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1482,
+     "shop": "夢海月",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyumekurage%2F4903301350712.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]
