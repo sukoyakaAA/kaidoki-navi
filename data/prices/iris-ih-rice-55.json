@@ -438,5 +438,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1784227651-2436",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 18830,
+   "shop": "ヤマキシヤフー店",
+   "title": "アイリスオーヤマ 米屋の旨み 銘柄炊き 圧力IHジャー炊飯器 5.5合  [キッチン 家電 炊飯ジャー ご飯 白米 玄米 極厚火釜] RC-PDA50-B ブラック 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4967576631099.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamakishi_4967576631099",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 19800,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576631099.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19800,
+     "shop": "murauchi.co.jp",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4967576631099.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 12340,
+   "shop": "アンク",
+   "title": "【米屋のつくる炊飯器】アイリスオーヤマ 圧力IHジャー炊飯器 5.5合 極厚火釜 銘柄炊き RC-PDA50-B",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fank-shop%2F1784227651-2436.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1784227651-2436",
+   "ship": "free"
+  }
  }
 ]

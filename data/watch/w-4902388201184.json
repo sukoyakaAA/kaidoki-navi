@@ -187,5 +187,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 351,
+   "shop": "ぱーそなるたのめーる",
+   "title": "永谷園　フリーズドライ　らくらくみそ汁　１箱（１２食）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5616211.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_5616211",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 408,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Frx52136%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

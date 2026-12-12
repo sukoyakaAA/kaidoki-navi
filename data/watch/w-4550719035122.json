@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 53290,
+   "shop": "XPRICE Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 180L パナソニック 2ドア 右開き Panasonic NR-B18C3-K マットブラック 新生活 エクプラ特選",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4550719035122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4550719035122",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4550719035122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 56907,
+     "shop": "Den-Mart",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fden-mart%2F58204.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

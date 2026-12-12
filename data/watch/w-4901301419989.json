@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 498,
+   "shop": "くすりの福太郎",
+   "title": "花王 ワイドハイター EXパワー 大サイズボトル専用 つめかえ用 (820mL) 詰め替え用 衣料用漂白剤 色柄にOK",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusurinofukutaro%2F10161455.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kusurinofukutaro_10161455",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 498,
+     "shop": "ツルハドラッグ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10161455.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 498,
+     "shop": "ドラッグストアウェルネス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwellness-web%2F10161455.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

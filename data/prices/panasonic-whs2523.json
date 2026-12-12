@@ -345,5 +345,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 1330,
+   "shop": "コジマYahoo!店",
+   "title": "パナソニック　Panasonic　ザ・タップZ 3個口 「2m」　WHS2523WP(ホワイト)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4547441942705.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4547441942705",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1331,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4547441942705.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1331,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4547441942705.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

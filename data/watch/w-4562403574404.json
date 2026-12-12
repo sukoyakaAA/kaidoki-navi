@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 7780,
+   "shop": "快適インテリアYahoo!店",
+   "title": "低温製法米のおいしいごはん 150g×48PA式ケース販売専用 アイリスフーズ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finskagu-y%2F314623.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_314623",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7780,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F314623.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7780,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F314623.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 5280,
+   "shop": "プロキュアエース",
+   "title": "IRIS 211148 コンパクトセラミックファンヒーター ホワイト  ■▼713-1417 ACH-KD12A-W  1台",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F713-1417.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/procure-a_713-1417",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 5473,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fi8-4967576811200.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5473,
+     "shop": "リコメン堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fi8-4967576811200.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

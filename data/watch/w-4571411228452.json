@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 11660,
+   "shop": "アリスモールYahoo!店",
+   "title": "18ヶ月保証 アンカー リバティ5 Anker Soundcore Liberty 5 Bluetooth 5.4 A3957 ミッドナイトブラック ワイヤレスイヤホン サウンドコア クリスマスプレゼント",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5010",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12000,
+     "shop": "ディスクグループ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F3942639967.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12200,
+     "shop": "ディーショップワン Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone-y%2F4571411228452.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

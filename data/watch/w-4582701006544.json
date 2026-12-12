@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 17999,
+   "shop": "リコメン堂",
+   "title": "冷蔵庫 90L 2ドア 省エネ simplus 冷凍庫 一人暮らし コンパクト シンプラス SP-90LD2 レビュー報告でトング【メーカー保証1年】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Feu-4589668450113.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_eu-4589668450113",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20980,
+     "shop": "リコメン堂ホームライフ館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdhl%2Feu-4589668450113.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20980,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Feu-4589668450113.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

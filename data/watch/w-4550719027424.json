@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 43800,
+   "shop": "GIGA ヤフー店",
+   "title": "Panasonic（パナソニック)  F-PX70C-W 空気清浄機 ナノイーX 9.6兆 空気清浄31畳 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67395.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/giga-web2_67395",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 44958,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F1394790010.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44958,
+     "shop": "ヤマダデンキ インテリア店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F1394790010.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

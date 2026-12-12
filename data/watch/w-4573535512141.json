@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 119000,
+   "shop": "XPRICE Yahoo!店",
+   "title": "エアコン 12畳 冷暖房 ダイキン 工事対応可能 CXシリーズ S366ATCS-W ホワイト DAIKIN コンパクト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4573535512141.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4573535512141",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 119000,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs3-66at-csww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 119000,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs3-66at-csww.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

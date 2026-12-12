@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 19570,
+   "shop": "家電のSAKURA",
+   "title": "EE-DG50-HA 象印 スチーム式加湿器 グレー フィルター不要 480mL/h タンク容量4.0L トリプル安心設計 ZOJIRUSHI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fee-dg50-ha.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaden-sakura_ee-dg50-ha",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19570,
+     "shop": "日本橋CHACHA!ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-chacha%2Fee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19570,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 42865,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "ダイソン Dyson Purifier Hot + Cool Gen1 HP10 BN ブラック/ニッケル 空気清浄ファンヒーター 1台3役（空気清浄",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001099119.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40001099119",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42980,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000984664.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43480,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fhp10bn.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

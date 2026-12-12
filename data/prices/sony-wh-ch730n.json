@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 17299,
+   "shop": "測定の森Yahoo!ショッピング店",
+   "title": "SONY ワイヤレスノイズキャンセリングステレオヘッドセット ブラック ノイズキャンセリング WH-CH730N ソニー[ラッピング可]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736179714.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sokuteikiya_4548736179714",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17299,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 17300,
+     "shop": "アキバ倉庫",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

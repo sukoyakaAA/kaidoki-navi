@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 350,
+   "shop": "通販 多摩SHOP",
+   "title": "P&amp;G ジョイ W除菌 緑茶 つめかえ用 670mL",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftuuhan-tamashop%2F4987176118608.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tuuhan-tamashop_4987176118608",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 358,
+     "shop": "itsumo mart",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitsumomart%2F1-jo-118608.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 368,
+     "shop": "ナフコオンラインストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnafco-online%2Fn20354442.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

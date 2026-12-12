@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 5831,
+   "shop": "charm 第2ヤフー店",
+   "title": "ニュートロ　ナチュラルチョイス　減量用　超小型犬〜小型犬用　成犬用　チキン＆玄米　３ｋｇ　お一人様５点限り",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanetgarden%2F330518.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chanetgarden_330518",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 5831,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F330518.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 5831,
+     "shop": "ペッツビレッジクロスヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F33114363ku.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

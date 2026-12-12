@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 2640,
+   "shop": "ココチのくらし雑貨店",
+   "title": "片手でカットマグネットキッチンペーパーホルダー タワー 山崎実業 tower キッチンペーパーホルダー マグネット 片手 大判 キッチンペーパー ホルダー おしゃれ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zakkaya%2F073049412.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-zakkaya_073049412",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2640,
+     "shop": "ママチー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmamachi%2F074a-386.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2640,
+     "shop": "モノギャラリー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmonogallery%2F074a-386.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

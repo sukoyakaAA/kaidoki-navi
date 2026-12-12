@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 65780,
+   "shop": "ファーストハンズ",
+   "title": "おもに10畳用 TOSHIBA TLシリーズ エアコン 内部乾燥 除湿 100V 壁掛け 2026年モデル RAS-2816TL(W) 新品 [2825]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffashan%2F2825.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/fashan_2825",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 69657,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fras-2816tl-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 69657,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fras-2816tl-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

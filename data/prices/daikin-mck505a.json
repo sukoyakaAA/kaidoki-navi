@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 36000,
+   "shop": "ニッチ・エクスプレス",
+   "title": "ダイキン 空気清浄機 加湿器 花粉対策 MCK505A ストリーマ ウイルス 菌 花粉 PM2.5",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn0-mck505a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/niche-express_dkn0-mck505a",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 36000,
+     "shop": "ニッチ・リッチ・キャッチ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitsuyoshi%2Fdkn0-mck505a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 36180,
+     "shop": "イートレンドヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1278124.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

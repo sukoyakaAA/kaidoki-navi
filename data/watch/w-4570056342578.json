@@ -145,5 +145,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 14960,
+   "shop": "Joshin web",
+   "title": "NIPLUX SOOMIN PILLOW(スーミンピロー) ニップラックス NL-SP25 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4570056342578-23-63474.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4570056342578-23-63474",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14960,
+     "shop": "NIPLUX Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnissoplus%2Fnl-sp25.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14960,
+     "shop": "NIPLUX 公式ストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniplux%2Fnl-sp25-nb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

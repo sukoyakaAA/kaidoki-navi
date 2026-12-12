@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 59800,
+   "shop": "murauchi.co.jp",
+   "title": "SHARP シャープ 【梱包B級品】衣類乾燥除湿機 ハイブリッド方式 プラズマクラスター25000 CV-UH160[W]ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F2399001016225.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi_2399001016225",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59800,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F2399001016225.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64671,
+     "shop": "サンバイカル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4550556190107.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

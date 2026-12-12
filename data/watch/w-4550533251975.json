@@ -194,5 +194,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 37800,
+   "shop": "くらしのeショップ",
+   "title": "冷凍庫 スリム 小型 家庭用 70L 幅40cm以下 霜取り不要 ファン式  セカンド冷凍庫一人暮らし 前開き 右開き 山善",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Fxz504.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_xz504",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42800,
+     "shop": "コメリドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4550533251975.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

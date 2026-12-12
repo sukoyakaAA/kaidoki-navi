@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 4680,
+   "shop": "暮らし健康ネット館 Yahoo!店",
+   "title": "パックご飯 150g 30食 アイリス 低温製法米 CM パックごはん レトルトご飯 パック 非常食 保存食 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2F1901113.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_1901113",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4680,
+     "shop": "ウエノ電器 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4680,
+     "shop": "ゆにでのこづち Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 14986,
+   "shop": "ヤマダデンキ インテリア店",
+   "title": "パナソニック EW-DJ42-W ジェットウォッシャー ドルツ パナソニック 白 EWDJ42W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F3465550011.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamada-denki-2_3465550011",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14986,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F3465550011.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14986,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4549980652633.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

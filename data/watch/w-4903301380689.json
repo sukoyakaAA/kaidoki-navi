@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 4070,
+   "shop": "ぱーそなるたのめーる",
+   "title": "ライオン　トップ　クリアリキッド抗菌　業務用　１０ｋｇ　１箱",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5625923.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_5625923",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4906,
+     "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758985279-1-e.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 4906,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fwew5338%2F",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

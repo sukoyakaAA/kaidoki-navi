@@ -324,5 +324,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/janpara_78316612-224",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 29668,
+   "shop": "測定の森 2号店",
+   "title": "Technics テクニクス ノイズキャンセリング搭載完全ワイヤレスBluetoothイヤホン EAH-AZ100-K [ブラック][ラッピング可] R-LOGI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sokutei_4549980797280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29669,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4549980797280.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29780,
+     "shop": "ノア商社Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549980797280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 17980,
+   "shop": "じゃんぱら Yahoo!店",
+   "title": "【中古】Panasonic Technics EAH-AZ100-K [ブラック]【川越クレアモール】保証期間１ヶ月【ランクB】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F99105201-230.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/janpara_99105201-230",
+   "ship": "free"
+  }
  }
 ]

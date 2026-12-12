@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 2980,
+   "shop": "ラクチーナ Yahoo!店",
+   "title": "水 天然水 アイリス ラベルレス バナジウム バナジウム天然水 500ml 48本 おいしい水 バナジウム水 国産 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F310999.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_310999",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2980,
+     "shop": "快適ホームライフ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestexcel%2F310999.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2980,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

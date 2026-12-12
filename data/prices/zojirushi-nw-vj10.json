@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 16990,
+   "shop": "XPRICE Yahoo!店",
+   "title": "炊飯器 5.5合炊き 一人暮らし用 象印 極め炊き IH NW-VJ10-BA ブラック IH炊飯器 ZOJIRUSHI 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4974305227232.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4974305227232",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16990,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fnw-vj10-ba00.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16990,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fnw-vj10-ba00.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

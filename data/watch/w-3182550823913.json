@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 10726,
+   "shop": "モコペットチャリティストア",
+   "title": "ロイヤルカナン 柴犬 成犬用 8kg / 柴犬　成犬用(生後10ヵ月齢以上) / ドライフード ジッパー有り[正規品]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-130430-00-00.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-130430-00-00",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10730,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52902137.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11100,
+     "shop": "Pet館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9219757.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

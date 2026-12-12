@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 206714,
+   "shop": "インボイス対応 アサヒデンキヤフー店",
+   "title": "三菱 エアコン(4.1〜5.6kw) MSZ-ZXV5626S 霧ヶ峰 18畳用 Zシリーズ ピュアホワイト 壁掛け クーラー 室内外機セット",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F77509.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/a-denki_77509",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 206714,
+     "shop": "あいあいショップさくら",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fiisakura39%2Fmitsubi251016-001-000014-v-hat.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 206714,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fmitsubi251016-001-000014-v-hat.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

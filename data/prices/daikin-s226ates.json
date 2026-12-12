@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 66100,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "DAIKIN　エアコン　S226ATES-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F272736.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_272736",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 66101,
+     "shop": "ECカレント",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F7000000001853.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 66660,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fnq-4573535508076.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

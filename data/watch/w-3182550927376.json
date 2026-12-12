@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 3800,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ロイヤルカナン 猫 2kg ステアライズド 成猫 12ヵ月齢以上 7歳まで 避妊 去勢 ドライフード プレミアムフード 肥満気味 正規品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7185358.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_7185358",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3980,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905187.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4006,
+     "shop": "スイートペットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2Fro0098fhn.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

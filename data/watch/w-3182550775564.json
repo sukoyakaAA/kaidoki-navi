@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 2930,
+   "shop": "そらとかぜ",
+   "title": "ロイヤルカナン 猫用 消化器サポート 可溶性繊維 500g ドライ 療法食",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fburied-treasures%2F2026115ssk500g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/buried-treasures_2026115ssk500g",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2930,
+     "shop": "良品廉価東京ベイ支店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryohinrenka%2F2842-001949.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2930,
+     "shop": "和泉家本店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fizumiya-honten%2F3519-001694.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 12258,
+   "shop": "aqua plus アクアプラス",
+   "title": "＜在庫あり＞TOTO 台付シングル 混合水栓 TKS05301J エコシングル キッチン水栓 GGシリーズ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-plus%2Ftks05301j.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aqua-plus_tks05301j",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 12258,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Ftoto-20190205-25-b-sale.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 12325,
+     "shop": "スマコレ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fproken%2Ftks05301j---7202.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

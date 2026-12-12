@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 1480,
+   "shop": "サンドラッグe-shop",
+   "title": "◆アイリスフーズ 富士山の天然水 500ml   【24個セット】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4967576492973x24.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4967576492973x24",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 1485,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fwkw7560%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1499,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F310787.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

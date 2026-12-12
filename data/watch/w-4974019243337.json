@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-13",
+  "yahoo": {
+   "price": 18470,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "空気清浄機 シャープ KC-40TH7-W [ホワイト系]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312234.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1312234",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18480,
+     "shop": "takeweb",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4974019243337.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18480,
+     "shop": "くらしEX 厳選米と生活家電のお店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040000003.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
