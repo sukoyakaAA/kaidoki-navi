@@ -1,0 +1,39 @@
+[
+ {
+  "date": "2026-12-14",
+  "yahoo": {
+   "price": 42700,
+   "shop": "雑貨やぁ!com",
+   "title": "東芝 32V型 液晶テレビ ハイビジョン液晶レグザ V35Nシリーズ スタンダードモデル 32V35N REGZA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzakkayacom%2F32v35n.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/zakkayacom_32v35n",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42800,
+     "shop": "株式会社尾崎商店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fozaki%2F32v35n.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 43800,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F259058.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 28900,
+   "shop": "中古家電ショップ エコアース",
+   "title": "東芝 テレビ REGZA 32V型 ハイビジョン液晶 32V35N (2024~2025年製) 中古 レグザエンジンHR 2チューナー内蔵 動画配信サービス対応 リモコン非純正☆348h27",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoearth%2F348h270199d-e-xxxx-3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecoearth_348h270199d-e-xxxx-3",
+   "ship": "free"
+  }
+ }
+]

@@ -375,18 +375,18 @@
    "ship": "free",
    "alts": [
     {
+     "price": 5930,
+     "shop": "モコペットチャリティストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105175-00-00.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
      "price": 6000,
      "shop": "ペットファミリー アニマルボンズ",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905078.html",
      "free_shipping": true,
      "ship": "free"
-    },
-    {
-     "price": 6051,
-     "shop": "ナチュラルスタイル for Pets",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550706933.html",
-     "free_shipping": false,
-     "ship": "extra"
     }
    ]
   }

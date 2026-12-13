@@ -292,15 +292,15 @@
    "alts": [
     {
      "price": 3520,
-     "shop": "DEPARTMENTSTORES",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftransit%2Ftower1120711208.html",
+     "shop": "INSTORE インストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fin-store%2Ftower1120711208.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 3520,
-     "shop": "INSTORE インストア",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fin-store%2Ftower1120711208.html",
+     "shop": "DEPARTMENTSTORES",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftransit%2Ftower1120711208.html",
      "free_shipping": true,
      "ship": "free"
     }

@@ -179,16 +179,16 @@
    "ship": "extra",
    "alts": [
     {
-     "price": 69646,
+     "price": 69636,
      "shop": "生活家電ディープライス",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fras-2816tl-w.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
-     "price": 69646,
-     "shop": "ライフマーケットPLUS Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fras-2816tl-w.html",
+     "price": 69636,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fras-2816tl-w.html",
      "free_shipping": true,
      "ship": "free"
     }

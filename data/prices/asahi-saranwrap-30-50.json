@@ -199,10 +199,10 @@
   "date": "2026-12-14",
   "yahoo": {
    "price": 596,
-   "shop": "キムラヤYahoo!店",
+   "shop": "ヤマダデンキ Yahoo!店",
    "title": "旭化成 サランラップ 30cm*50m",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F9616229010.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kimuraya-select_9616229010",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F9616229010.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamada-denki_9616229010",
    "free_shipping": false,
    "ship": "extra",
    "alts": [
@@ -215,8 +215,8 @@
     },
     {
      "price": 596,
-     "shop": "ヤマダデンキ Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F9616229010.html",
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F9616229010.html",
      "free_shipping": false,
      "ship": "extra"
     }
