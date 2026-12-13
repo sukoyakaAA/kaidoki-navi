@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-14",
+  "yahoo": {
+   "price": 71599,
+   "shop": "サンバイカルプラス ヤフー店",
+   "title": "シャープ　HYBRID365 CV-UH160-W ホワイト系 木造：16/19畳(50/60Hz)鉄筋：32/38畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal2%2F4550556190107.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal2_4550556190107",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 71599,
+     "shop": "サンバイカル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4550556190107.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 71600,
+     "shop": "MITENE Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fcv-uh160-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-14",
+  "yahoo": {
+   "price": 13640,
+   "shop": "どうぐ屋・だぐ工房",
+   "title": "【インボイス登録店】マキタ 18V-6.0Ah リチウムイオンバッテリ BL1860B 残量表示付・アスタリスクマーク付 国内・純正・正規・大容量・箱なし品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdouguya-dug%2Fbl1860b--z.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/douguya-dug_bl1860b--z",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13700,
+     "shop": "アークストアー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-shop%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13700,
+     "shop": "アークストアーヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-store2%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

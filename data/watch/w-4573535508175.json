@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-14",
+  "yahoo": {
+   "price": 82300,
+   "shop": "BASE CAMP 8",
+   "title": "12/18〜発送予定　ダイキン エアコン 10畳 S286ATES-W Eシリーズ 2026年モデル ルームエアコン 冷暖房 単相100V ホワイト (F286ATES-W+R286AES)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4573535508175.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/basecamp8_4573535508175",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 82300,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4573535508175.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 82399,
+     "shop": "リコメン堂インテリア館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fnq-4573535508175.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

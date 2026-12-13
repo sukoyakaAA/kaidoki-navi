@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-14",
+  "yahoo": {
+   "price": 53037,
+   "shop": "快適NETショップ",
+   "title": "ダイキン 加湿ストリーマ空気清浄機 加湿55タイプ 2026年モデル 空清〜25畳 加湿〜14畳 MCK556A-W ホワイト ワイヤレスリモコン付",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaitekinetshop%2F2273-022975.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaitekinetshop_2273-022975",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 58800,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fmck556a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 58800,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fmck556a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
