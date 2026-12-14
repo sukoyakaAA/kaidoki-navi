@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 44960,
+   "shop": "エアコン・家電通販のたまたま Yahoo!店",
+   "title": "エアコン 6畳用 冷暖房 省エネ スリム 単相100V 2026年 アイリスオーヤマ Sシリーズ シンプル 内部清浄 除湿 節電 ベーシック 2.2kw 快適 快速 エコ IHF-2202S-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720ri0009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tamatama2019_0720ri0009",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 44970,
+     "shop": "イーマックスジャパン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-maxjapan%2Fihf-2202s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 45560,
+     "shop": "Home-darner",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhome-darner%2Fhm-00078.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

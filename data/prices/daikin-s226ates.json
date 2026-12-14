@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 64590,
+   "shop": "GBFT Online",
+   "title": "Daikin ダイキン Eシリーズ 壁掛形エアコン S226ATES-W 主に6畳用",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs2-26at-esww.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft-online_s2-26at-esww",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 64590,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs2-26at-esww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 66100,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F272736.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

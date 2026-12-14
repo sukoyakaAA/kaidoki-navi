@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 50980,
+   "shop": "eightloop 2nd",
+   "title": "三菱電機 MJ-P180ZX-W 衣類乾燥除湿機 コンプレッサー方式 サラリPro ホワイト 新品 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4573637000478.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eightloop2nd_4573637000478",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50980,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50980,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

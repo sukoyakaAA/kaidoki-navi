@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 19800,
+   "shop": "ホームセンターブリコYahoo!店",
+   "title": "KARCHER ケルヒャー スチームクリーナー SC1 Multi&amp;Up ハンディスチームモップ 1.516-414.0",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhcbrico%2F4054278999197.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hcbrico_4054278999197",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19800,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4054278999197.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20898,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4054278999197.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

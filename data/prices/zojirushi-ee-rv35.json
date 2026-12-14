@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 14700,
+   "shop": "NEXT!",
+   "title": "ZOJIRUSHI 象印 加湿器  スチーム式加湿器(木造6畳まで/プレハブ洋室10畳まで)ホワイト EE-RV35 WA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F2501000388443.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_2501000388443",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14768,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14770,
+     "shop": "メロウハウス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvc%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

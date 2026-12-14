@@ -489,5 +489,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 24720,
+   "shop": "ショックプライスYahoo!店",
+   "title": "KCT50W　SHARP　シャープ 加湿空気清浄機 KC-T50-W ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmnet%2Fkct50w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mnet_kct50w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24980,
+     "shop": "ホームショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0051.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24980,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

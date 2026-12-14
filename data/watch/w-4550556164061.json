@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-15",
+  "yahoo": {
+   "price": 52000,
+   "shop": "EZUセレクト",
+   "title": "シャープ 衣類乾燥除湿機 ハイブリッド方式 プラズマクラスター25000 ホワイト CV-TH150-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fezu-select%2F4550556164061.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ezu-select_4550556164061",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59190,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000903490.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 60610,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000903490.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
