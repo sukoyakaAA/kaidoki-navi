@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 50780,
+   "shop": "eightloop 2nd",
+   "title": "ダイキン MC557A-W 空気清浄機 16畳 ホワイト 新品 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4573535556954.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eightloop2nd_4573535556954",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 51700,
+     "shop": "ニッチ・リッチ・キャッチ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitsuyoshi%2Fdkn2-mc557a-0-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 51700,
+     "shop": "ニッチ・エクスプレス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn2-mc557a-0-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

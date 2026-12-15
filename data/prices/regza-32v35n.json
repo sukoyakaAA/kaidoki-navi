@@ -63,5 +63,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 41800,
+   "shop": "株式会社尾崎商店",
+   "title": "32V35N レグザ REGZA 液晶テレビ 32V型 ハイビジョン V35Nシリーズ 薄型テレビ 地デジ/BS/CS Wチューナー搭載 Youtube PrimeVideo Netflix ABEMA Hulu対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fozaki%2F32v35n.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ozaki_32v35n",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42200,
+     "shop": "雑貨やぁ!com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzakkayacom%2F32v35n.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 45980,
+     "shop": "家電ランド ポパイネット Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000053414.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

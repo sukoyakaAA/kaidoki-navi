@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 9980,
+   "shop": "GBFT Premium",
+   "title": "Iwatani イワタニ カセットガスストーブ マイ暖mini ポータブル 無段階火力調整 ブラック CB-STV-MIN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fcb-stvm-innn.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft_cb-stvm-innn",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9980,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fcb-stvm-innn.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9980,
+     "shop": "タウンモールNEO",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

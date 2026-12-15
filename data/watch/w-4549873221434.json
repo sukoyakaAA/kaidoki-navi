@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 93810,
+   "shop": "エアコン・家電通販のたまたま Yahoo!店",
+   "title": "エアコン 14畳 単相200V 冷暖房 日立 白くまくん コンパクト シンプル 内部クリーン 内部乾燥 除湿 2026年 AJシリーズ RAS-AJ4026D-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720rh26073.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tamatama2019_0720rh26073",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 93897,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fras-aj4026d-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 93897,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fras-aj4026d-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

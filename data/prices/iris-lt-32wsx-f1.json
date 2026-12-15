@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 34800,
+   "shop": "照明とエアコン イエプロYahoo!店",
+   "title": "テレビ 液晶テレビ 32v tv TV スマート化 LT-32WSX-F1 アイリスオーヤマ *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F103076.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_103076",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34800,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Faf-yqv4-1o63.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 34800,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Faf-yqv4-1o63.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

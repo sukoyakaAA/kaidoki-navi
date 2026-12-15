@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 46980,
+   "shop": "PCあきんどデジタル館",
+   "title": "シャープ 加湿空気清浄機 空清〜31畳 加湿〜21畳 プラズマクラスターNEXT KI-UX70-W ホワイト系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fki-ux70-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo-y_ki-ux70-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 46980,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fki-ux70-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47000,
+     "shop": "デンキヤ2 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkiya2%2Ffuux70w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

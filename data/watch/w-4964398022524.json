@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 2540,
+   "shop": "LE-Ciel",
+   "title": "マルカの湯たんぽ Aエース 2.5L 袋付 022524(送料別商品)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyleciel%2F4964398022524.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yleciel_4964398022524",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2662,
+     "shop": "中村産業株式会社 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-mark%2F4964398022524.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2785,
+     "shop": "RING RING",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj28%2F8475675.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

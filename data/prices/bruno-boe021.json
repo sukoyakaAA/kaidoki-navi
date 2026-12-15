@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 9417,
+   "shop": "ECJOY!",
+   "title": "BRUNO (ブルーノ) コンパクトホットプレート BOE021-RD レッド",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F4409296.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecj_4409296",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 9417,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F4409296.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 9417,
+     "shop": "エクセレントショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F4409296.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

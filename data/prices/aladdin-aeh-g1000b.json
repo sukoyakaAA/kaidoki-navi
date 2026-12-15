@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 11960,
+   "shop": "Joshin web",
+   "title": "アラジン 電気ストーブ(グラファイトヒーター)グリーン (暖房器具)Aladdin AEH-G1000B/ G 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4962365031968-22-61583.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4962365031968-22-61583",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12435,
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4962365031968.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12480,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4962365031968.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

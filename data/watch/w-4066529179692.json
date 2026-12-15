@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 12100,
+   "shop": "キューブファクトリー",
+   "title": "KAECHER/ケルヒャー モバイル高圧洗浄器 OC 5 Handy 1.328-142.0 ハンディジェット 2.4MPa 150L/h 最大23分 ［13281420]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fkarcher014.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_karcher014",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13690,
+     "shop": "デジ倉",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdejikura%2F4066529179692.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13800,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000914850.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

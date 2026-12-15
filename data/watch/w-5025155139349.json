@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 47407,
+   "shop": "モバイル販売",
+   "title": "【新品】Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]【日曜日以外即日発送】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F5025155139349.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaikyou_5025155139349",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47410,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000989502.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 48290,
+     "shop": "東海ドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoukaikaden%2Fp000000989502.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

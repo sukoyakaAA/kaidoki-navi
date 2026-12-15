@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-16",
+  "yahoo": {
+   "price": 14622,
+   "shop": "ライフマーケットPLUS Yahoo!店",
+   "title": "象印 ZOJIRUSHI 加湿器 EE-RV35-WA スチーム式 ホワイト 加湿能力 350mL/h 木造和室/6畳 プレハブ洋室/10畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fee-rv35-wa.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/life-ma_ee-rv35-wa",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14622,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14700,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F2501000388443.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
