@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 50220,
+   "shop": "激震クリック堂 ヤフー店",
+   "title": "MJ-P180ZX-W 三菱電機 衣類乾燥除湿機 サラリプロ(SARARI Pro) ハイパワータイプ 除湿機 コンプレッサー式 信頼の日本製",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicgekishin%2F0087-001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nicgekishin_0087-001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50220,
+     "shop": "家電専門店sorekudasai",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsorekudasai2012%2Fsorekudasai-mj-p180zx-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50220,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000982311.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

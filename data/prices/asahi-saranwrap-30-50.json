@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 609,
+   "shop": "Goodsaniaマック土居店",
+   "title": "サランラップ 30cm*50m 1本入",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4901670110180.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4901670110180",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 624,
+     "shop": "セイムスオンラインYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujiyaku%2F4901670110180.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 658,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F9616229010.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

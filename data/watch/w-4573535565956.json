@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 55816,
+   "shop": "バリュー・ショッピング",
+   "title": "ダイキン MC757A-W [ホワイト] Y通常配送商品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Fmc757aw-4573535565956.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/value-shopping_mc757aw-4573535565956",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 56627,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F22405239.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 58000,
+     "shop": "ディスクグループ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F2354734100.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

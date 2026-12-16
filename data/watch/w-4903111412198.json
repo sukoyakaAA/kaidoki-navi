@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 1015,
+   "shop": "ベスト電器Yahoo!店",
+   "title": "ユニ・チャーム シルコット99.99%除菌ウェット 詰替 40枚 8個パック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F9615650013.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/best-denki_9615650013",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1015,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F9615650013.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1039,
+     "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F812528488-1-e.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -285,5 +285,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 23560,
+   "shop": "EcoFlow公式 Yahoo!ショッピング店",
+   "title": "【12/15 0時から 12/21 2時まで】ポータブル電源 リン酸鉄 EcoFlow RIVER 3(230) 小型 230Wh 蓄電池 2年保証 車中泊 キャンプ エコフロー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Friver2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecoflow_river2",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24700,
+     "shop": "アイルズストアオンライン 適格請求書対応",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fisles-store%2F0465-021513.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

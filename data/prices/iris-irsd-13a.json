@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 32800,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "冷蔵庫 一人暮らし 133L アイリスオーヤマ 小型 2ドア スリム 右開き コンパクト 急速冷凍 ノンフロン 直冷式 新生活 省エネ 家庭用 IRSD-13A 安心延長保証対象",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh513864f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h513864f",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 32800,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2Fm513864.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 32800,
+     "shop": "快適ホームライフ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestexcel%2Fp513864.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

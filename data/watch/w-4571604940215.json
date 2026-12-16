@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 21040,
+   "shop": "インボイス対応 アサヒデンキヤフー店",
+   "title": "ショックス Shokz ヘッドホン・イヤホン OpenRun Pro 2 SKZ-EP-000030 [ブラック] （国内正規品） ヘッドフォン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F76213.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/a-denki_76213",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 21090,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000887802.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21580,
+     "shop": "アキバ倉庫",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4571604940215.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

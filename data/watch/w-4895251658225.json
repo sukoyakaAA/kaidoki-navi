@@ -334,5 +334,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 151810,
+   "shop": "EcoFlow公式 Yahoo!ショッピング店",
+   "title": "【12/15 0時から 12/21 2時まで】防災グッズ ポータブル電源 大容量 DELTA 3 Max+160W軽量両面ソーラーパネル*2 セット 太陽光発電 エコフロー EcoFlow",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Fd3m-160w2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecoflow_d3m-160w2",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 166491,
+     "shop": "ナノズ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanos%2F4895251658225.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 2788,
+   "shop": "ヤマキシヤフー店",
+   "title": "TEKNOS テクノス 洗える敷毛布 140×80cm [電気毛布 暖かい ぽかぽか 快眠] EM-510M 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4955014043092.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamakishi_4955014043092",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2880,
+     "shop": "家電ランド ポパイネット Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000038633.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2933,
+     "shop": "ホームセンタードットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj22%2F21969426.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

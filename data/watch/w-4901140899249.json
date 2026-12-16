@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 9800,
+   "shop": "タウンモールNEO",
+   "title": "イワタニ カセットガスストーブ マイ暖mini CB-STV-MIN 岩谷産業 カセットボンベ ガスストーブ ポータブル 省スペース 小型 防災 暖房 日本製 iwatani",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-cb-stv-min",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9980,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fcb-stvm-innn.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9980,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fcb-stvm-innn.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -371,5 +371,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 15799,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』audio-technica (オーディオテクニカ) SOLID BASS ATH-CKS50TW2 BK [ブラック]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4961310162696.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_4961310162696",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15800,
+     "shop": "BROTHER’S Inc.",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbrothersinc%2Fath-cks50tw2-bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 16984,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 4970,
+   "shop": "PACKBOOK",
+   "title": "【最新2026年モデル】Amazon Fire TV Stick HD 第2世代  ファイヤースティックTV Alexa対応音声認識リモコン付属 新品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackbook%2Fnp000firetvhd2026-unext.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/packbook_np000firetvhd2026-unext",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4980,
+     "shop": "暮らしのLife",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashi-life%2F0840414695122-1.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4980,
+     "shop": "よつばストアECヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-light%2Fb0dvj64zlt.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

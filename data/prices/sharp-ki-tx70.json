@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 39340,
+   "shop": "サンサン マーケット",
+   "title": "シャープ 加湿空気清浄機 プラズマクラスターNEXT  KI-TX70-W 適用畳数：31畳 /最大適用畳数(加湿)：21畳 /PM2.5対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fki-tx70-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sanrex_ki-tx70-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 40946,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21020976.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 40946,
+     "shop": "エクセレントショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F21020976.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

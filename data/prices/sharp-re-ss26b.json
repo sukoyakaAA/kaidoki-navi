@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 27800,
+   "shop": "カメラのキタムラヤフー店",
+   "title": "シャープ 過熱水蒸気 オーブンレンジ RE-SS26B-W ホワイト系 [26L] SHARP 新生活 プレゼント ギフト 電子レンジ 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019201238.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019201238",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 30441,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Fress26b-4974019201238.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 31405,
+     "shop": "リユース店five swings",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freuse-5%2Faob174281258795150.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

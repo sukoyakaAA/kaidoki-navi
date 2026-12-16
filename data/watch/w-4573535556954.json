@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-17",
+  "yahoo": {
+   "price": 46999,
+   "shop": "JHBストア",
+   "title": "ダイキン　DAIKIN 空気清浄機 ストリーマ 〜16畳目安 PM2.5対応 ホワイト MC557A-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4573535556954.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4573535556954",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47000,
+     "shop": "ディスクグループ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F0926336051.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50780,
+     "shop": "eightloop 2nd",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4573535556954.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
