@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 50219,
+   "shop": "タンタンショップ",
+   "title": "エアコン 6畳用 本体のみ 日立 白くまくん AJシリーズ RAS-AJ2226S-W 100V",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftantan%2F3172568.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tantan_3172568",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50225,
+     "shop": "エアコン・家電通販のたまたま Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720rh24001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50560,
+     "shop": "カホーオンラインショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fras-aj2226s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

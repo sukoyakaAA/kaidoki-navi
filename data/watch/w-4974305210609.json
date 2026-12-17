@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 22270,
+   "shop": "生活家電ディープライス ヤフーショッピング店",
+   "title": "【12月19日入荷予定】(12/18〜20限定クーポン有)BS-ED10-WA ZOJIRUSHI 象印 力もち 1升用 もちつき機 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fbs-ed10-wa.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-price-ys_bs-ed10-wa",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22270,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fbs-ed10-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22271,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F46541.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

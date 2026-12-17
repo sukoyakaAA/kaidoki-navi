@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 14622,
+   "shop": "あきばおー ヤフーショップ",
+   "title": "象印 EE-RV35-WA スチーム式加湿器 2.2L ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4974305232557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibaoo_4974305232557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14768,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14770,
+     "shop": "メロウハウス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvc%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 19800,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "KARCHER（ケルヒャー） SC 1 Multi &amp; Up スチームクリーナー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4054278999197.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4054278999197",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20678,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4054278999197.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20680,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4054278999197.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

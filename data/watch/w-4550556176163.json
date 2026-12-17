@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 46540,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "空気清浄機 シャープ KI-UX70-W [ホワイト系]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311846.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1311846",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 46980,
+     "shop": "PCあきんどデジタル館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo-y%2Fki-ux70-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 46980,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fki-ux70-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

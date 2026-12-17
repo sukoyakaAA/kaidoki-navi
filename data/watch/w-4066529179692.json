@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 12100,
+   "shop": "キューブファクトリー",
+   "title": "KAECHER/ケルヒャー モバイル高圧洗浄器 OC 5 Handy 1.328-142.0 ハンディジェット 2.4MPa 150L/h 最大23分 ［13281420]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Fkarcher014.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_karcher014",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12800,
+     "shop": "コメリドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4066529179692.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14198,
+     "shop": "照明専門店ライトエキスパート",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-expert%2F341k00044.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

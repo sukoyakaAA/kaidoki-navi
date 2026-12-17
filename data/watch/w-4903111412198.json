@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 969,
+   "shop": "Goodsaniaマック土居店",
+   "title": "シルコット 99.99％ 除菌 ウェットティッシュ 詰替 40枚×8個パック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4903111412198.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4903111412198",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1015,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F9615650013.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1015,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F9615650013.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

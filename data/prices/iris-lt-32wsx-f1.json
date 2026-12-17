@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 29980,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "テレビ 液晶テレビ 32v 32型 tv TV スマート化 アイリスオーヤマ LT-32WSX-F1 安心延長保証対象",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh513829.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h513829",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 36100,
+     "shop": "Le monde",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flemonde%2Flt-32wsx-f1.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 37800,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Faf-yqv4-1o63.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

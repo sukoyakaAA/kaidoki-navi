@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 42900,
+   "shop": "アキバ流通",
+   "title": "パナソニック F-PX70C-W ホワイト 空気清浄機 31畳 ファン式 床置き 卓上 ウイルス 除菌 ナノイーX HEPA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakiba-ryutsu%2F236232.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akiba-ryutsu_236232",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42900,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67395.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44049,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Ffpx70cw-4550719027424.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

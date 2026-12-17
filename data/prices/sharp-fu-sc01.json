@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 13463,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "SHARP シャープ FU-SC01-W ホワイト系 コンパクトデザイン プラズマクラスター 空気清浄機",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001093206.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40001093206",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13699,
+     "shop": "Electric UNAGI",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felectricunagi%2F1311-008908.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000320903.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
