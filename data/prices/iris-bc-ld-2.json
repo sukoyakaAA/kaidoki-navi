@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 3032,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "【新品/取寄品/代引不可】チェスト BC-LD",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40000903905.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40000903905",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3058,
+     "shop": "ホームセンターグッデイ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhcgooday%2F6123130.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3136,
+     "shop": "プラスワンツールズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplus1tools%2Fake-00039629.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

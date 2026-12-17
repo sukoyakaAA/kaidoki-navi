@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 2990,
+   "shop": "ペットファミリー アニマルボンズ",
+   "title": "ロイヤルカナン FHN インドア7+ 室内で生活する中高齢猫用 1.5kg (52905131) ※お一人様5個まで [猫 キャット ドライフード]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905131.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52905131",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3009,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F177574.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3009,
+     "shop": "スイートペットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77687309.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

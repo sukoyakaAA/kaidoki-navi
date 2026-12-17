@@ -366,27 +366,27 @@
  {
   "date": "2026-12-18",
   "yahoo": {
-   "price": 59980,
-   "shop": "ハウズ Yahoo!店",
-   "title": "ダイキン ストリーマ空気清浄機 2027年モデル 〜22畳 MC757A-W ホワイト PM2.5対応 2710070135165【代引き支払い不可】【北海道・沖縄・離島は送料別途】-FC-",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhows-yho%2F4573535565956.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/hows-yho_4573535565956",
+   "price": 59100,
+   "shop": "ディスクグループ",
+   "title": "DAIKIN MC757A-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F2354734100.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/diskgroup_2354734100",
    "free_shipping": true,
    "ship": "free",
    "alts": [
+    {
+     "price": 59980,
+     "shop": "ハウズ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhows-yho%2F4573535565956.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
     {
      "price": 61880,
      "shop": "ダンドリープロYahoo!店",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdandorie%2F155433000000.html",
      "free_shipping": true,
      "ship": "free"
-    },
-    {
-     "price": 61930,
-     "shop": "家電ランド ポパイネット Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000056341.html",
-     "free_shipping": false,
-     "ship": "extra"
     }
    ]
   }

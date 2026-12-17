@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-18",
+  "yahoo": {
+   "price": 10700,
+   "shop": "PCBOX78ヤフー店",
+   "title": "VERSOS ベルソス 14インチ 録画機能搭 液晶テレビ PT-IV140A  14型 車載対応 HDMI入力",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdarumadenki%2Fpt-iv140a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/darumadenki_pt-iv140a",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 10900,
+     "shop": "雑貨やぁ!com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzakkayacom%2Fpt-iv140a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10980,
+     "shop": "Earth Wing",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiscount-spirits2%2F000000139518.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
