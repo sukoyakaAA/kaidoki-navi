@@ -1,157 +1,158 @@
 {
- "updated": "2026-12-14",
- "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
- "sections": [
-  {
-   "title": "冬の暖房、ファンヒーター",
-   "comment": "「暖房器具」のランキングでは、この1週間（12/7→12/14）で石油・ガス・電気のファンヒーターがそろって順位を上げました。",
-   "items": [
+  "updated": "2026-12-18",
+  "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
+  "sections": [
     {
-     "name": "ダイニチ 石油ファンヒーター FW-5626L",
-     "jan": "4951272036913",
-     "price": 26380,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmall%2Fy-fw-5626l-w.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/townmall_y-fw-5626l-w",
-     "badge": "↑24位",
-     "rank_note": "12/14時点",
-     "comment": "「暖房器具」ランキングで12/7の29位から5位へ（この出品のレビュー15件・平均4.87）。",
-     "product_id": "dainichi-fw-5626l"
+      "title": "冬の暖房とお湯まわり",
+      "comment": "この1週間（12/11→12/18）で、「暖房器具」ではシャープの加湿セラミックファンヒーター、「季節家電」ではイワタニのカセットガスストーブが大きく順位を上げました。電気ケトルも上位に入っています。",
+      "items": [
+        {
+          "name": "シャープ 加湿セラミックファンヒーター HX-TK12-W（プレミアムホワイト）",
+          "jan": "4550556142700",
+          "price": 18980,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000491122.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000491122",
+          "badge": "↑22位",
+          "rank_note": "12/18時点",
+          "comment": "「暖房器具」ランキングで12/11の25位から3位へ（この出品のレビュー54件・平均4.7）。",
+          "product_id": "sharp-hx-tk12"
+        },
+        {
+          "name": "イワタニ カセットガスストーブ マイ暖mini CB-STV-MIN",
+          "jan": "4901140899249",
+          "price": 9800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-cb-stv-min",
+          "badge": "↑10位",
+          "rank_note": "12/18時点",
+          "comment": "「季節家電」ランキングで12/11の13位から3位へ（この出品のレビュー11件・平均4.27）。"
+        },
+        {
+          "name": "ティファール 電気ケトル ジャスティン ロック 1.2L KO5901JP",
+          "jan": "3045387293086",
+          "price": 4080,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsomurie%2Ft-fal-350.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/somurie_t-fal-350",
+          "badge": "↑11位",
+          "rank_note": "12/18時点",
+          "comment": "「調理家電」ランキングで12/11の14位から3位へ（この出品のレビュー198件・平均4.6）。",
+          "product_id": "tfal-justin-lock-12"
+        }
+      ]
     },
     {
-     "name": "リンナイ ガスファンヒーター SRC-365E（都市ガス用）",
-     "jan": "4951309309713",
-     "price": 25100,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmot-e-gas%2Fsrc-365e.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/mot-e-gas_src-365e",
-     "badge": "↑6位",
-     "rank_note": "12/14時点",
-     "comment": "「暖房器具」ランキングで12/7の12位から6位へ（この出品のレビュー453件・平均4.75）。"
+      "title": "新生活を前に、キッチン家電",
+      "comment": "「新生活 家電」のランキングに、タイガーのトースター、山善の卓上IHコンロ、象印のIH炊飯器が12/18時点で新しく入りました。",
+      "items": [
+        {
+          "name": "タイガー オーブントースター うまパン 3枚焼き KAE-G13N",
+          "jan": "4904710420546",
+          "price": 6480,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fkae-g13n.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_kae-g13n",
+          "badge": "新登場",
+          "rank_note": "12/18時点",
+          "comment": "「新生活 家電」ランキングに12/18時点で新しく入り10位（この出品のレビュー660件・平均4.62）。",
+          "product_id": "tiger-kae-g13n"
+        },
+        {
+          "name": "山善 卓上IHコンロ 1口 1400W YEN-S140",
+          "jan": "4983771104398",
+          "price": 6980,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Fqt604.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_qt604",
+          "badge": "新登場",
+          "rank_note": "12/18時点",
+          "comment": "「新生活 家電」ランキングに12/18時点で新しく入り14位（この出品のレビュー1864件・平均4.53）。"
+        },
+        {
+          "name": "象印 IH炊飯器 極め炊き 5.5合 NW-VJ10-BA",
+          "jan": "4974305227232",
+          "price": 17380,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974305227232.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974305227232",
+          "badge": "新登場",
+          "rank_note": "12/18時点",
+          "comment": "「新生活 家電」ランキングに12/18時点で新しく入り15位（この出品のレビュー25件・平均4.76）。",
+          "product_id": "zojirushi-nw-vj10"
+        }
+      ]
     },
     {
-     "name": "シャープ 加湿セラミックファンヒーター HX-TK12-T（ダークブラウン）",
-     "jan": "4550556142717",
-     "price": 18980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000491139.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000491139",
-     "badge": "↑12位",
-     "rank_note": "12/14時点",
-     "comment": "「暖房器具」ランキングで12/7の24位から12位へ（この出品のレビュー15件・平均4.87）。"
+      "title": "掃除機と空気清浄機",
+      "comment": "「掃除機」のランキングでは、アイロボットのルンバが順位を上げ、ダイソンのV10が新しく上位に入りました。シャープの空気清浄機も「新生活 家電」で順位を上げています。",
+      "items": [
+        {
+          "name": "アイロボット ロボット掃除機 ルンバ Plus 575 Combo + AutoWash",
+          "jan": "0885155054753",
+          "price": 69800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firobotstore-jp%2Fr285060.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irobotstore-jp_r285060",
+          "badge": "↑8位",
+          "rank_note": "12/18時点",
+          "comment": "「掃除機」ランキングで12/11の17位から9位へ（この出品のレビュー154件・平均4.6）。"
+        },
+        {
+          "name": "ダイソン コードレス掃除機 Cyclone V10 Fluffy SV58AD",
+          "jan": "5025155136522",
+          "price": 30000,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F593813-01.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/dyson_593813-01",
+          "badge": "新登場",
+          "rank_note": "12/18時点",
+          "comment": "「掃除機」ランキングに12/18時点で新しく入り13位（この出品のレビュー406件・平均4.52）。",
+          "product_id": "dyson-v10-fluffy"
+        },
+        {
+          "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-S50-W",
+          "jan": "4550556111393",
+          "price": 19350,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205750.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205750",
+          "badge": "↑2位",
+          "rank_note": "12/18時点",
+          "comment": "「新生活 家電」ランキングで12/11の8位から6位へ。「空気清浄機」ランキングでは3位（この出品のレビュー189件・平均4.68）。",
+          "product_id": "sharp-fu-s50"
+        }
+      ]
+    },
+    {
+      "title": "Ankerのイヤホン・ヘッドホン・モバイルバッテリー",
+      "comment": "「ワイヤレスイヤホン」「モバイルバッテリー」のランキングで、Anker（Soundcore）の商品がこの1週間でそろって順位を上げました。",
+      "items": [
+        {
+          "name": "Anker ワイヤレスヘッドホン Soundcore Q20i",
+          "jan": "4571411185342",
+          "price": 5990,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3004.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a3004",
+          "badge": "↑17位",
+          "rank_note": "12/18時点",
+          "comment": "「ワイヤレスイヤホン」ランキングで12/11の28位から11位へ（この出品のレビュー83件・平均4.7）。"
+        },
+        {
+          "name": "Anker ワイヤレスイヤホン Soundcore Liberty 5",
+          "jan": "4571411228452",
+          "price": 11660,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5010",
+          "badge": "↑8位",
+          "rank_note": "12/18時点",
+          "comment": "「ワイヤレスイヤホン」ランキングで12/11の17位から9位へ（この出品のレビュー137件・平均4.7）。",
+          "product_id": "anker-soundcore-liberty5"
+        },
+        {
+          "name": "Anker モバイルバッテリー Nano Power Bank 5000mAh（22.5W）",
+          "jan": "4571411213045",
+          "price": 3990,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1653.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1653",
+          "badge": "↑5位",
+          "rank_note": "12/18時点",
+          "comment": "「モバイルバッテリー」ランキングで12/11の11位から6位へ（この出品のレビュー1701件・平均4.62）。",
+          "product_id": "anker-nano-powerbank-5000"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "年末の大掃除に",
-   "comment": "「掃除機」のランキングでは、ダイソンのV12が順位を上げ、エコバックスの窓拭きロボットが新しく上位に入りました。",
-   "items": [
-    {
-     "name": "ダイソン コードレス掃除機 V12 Detect Slim Fluffy SV46FF2",
-     "jan": "5025155139349",
-     "price": 49800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F637631-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_637631-01",
-     "badge": "↑8位",
-     "rank_note": "12/14時点",
-     "comment": "「掃除機」ランキングで12/7の13位から5位へ（この出品のレビュー78件・平均4.64）。"
-    },
-    {
-     "name": "エコバックス 窓拭きロボット WINBOT MINI",
-     "jan": "6970135035434",
-     "price": 39800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecovacsjapan%2Fwg841-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ecovacsjapan_wg841-01",
-     "badge": "新登場",
-     "rank_note": "12/14時点",
-     "comment": "「掃除機」ランキングに12/14時点で新しく入り15位（この出品のレビュー143件・平均4.48）。"
-    },
-    {
-     "name": "ダイソン コードレス掃除機 V8 Slim Fluffy SV25 SLM",
-     "jan": "5025155139639",
-     "price": 33880,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F631031-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_631031-01",
-     "badge": "掃除機 11位",
-     "rank_note": "12/14時点",
-     "comment": "「掃除機」ランキング11位（12/7は3位。この出品のレビュー46件・平均4.52）。当サイトで値段の記録を始めました。",
-     "product_id": "dyson-v8-slim-fluffy"
-    }
-   ]
-  },
-  {
-   "title": "年末年始の食卓とキッチン",
-   "comment": "「キッチン家電」「調理家電」のランキングでは、レコルトの自動調理ポット ラージが1位に。イワタニのカセットコンロも順位を上げています。",
-   "items": [
-    {
-     "name": "レコルト 自動調理ポット ラージ RSY-3",
-     "jan": "4582180208361",
-     "price": 19800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F20149424.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/plywood_20149424",
-     "badge": "キッチン家電 1位",
-     "rank_note": "12/14時点",
-     "comment": "「キッチン家電」ランキングで12/7の2位から1位へ（この出品のレビュー584件・平均4.79）。",
-     "product_id": "recolte-rsy-3"
-    },
-    {
-     "name": "イワタニ カセットコンロ アイコレクト VA-35M（ブラック）",
-     "jan": "4510149450834",
-     "price": 3285,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4510149450834.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4510149450834",
-     "badge": "↑5位",
-     "rank_note": "12/14時点",
-     "comment": "「調理家電」ランキングで12/7の17位から12位へ（この出品のレビュー143件・平均4.65）。"
-    },
-    {
-     "name": "ティファール 電気ケトル ジャスティン ロック 1.2L KO5901JP",
-     "jan": "3045387293086",
-     "price": 4080,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsomurie%2Ft-fal-350.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/somurie_t-fal-350",
-     "badge": "↑2位",
-     "rank_note": "12/14時点",
-     "comment": "「調理家電」ランキングで12/7の10位から8位へ（この出品のレビュー193件・平均4.61）。",
-     "product_id": "tfal-justin-lock-12"
-    }
-   ]
-  },
-  {
-   "title": "ワイヤレスイヤホン",
-   "comment": "「ワイヤレスイヤホン」のランキングでは、JBLとAnker（Soundcore）のイヤホンがこの1週間で順位を上げました。",
-   "items": [
-    {
-     "name": "JBL ワイヤレスイヤホン WAVE BEAM 2",
-     "jan": "4968929222599",
-     "price": 4950,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjblstore%2Fwave-beam2.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/jblstore_wave-beam2",
-     "badge": "↑14位",
-     "rank_note": "12/14時点",
-     "comment": "「ワイヤレスイヤホン」ランキングで12/7の28位から14位へ（この出品のレビュー486件・平均4.49）。",
-     "product_id": "jbl-wave-beam2"
-    },
-    {
-     "name": "Anker ワイヤレスイヤホン Soundcore P42i",
-     "jan": "4571651019155",
-     "price": 9990,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1205.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_d1205",
-     "badge": "↑7位",
-     "rank_note": "12/14時点",
-     "comment": "「ワイヤレスイヤホン」ランキングで12/7の17位から10位へ（この出品のレビュー126件・平均4.75）。",
-     "product_id": "anker-soundcore-p42i"
-    },
-    {
-     "name": "Anker ワイヤレスイヤホン Soundcore Liberty 5",
-     "jan": "4571411228452",
-     "price": 11660,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5010",
-     "badge": "↑3位",
-     "rank_note": "12/14時点",
-     "comment": "「ワイヤレスイヤホン」ランキングで12/7の14位から11位へ（この出品のレビュー131件・平均4.69）。当サイトで値段の記録を始めました。",
-     "product_id": "anker-soundcore-liberty5"
-    }
-   ]
-  }
- ]
+  ]
 }
