@@ -1,0 +1,8 @@
+{
+  "_note": "Threads の自動投稿の設定（scripts/threads_post.py）。schedule は曜日ごとの投稿の種類：deals=今日の買い時（該当がなければ豆知識）、tip=豆知識。enabled を false にすると投稿を止める（下書きの表示だけになる）。",
+  "enabled": true,
+  "schedule": {"月": "deals", "火": "tip", "水": "tip", "木": "tip", "金": "deals", "土": "tip", "日": "tip"},
+  "deals_max": 3,
+  "pr_tag": "#PR",
+  "tip_tag": ""
+}

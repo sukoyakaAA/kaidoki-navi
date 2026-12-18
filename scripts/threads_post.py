@@ -1,0 +1,166 @@
+"""Threads に1日1回、お知らせを投稿する（GitHub Actions から毎日動かす）。
+
+  python scripts/threads_post.py            投稿する（THREADS_ACCESS_TOKEN が無いときは下書きを表示するだけ）
+  python scripts/threads_post.py --dry-run  投稿せず、今日の投稿文を表示するだけ
+  python scripts/threads_post.py --kind deals|tip  種類を指定して下書きを作る（確認用）
+
+投稿の種類（config/threads.json の schedule で曜日ごとに決める）
+  deals : 「今週の買い時」。判定が「今が買い時」「お買い得」の商品を最大3つ。#PR を付ける。
+          該当がなければ豆知識に切り替える。
+  tip   : 豆知識。content/threads_tips.json を上から順に使う。
+
+方針（CLAUDE.md）：1日1回、豆知識が中心、商品を紹介する投稿には #PR、煽らない。
+AI・検索への方針により、90日の平均や判定の根拠の数字は投稿に書かない（サイトで見てもらう）。
+リンクはアフィリエイトリンクではなく、サイトのページにする。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import build_site as B  # noqa: E402  (analyze・VERDICTS・設定を使い回す)
+
+CONF = json.loads((ROOT / "config/threads.json").read_text(encoding="utf-8"))
+TIPS = json.loads((ROOT / "content/threads_tips.json").read_text(encoding="utf-8"))["tips"]
+LOG = ROOT / "data/threads/log.json"
+API = "https://graph.threads.net/v1.0"
+JST = dt.timezone(dt.timedelta(hours=9))
+WD = ["月", "火", "水", "木", "金", "土", "日"]
+LIMIT = 500  # Threads のテキスト投稿の上限
+
+
+def load_log() -> list[dict]:
+    return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
+
+
+def site_url(path: str) -> str:
+    base = B.SITE["base_url"].rstrip("/")
+    return f"{base}/{path}" if path else f"{base}/"
+
+
+def short_name(name: str, n: int = 26) -> str:
+    return name if len(name) <= n else name[: n - 1] + "…"
+
+
+def deals_post(today: dt.date) -> dict | None:
+    items = []
+    for p in B.PRODUCTS:
+        if p.get("sample"):
+            continue
+        f = ROOT / "data/prices" / f"{p['id']}.json"
+        if not f.exists():
+            continue
+        a = B.analyze(json.loads(f.read_text(encoding="utf-8")))
+        # 今日（か昨日）の記録で、判定が「今が買い時」「お買い得」の商品だけ
+        if not a or a["verdict"] not in ("best", "good"):
+            continue
+        if (today - dt.date.fromisoformat(a["updated"])).days > 1:
+            continue
+        items.append((p, a))
+    if not items:
+        return None
+    order = {"best": 0, "good": 1}
+    items.sort(key=lambda pa: (order[pa[1]["verdict"]], pa[1]["diff"] / pa[1]["avg"]))
+    pick = items[: CONF.get("deals_max", 3)]
+    head = f"【今日の買い時】{today.month}/{today.day}（{WD[today.weekday()]}）\n値段を毎日記録している商品のうち、買い時マークが付いているものをお知らせします。\n"
+    lines = [f"・{short_name(p['name'])}：{B.VERDICTS[a['verdict']][0]}" for p, a in pick]
+    more = f"\nほか{len(items) - len(pick)}商品" if len(items) > len(pick) else ""
+    tail = "\n\n今日の最安値と値段の動きはサイトで確かめてください。\n" + CONF.get("pr_tag", "#PR")
+    text = head + "\n".join(lines) + more + tail
+    link = site_url(f"item/{pick[0][0]['id']}.html") if len(pick) == 1 else site_url("")
+    return {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick]}
+
+
+def tip_post(log: list[dict]) -> dict:
+    used = [x.get("tip") for x in log if x.get("kind") == "tip" and not x.get("dry")]
+    # 一巡するまでは、まだ使っていない豆知識を上から使う
+    cycle = len(used) % len(TIPS)
+    recent = used[len(used) - cycle:] if cycle else []
+    t = next((t for t in TIPS if t["id"] not in recent), TIPS[0])
+    tag = CONF.get("tip_tag", "")
+    return {"kind": "tip", "tip": t["id"], "text": t["text"] + (f"\n{tag}" if tag else ""),
+            "link": site_url(t["link"]) if t.get("link") is not None else ""}
+
+
+def compose(today: dt.date, log: list[dict], kind: str | None = None) -> dict:
+    kind = kind or CONF["schedule"].get(WD[today.weekday()], "tip")
+    post = deals_post(today) if kind == "deals" else None
+    return post or tip_post(log)
+
+
+def api(method: str, path: str, params: dict) -> dict:
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    req = urllib.request.Request(url if method == "POST" else f"{url}?{data.decode()}",
+                                 data=data if method == "POST" else None, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        # トークンがエラー文に入ることはないが、念のため伏せる
+        tok = params.get("access_token", "")
+        raise RuntimeError(f"Threads API {e.code}: {body.replace(tok, '***') if tok else body}") from None
+
+
+def publish(post: dict, token: str) -> str:
+    uid = api("GET", "me", {"fields": "id", "access_token": token})["id"]
+    params = {"media_type": "TEXT", "text": post["text"], "access_token": token}
+    if post.get("link"):
+        params["link_attachment"] = post["link"]
+    cid = api("POST", f"{uid}/threads", params)["id"]
+    time.sleep(30)  # 公式の案内：公開の前に平均30秒待つ
+    return api("POST", f"{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
+
+
+def summary(md: str) -> None:
+    f = os.environ.get("GITHUB_STEP_SUMMARY")
+    if f:
+        with open(f, "a", encoding="utf-8") as fh:
+            fh.write(md + "\n")
+
+
+def main() -> None:
+    dry = "--dry-run" in sys.argv
+    kind = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--kind=")), None)
+    today = dt.datetime.now(JST).date()
+    log = load_log()
+    post = compose(today, log, kind)
+    if len(post["text"]) > LIMIT:
+        raise SystemExit(f"投稿文が{LIMIT}文字を超えています（{len(post['text'])}文字）")
+
+    token = os.environ.get("THREADS_ACCESS_TOKEN", "")
+    print(f"--- {today} の投稿（{post['kind']}・{len(post['text'])}文字） ---\n{post['text']}\nリンク：{post.get('link') or 'なし'}\n")
+    summary(f"### {today} の投稿（{post['kind']}）\n\n```\n{post['text']}\n```\n\nリンク：{post.get('link') or 'なし'}\n")
+
+    if not CONF.get("enabled", True):
+        print("config/threads.json の enabled が false なので、投稿しません。")
+        return
+    if dry or not token:
+        print("下書きだけ表示しました（投稿していません）。" + ("" if token else " THREADS_ACCESS_TOKEN が未登録です。"))
+        summary("下書きのみ（投稿していません）" + ("" if token else "：THREADS_ACCESS_TOKEN が未登録"))
+        return
+    if any(x.get("date") == str(today) and not x.get("dry") for x in log):
+        print("今日はもう投稿済みなので、何もしません。")
+        return
+
+    media_id = publish(post, token)
+    log.append({"date": str(today), "kind": post["kind"], "tip": post.get("tip"), "ids": post.get("ids"),
+                "media_id": media_id, "text": post["text"]})
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    LOG.write_text(json.dumps(log[-400:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"投稿しました（{media_id}）")
+    summary(f"投稿しました（{media_id}）")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,29 @@
+name: Threads の合言葉を更新
+
+# Threads の長期トークンは60日で切れる。切れる前に更新すれば、また60日使える。
+# 毎月1日と15日に更新する（作ってから24時間たっていないトークンは更新できないので、失敗しても次の回でやり直せる）。
+on:
+  schedule:
+    - cron: "23 0 1,15 * *"   # 毎月1日・15日 9:23 JST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 合言葉を更新
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          # 新しい合言葉が前と違うときに、Secrets を書き換えるための鍵（オーナーが用意する。無くても動く）
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: python scripts/threads_refresh.py

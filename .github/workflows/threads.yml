@@ -1,0 +1,49 @@
+name: Threads への投稿
+
+on:
+  schedule:
+    # 1日1回、お昼に投稿（日本時間12:17）。予約実行は混雑で飛ばされることがあるので予備も入れている。
+    # その日にもう投稿していれば、予備の回は何もしない。
+    - cron: "17 3 * * *"    # 12:17 JST
+    - cron: "47 6 * * *"    # 15:47 JST（予備）
+    - cron: "27 10 * * *"   # 19:27 JST（予備）
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "投稿せずに下書きだけ表示する"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 投稿する（合言葉が未登録なら下書きの表示だけ）
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/threads_post.py --dry-run
+          else
+            python scripts/threads_post.py
+          fi
+      - name: 投稿の記録を保存
+        run: |
+          git config user.name "kaidoki-bot"
+          git config user.email "kaidoki-bot@users.noreply.github.com"
+          if [ -f data/threads/log.json ]; then
+            git add data/threads/log.json
+            git diff --cached --quiet || git commit -m "Threadsに投稿 $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase origin main && git push
+          fi
