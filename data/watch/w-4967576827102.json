@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 45560,
+   "shop": "Home-darner",
+   "title": "エアコン 6畳 2026年モデル IHF-2202S-W 快適モード アイリスオーヤマ ルームエアコン スタンダードSシリーズ 省エネ 【法人名必須】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhome-darner%2Fhm-00078.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/home-darner_hm-00078",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 45800,
+     "shop": "資材屋本舗",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizaiya-honpo%2F4260000001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 46310,
+     "shop": "エアコン・家電通販のたまたま Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720ri0009.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -553,5 +553,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/recycle-sakasyo_260950",
    "ship": "extra"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 28800,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "[公式]  洗濯機 縦型 5kg アイリスオーヤマ 全自動洗濯機 コンパクト 予約タイマー 部屋干しモード IAW-T504 一人暮らし 安心延長保証対象",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh579638.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h579638",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29800,
+     "shop": "収納宅配館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukusuku%2F574712.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29800,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F574712.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

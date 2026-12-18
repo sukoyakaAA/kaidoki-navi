@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 33180,
+   "shop": "照明とエアコン イエプロYahoo!店",
+   "title": "空気清浄機 加湿 ダイキン MCK505A-W 2025年モデル 加湿空気清浄機 小型 加湿器 空気清浄 加湿ストリーマ パワフル加湿 花粉 静音 除菌 リビング 寝室",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F7269247.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_7269247",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 33180,
+     "shop": "快適インテリアYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finskagu-y%2F7269247.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 36170,
+     "shop": "ニッチ・エクスプレス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn0-mck505a.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

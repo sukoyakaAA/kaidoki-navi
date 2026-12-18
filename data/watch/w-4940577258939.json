@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 11800,
+   "shop": "DaiouStore-Pro",
+   "title": "TKS05301J 在庫限り TOTO 台付シングル混合水栓 2026年製 管64389",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaioustore-pro%2Ftks05301j-26.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daioustore-pro_tks05301j-26",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11880,
+     "shop": "キューブファクトリー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Ftoto0324.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12258,
+     "shop": "aqua plus アクアプラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-plus%2Ftks05301j.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 102429,
+   "shop": "電子問屋",
+   "title": "【即日発送】【新品】TOSHIBA 東芝 オーブンレンジ 石窯ドーム ER-D7000C K ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4904530145216.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_4904530145216",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 102440,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1312915.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 102500,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F68233.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

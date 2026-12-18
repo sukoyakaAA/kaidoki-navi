@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 2381,
+   "shop": "ドクターマート介護用品",
+   "title": "【※法人・施設限定・送料別途】簡単組立ステンレス室内物干し / H-78SHN 573580(cm-426030)[台]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrmart-1%2Fcm-426030.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/drmart-1_cm-426030",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2480,
+     "shop": "DAISHIN工具箱",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaishinshop%2F155-434461.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2679,
+     "shop": "ワンズマートYahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonesmart%2F4967576434461.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

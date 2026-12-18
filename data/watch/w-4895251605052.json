@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 109800,
+   "shop": "EcoFlow公式 Yahoo!ショッピング店",
+   "title": "【12/21 2時まで 即納】新発売 DELTA 3 Max ホワイト 2048Wh ポータブル電源 大容量 2200W高出力 防災  EcoFlow エコフロー 日本限定カラー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoflow%2Fdelta2max.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecoflow_delta2max",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 184800,
+     "shop": "MITENE Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fefdelta2max-jp.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 184800,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fefdelta2max-jp.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

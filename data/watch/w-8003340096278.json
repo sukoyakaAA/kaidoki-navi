@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 1050,
+   "shop": "亀のすけ",
+   "title": "ギフト袋入り！ リンツ リンドール ゴールド 3種類アソート 1袋（3個入り）×3袋【賞味期限2027年7月31日】[並行輸入品] 　 メール便 送料無料　ギフト リンツ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkamenosuke%2Flindorgold-03.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kamenosuke_lindorgold-03",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1050,
+     "shop": "kamejiro",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkamejiro%2Flindorgold-03.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1290,
+     "shop": "ネイチャーの丘Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaturehill-hill1%2Fh-2059-new.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

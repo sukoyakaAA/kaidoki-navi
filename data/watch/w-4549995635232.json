@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 19800,
+   "shop": "セレクト高木瀬",
+   "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3064(左耳用)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fserekuto-takagise%2Fa3064.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/serekuto-takagise_a3064",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 33600,
+     "shop": "CocoStore",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocostore1%2Fmfhp4ja-out-5232.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 34760,
+     "shop": "測定の森Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4549995635232.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

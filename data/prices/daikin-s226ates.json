@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 64878,
+   "shop": "アキバ流通",
+   "title": "ダイキン S226ATES-W 6畳 Eシリーズ R226ATES エアコン 冷房 暖房 除湿 クーラー コンパクト 2.2kW 除菌 内部乾燥 空気清浄 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakiba-ryutsu%2F235531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akiba-ryutsu_235531",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 65230,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F272736.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 65230,
+     "shop": "ディーショップワン Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone-y%2F4573535508076.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

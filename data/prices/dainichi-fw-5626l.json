@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 24977,
+   "shop": "サンバイカル ヤフー店",
+   "title": "ダイニチ 石油ファンヒーター　FW-5626L W ムーンホワイト 木造 12畳／コンクリート 20畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4951272036913.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal_4951272036913",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24978,
+     "shop": "タウンモールNEO",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-fw-5626l-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 25647,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4951272036913.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

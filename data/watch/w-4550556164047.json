@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 44500,
+   "shop": "小池だより 家電店",
+   "title": "CV-T190-W ホワイト SHARP 衣類乾燥除湿機",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoike-dayori-kaden%2Fcv-t190-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koike-dayori-kaden_cv-t190-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 45800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208621.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 45800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000208621.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

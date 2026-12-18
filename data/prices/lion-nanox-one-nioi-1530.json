@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 1347,
+   "shop": "オオサキ ヤフー店",
+   "title": "ライオン NANOX one ニオイ専用 詰替Uジャンボ 1530g",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foosaki%2F4903301350712.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/oosaki_4903301350712",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1348,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4903301350712.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1380,
+     "shop": "街の雑貨屋さん Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4903301350712.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 11959,
+   "shop": "デンキチWeb Yahoo!店",
+   "title": "アラジン Aladdin 遠赤グラファイトヒーター 1000W 自動首振り グリーン AEH-G1000B-G",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkichiweb%2F4962365031968.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/denkichiweb_4962365031968",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11959,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4962365031968-22-61583.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11990,
+     "shop": "生活空間",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseikatsukukan%2Fh856.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

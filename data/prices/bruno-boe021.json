@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 9480,
+   "shop": "Charlotte〜シャルロッテ〜",
+   "title": "BRUNO コンパクトホットプレート レッド BOE021-RD",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhikawamachibook%2F3388-004233.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hikawamachibook_3388-004233",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10220,
+     "shop": "エクセラープラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100001656.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 10498,
+     "shop": "フィール・ウェル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffeel-well%2F10000628.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

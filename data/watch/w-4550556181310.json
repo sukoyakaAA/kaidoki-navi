@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 29480,
+   "shop": "ココデカウ",
+   "title": "シャープ 空気清浄機 18畳まで プラズマクラスター7000搭載 FU-U40-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy606mb.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_y606mb",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 30264,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001101993.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 30976,
+     "shop": "家電ランド ポパイネット Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000055321.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

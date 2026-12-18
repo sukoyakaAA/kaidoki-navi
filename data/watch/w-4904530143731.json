@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-19",
+  "yahoo": {
+   "price": 49080,
+   "shop": "GBFT Premium",
+   "title": "TOSHIBA 東芝 RAS-2216TL-W エアコン 6畳用 2026年モデル 冷暖房 100V 省エネ 除湿 内部乾燥対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fra-s221-6tlw.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft_ra-s221-6tlw",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 49080,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fra-s221-6tlw.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 49080,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000979576.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
