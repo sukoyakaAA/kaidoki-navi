@@ -2,25 +2,25 @@
  {
   "date": "2026-12-18",
   "yahoo": {
-   "price": 3032,
-   "shop": "秋葉原　アウトレットプラザ",
-   "title": "【新品/取寄品/代引不可】チェスト BC-LD",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40000903905.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40000903905",
+   "price": 2323,
+   "shop": "カイノス Yahoo!ショッピング店",
+   "title": "IRIS チェスト 390×500×297 BC-LD BCLD",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmikwa-kiko%2F8368899.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mikwa-kiko_8368899",
    "free_shipping": false,
-   "ship": "extra",
+   "ship": "conditional",
    "alts": [
     {
-     "price": 3058,
-     "shop": "ホームセンターグッデイ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhcgooday%2F6123130.html",
+     "price": 2450,
+     "shop": "プロキュアエース",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F836-8899.html",
      "free_shipping": false,
      "ship": "extra"
     },
     {
-     "price": 3136,
-     "shop": "プラスワンツールズ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplus1tools%2Fake-00039629.html",
+     "price": 2508,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4967576203548-25-45642.html",
      "free_shipping": false,
      "ship": "extra"
     }
