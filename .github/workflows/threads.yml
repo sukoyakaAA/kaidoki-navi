@@ -9,10 +9,11 @@ on:
     - cron: "27 10 * * *"   # 19:27 JST（予備）
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "投稿せずに下書きだけ表示する"
-        type: boolean
-        default: true
+      mode:
+        description: "draft=下書きだけ表示 / check=合言葉が使えるか確かめる / post=今すぐ投稿"
+        type: choice
+        options: [draft, check, post]
+        default: draft
 
 permissions:
   contents: write
@@ -33,8 +34,10 @@ jobs:
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "draft" ]; then
             python scripts/threads_post.py --dry-run
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "check" ]; then
+            python scripts/threads_post.py --check
           else
             python scripts/threads_post.py
           fi

@@ -2,6 +2,7 @@
 
   python scripts/threads_post.py            投稿する（THREADS_ACCESS_TOKEN が無いときは下書きを表示するだけ）
   python scripts/threads_post.py --dry-run  投稿せず、今日の投稿文を表示するだけ
+  python scripts/threads_post.py --check    投稿せず、合言葉が使えるかだけ確かめる
   python scripts/threads_post.py --kind deals|tip  種類を指定して下書きを作る（確認用）
 
 投稿の種類（config/threads.json の schedule で曜日ごとに決める）
@@ -129,7 +130,20 @@ def summary(md: str) -> None:
             fh.write(md + "\n")
 
 
+def check(token: str) -> None:
+    """投稿せずに、合言葉が使えるか（どのアカウントにつながるか）だけを確かめる。"""
+    if not token:
+        raise SystemExit("THREADS_ACCESS_TOKEN が未登録です。")
+    me = api("GET", "me", {"fields": "id,username", "access_token": token})
+    msg = f"合言葉は使えます。つながっているアカウント：@{me.get('username', '?')}（投稿はしていません）"
+    print(msg)
+    summary(msg)
+
+
 def main() -> None:
+    if "--check" in sys.argv:
+        check(os.environ.get("THREADS_ACCESS_TOKEN", ""))
+        return
     dry = "--dry-run" in sys.argv
     kind = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--kind=")), None)
     today = dt.datetime.now(JST).date()
