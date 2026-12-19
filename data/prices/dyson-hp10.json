@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 39900,
+   "shop": "Dyson公式Yahoo!ショッピング店",
+   "title": "空気清浄機 ファンヒーター ダイソン Dyson Purifier Hot+Cool Gen1 HP10BN 空気清浄ファンヒーター ヒーター 扇風機 ブラック/ニッケル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F586364-01.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dyson_586364-01",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 42500,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000984664.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 42865,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001099119.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

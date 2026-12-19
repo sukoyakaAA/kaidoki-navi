@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 498,
+   "shop": "SCB",
+   "title": "クレハ NEWクレラップ お徳用レギュラー 30cmX50m",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fscbmitsuokun1972%2F4901422153502.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/scbmitsuokun1972_4901422153502",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 498,
+     "shop": "サンドラッグe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901422153502.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 568,
+     "shop": "ヤマダデンキ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F8618115017.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

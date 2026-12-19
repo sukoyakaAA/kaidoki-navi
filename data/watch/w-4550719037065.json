@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 64350,
+   "shop": "アキバ流通",
+   "title": "パナソニック エオリア CS-256DFL-W クリスタルホワイト 8畳 冷房 暖房 クーラー フィルター自動お掃除機能 除湿",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakiba-ryutsu%2F239764.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akiba-ryutsu_239764",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 64350,
+     "shop": "住宅設備機器の小松屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40711.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64350,
+     "shop": "コンパルト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40711.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 10730,
+   "shop": "ペットファミリー アニマルボンズ",
+   "title": "ロイヤルカナン BHN 柴犬 成犬用 8kg (52902137) ※お一人様5個まで [犬 ドッグ ドライフード]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52902137.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52902137",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11100,
+     "shop": "Pet館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9219757.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11500,
+     "shop": "アイランドストアー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Filandstore%2F2174-000337.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

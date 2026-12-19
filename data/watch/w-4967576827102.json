@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 45800,
+   "shop": "資材屋本舗",
+   "title": "アイリスオーヤマ airwill ルームエアコン2.2kW IHF-2202S-W ホワイト 1台 国内メーカー品 冷房 暖房 冷暖房",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizaiya-honpo%2F4260000001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/shizaiya-honpo_4260000001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 46790,
+     "shop": "エアコン・家電通販のたまたま Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamatama2019%2F0720ri0009.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 47600,
+     "shop": "イーマックスジャパン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-maxjapan%2Fihf-2202s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

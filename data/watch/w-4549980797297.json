@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 27980,
+   "shop": "Joshin web",
+   "title": "テクニクス ノイズキャンセリング機能搭載 完全ワイヤレスBluetoothイヤホン(シルバー) Technics EAH-AZ100-S 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980797297-35-43896.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4549980797297-35-43896",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28090,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000898509.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28769,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

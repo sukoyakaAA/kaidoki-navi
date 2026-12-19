@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 22212,
+   "shop": "らいぶshop",
+   "title": "新品 象印 餅つき機 力もち BS-ED10",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4974305210609.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/light-hikari_4974305210609",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22213,
+     "shop": "GIGA ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F46541.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22221,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fbs-ed10-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

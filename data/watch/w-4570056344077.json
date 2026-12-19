@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 16016,
+   "shop": "NIPLUX Yahoo!店",
+   "title": "【1年保証付き】超速スチーム×静音×省エネ スチーム式加湿器 URURA+ 大容量  卓上 おしゃれ お手入れ簡単 静音 清潔 寝室 リビング 光LED 暖房器具 コンパクト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnissoplus%2Fnl-ur26w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nissoplus_nl-ur26w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22880,
+     "shop": "flaner",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fflaner-y%2Ff10024813.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22880,
+     "shop": "NIPLUX 公式ストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniplux%2Fnl-ur26w-nb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 14570,
+   "shop": "ダイユーエイト収納ナビ.com",
+   "title": "【在庫有・即納】象印 ZOJIRUSHI 加湿器 EE-RV35-WA スチーム式 ホワイト 加湿能力 350mL/h 木造和室/6畳 プレハブ洋室/10畳",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsyuunounavi%2F4974305232557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/syuunounavi_4974305232557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14570,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4974305232557.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14570,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4974305232557.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

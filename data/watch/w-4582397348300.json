@@ -376,5 +376,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 17600,
+   "shop": "テレビショップ フュージョン",
+   "title": "新モデル 掃除機 コードレス 自動ゴミ回収ステーション 自動ゴミ収集ドック 置くだけ充電 Orage RR35",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvfusion%2Fcleaner-cordless-rr35.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tvfusion_cleaner-cordless-rr35",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19900,
+     "shop": "ナノビッグ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanobig%2Fcleaner-cordless-rr35.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

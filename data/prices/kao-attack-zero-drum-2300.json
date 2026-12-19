@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 2860,
+   "shop": "ECkawaストア",
+   "title": "アタックZERO 洗濯洗剤 ドラム式 詰め替え用 2.3kg 2300g つめかえ アタックゼロ 大容量 ドラム式",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Fattackzerodrum2100g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eckawa_attackzerodrum2100g",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2950,
+     "shop": "SHOPYPP2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopypp22%2F20260807-1681-1.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2971,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fhr49611%2F",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

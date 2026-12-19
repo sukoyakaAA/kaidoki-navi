@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 52317,
+   "shop": "秋葉原　アウトレットプラザ",
+   "title": "EPSON エプソン EB-E12 ビジネスプロジェクター/スタンダードモデル/ベーシックシリーズ/3600lm/XGA",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001122493.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/outletplaza_40001122493",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 54800,
+     "shop": "PCあきんど",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Feb-e12.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 55030,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000912170.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

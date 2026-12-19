@@ -492,5 +492,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/kyotoserikawa-kaden_sgb10-009",
    "ship": "extra"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 53846,
+   "shop": "GIGA ヤフー店",
+   "title": "Panasonic（パナソニック） NH-D503-W 電気衣類乾燥機 （乾燥5.0kg） ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F52060.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/giga-web2_52060",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 53847,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fnh-d503-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 53847,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fnh-d503-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 39800,
+   "shop": "京都 芹川",
+   "title": "分解洗浄済み 中古 衣類乾燥機 パナソニック 5.0kg 設置・取付（ホース類接続）込み 2023年式 現品限り NH-D503-W SGB10-009　",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyotoserikawa-kaden%2Fsgb10-009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kyotoserikawa-kaden_sgb10-009",
+   "ship": "extra"
+  }
  }
 ]

@@ -380,5 +380,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0bxnfdrfg-a31w7p0qpf9sn2-3-20261201",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 25000,
+   "shop": "リコメン堂インテリア館",
+   "title": "衣類乾燥除湿機 アイリスオーヤマ サーキュレーター 5.8L アイボリー IJDC-P60-C サーキュレーター付き衣類乾燥除湿機 タイマー付き デシカント式",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdin%2Fi5-4967576648882.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rcmdin_i5-4967576648882",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 27280,
+     "shop": "ヤマキシヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4967576648882.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 27280,
+     "shop": "リコメン堂ホームライフ館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frcmdhl%2Fi5-4967576648882.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 25390,
+   "shop": "MahanA Elua",
+   "title": "アイリスオーヤマ 除湿機 衣類乾燥 デシカント式 15畳 サーキュレーター付き 除湿器 除湿量 5.8L タイマー付き スピード乾燥 静音設計 大容量",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-mahanaelua%2Fb0bxnfdrfg-a31w7p0qpf9sn2-3-20261201.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0bxnfdrfg-a31w7p0qpf9sn2-3-20261201",
+   "ship": "free"
+  }
  }
 ]

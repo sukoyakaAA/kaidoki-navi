@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-20",
+  "yahoo": {
+   "price": 54350,
+   "shop": "ディーショップワン Yahoo!店",
+   "title": "パナソニック エアコン 6畳 エオリア ルームエアコン 主に6畳用 Fシリーズ CS-226DFL クリスタルホワイト Panasonic",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone-y%2F4550719036938.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dshopone-y_4550719036938",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 54350,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fpana251219-001-000022-i.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 54450,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F274555.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
