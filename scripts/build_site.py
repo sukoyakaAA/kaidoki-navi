@@ -435,6 +435,37 @@ NAV_JS = '''<script>
 '''
 
 
+def trend_chart(days: list[dict], note: str = "") -> str:
+    """「いま注目」のカードに付ける小さな値段の線グラフ。"""
+    sp = sparkline(days)
+    if not sp:
+        return ""
+    n = len(days[-60:])
+    lo = min(d["price"] for d in days[-60:])
+    cap = f"直近{n}日の値段の動き（最安 {yen(lo)}）" + (f"<br>{e(note)}" if note else "")
+    return f'<div class="tr-chart">{sp}<p>{cap}</p></div>'
+
+
+_WATCH: dict | None = None
+
+
+def watch_days(jan: str) -> list[dict]:
+    """控えリスト（config/watchlist.json と data/watch/）から、JANで値段の記録を探す。"""
+    global _WATCH
+    if _WATCH is None:
+        f = ROOT / "config/watchlist.json"
+        _WATCH = {w.get("jan"): w["id"] for w in json.loads(f.read_text(encoding="utf-8"))} if f.exists() else {}
+    wid = _WATCH.get(jan)
+    if not jan or not wid:
+        return []
+    f = ROOT / "data/watch" / f"{wid}.json"
+    try:
+        a = analyze(json.loads(f.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        return []
+    return a["days"] if a else []
+
+
 def trend_card(it: dict, tracked: dict, depth: int) -> str:
     """「いま注目」の商品カード。値段を記録中の商品なら、判定と商品ページへのリンクも出す。"""
     pa = tracked.get(it.get("product_id", ""))
@@ -444,9 +475,12 @@ def trend_card(it: dict, tracked: dict, depth: int) -> str:
     rank = f'<span class="cat">{e(it.get("rank_note", ""))}</span>' if it.get("rank_note") else ""
     if pa:
         p, a = pa
-        extra = (f'<p class="tr-v">{badge(a["verdict"])}<a href="{url(f"item/{p["id"]}.html", depth)}">値段の動きを見る ›</a></p>')
+        extra = (f'<p class="tr-v">{badge(a["verdict"])}<a href="{url(f"item/{p["id"]}.html", depth)}">値段の動きを見る ›</a></p>'
+                 + trend_chart(a["days"]))
     else:
-        extra = ""
+        # サイトには載せていないが、控えリストで値段を記録している商品は、記録の線だけ出す（判定はまだ出さない）
+        w = watch_days(it.get("jan", ""))
+        extra = trend_chart(w, note="値段の記録を始めたばかりなので、判定はまだ出していません") if len(w) >= 7 else ""
     price = f'<p class="price"><small>参考</small>{yen(it["price"])}</p>' if it.get("price") else ""
     return f'''<article class="card tcard">
   {img}

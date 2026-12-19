@@ -297,6 +297,9 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .tcard .btn-s { margin-top: auto; min-height: 48px; font-size: .95rem; padding: 10px 16px; }
 .tr-v { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 10px; font-size: .9rem; font-weight: 700; }
 .tr-v a { text-decoration: none; }
+.tr-chart { margin: 0 0 10px; }
+.tr-chart .spark { margin-top: 0; height: 44px; }
+.tr-chart p { margin: 2px 0 0; font-size: .82rem; line-height: 1.5; color: var(--sub); }
 .sec-lead { margin: -8px 0 16px; }
 .sec .ic, h2.sec .ic { color: var(--accent); }
 @media (max-width: 640px) {

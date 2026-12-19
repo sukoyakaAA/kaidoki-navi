@@ -77,7 +77,12 @@ def deals_post(today: dt.date) -> dict | None:
     more = f"\nほか{len(items) - len(pick)}商品" if len(items) > len(pick) else ""
     tail = "\n\n今日の最安値と値段の動きはサイトで確かめてください。\n" + CONF.get("pr_tag", "#PR")
     text = head + "\n".join(lines) + more + tail
-    link = site_url(f"item/{pick[0][0]['id']}.html") if len(pick) == 1 else site_url("")
+    # グラフが見られるページへ：1商品なら商品ページ、複数なら いちばん多いカテゴリのページ（家電・日用品など）
+    if len(pick) == 1:
+        link = site_url(f"item/{pick[0][0]['id']}.html")
+    else:
+        cats = [p["category"] for p, _ in pick]
+        link = site_url(f"category/{max(set(cats), key=cats.count)}.html")
     return {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick]}
 
 
