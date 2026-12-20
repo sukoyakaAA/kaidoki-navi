@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 1153,
+   "shop": "爽快ドラッグ",
+   "title": "レノアハピネス 柔軟剤 5つ星HOTEL推奨 ホワイトティーの香り 詰め替え 超特大 ( 1350ml )/ レノアハピネス",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176394798.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4987176394798",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1162,
+     "shop": "ヤマキシヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4987176394798.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1217,
+     "shop": "JetPrice",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb422lp.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

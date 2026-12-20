@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 2662,
+   "shop": "中村産業株式会社 ヤフー店",
+   "title": "マルカ　湯たんぽA（エース）　2.5L　袋付　AF-25　1パック　〜直火対応　IH電磁調理器対応〜",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-mark%2F4964398022524.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/n-mark_4964398022524",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2785,
+     "shop": "RING RING",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj28%2F8475675.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2849,
+     "shop": "リビングプラザたく屋 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10041902.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

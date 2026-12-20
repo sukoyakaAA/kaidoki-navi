@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 28609,
+   "shop": "ECJOY!",
+   "title": "TOSHIBA 東芝 東芝 ER-Y60(W) オーブンレンジ 石窯オーブン 23L グランホワイト ERY60(W)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F20299951.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecj_20299951",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28609,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F20299951.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28800,
+     "shop": "くらしEX 厳選米と生活家電のお店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040127097.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

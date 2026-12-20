@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 6779,
+   "shop": "イーライン",
+   "title": "SANKA サンカ SSC-5000 サイクロンスティック型クリーナー ホワイト ハイパワー吸引 6mコード SSC5000 「送料無料」",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesco-lightec%2Fssc5000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/esco-lightec_ssc5000",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7700,
+     "shop": "イートレンドヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1298190.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7700,
+     "shop": "セレクトショップAQUA・アクア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-inc%2F376000091.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

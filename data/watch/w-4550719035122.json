@@ -278,5 +278,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 53288,
+   "shop": "ライフマーケットPLUS Yahoo!店",
+   "title": "パナソニック Panasonic 冷蔵庫 NR-B18C3-K 右開き 180L マットブラック 北海道・沖縄・離島配送不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fnr-b18c3-k.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/life-ma_nr-b18c3-k",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 53288,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fnr-b18c3-k.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 53288,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fnr-b18c3-k.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

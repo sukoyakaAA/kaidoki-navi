@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 4723,
+   "shop": "ろくしょう堂",
+   "title": "「ジャスティン ロック ホワイト」 KO5901JP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frokusyoudo%2F2022yr12mt18daywq069ic0dc6z38np.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rokusyoudo_2022yr12mt18daywq069ic0dc6z38np",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4723,
+     "shop": "ぺこストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic0dc6z38np.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4723,
+     "shop": "あまいろ堂",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famairodou%2F2022yr12mt18daywq069ic0dc6z38np.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

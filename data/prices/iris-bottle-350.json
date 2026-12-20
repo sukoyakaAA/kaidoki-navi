@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 1397,
+   "shop": "JetPrice",
+   "title": "【お取り寄せ】アイリスオーヤマ ステンレスケータイボトル スクリュー 350mLグレー SKB-S350",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb060fy.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_b060fy",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1408,
+     "shop": "カネマサかなものe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanemasa-k%2Firis-skb-s350-gr.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1560,
+     "shop": "ダイユーエイト.com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4967576697606.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

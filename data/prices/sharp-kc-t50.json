@@ -657,5 +657,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 21100,
+   "shop": "ホームショッピング",
+   "title": "シャープ 加湿空気清浄機 KC-T50-W ホワイト 〜13畳 最大加湿量 500ml/h SHARP 加湿器 空気清浄機 KCT50W（ラッピング不可/熨斗対応不可）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0051.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/homeshop_0899-sha-0051",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 21100,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23800,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fkc-t50-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

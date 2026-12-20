@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 28800,
+   "shop": "卸直売スリー1ヤフー店",
+   "title": "シャープ 空気清浄機 Purefit FU-U40-W プラズマクラスター7000搭載",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fthree-1%2Ffu-u40-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/three-1_fu-u40-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 29480,
+     "shop": "ココデカウ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy606mb.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 30264,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001101993.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

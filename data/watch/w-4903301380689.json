@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 4070,
+   "shop": "ぱーそなるたのめーる",
+   "title": "ライオン　トップ　クリアリキッド抗菌　業務用　１０ｋｇ　１箱",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5625923.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_5625923",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5195,
+     "shop": "ナノズ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanos%2F4903301380689.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5329,
+     "shop": "コンプモト ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcompmoto-y%2F4903301380689.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -483,5 +483,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 15800,
+   "shop": "BROTHER’S Inc.",
+   "title": "Audio Technica オーディオテクニカ ATH-CKS50TW2 BK (E) ワイヤレスイヤホン ノイズキャンセリング",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbrothersinc%2Fath-cks50tw2-bk.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/brothersinc_ath-cks50tw2-bk",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15980,
+     "shop": "ベスト電器Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15980,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F4418525018.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 17180,
+   "shop": "メガストア Yahoo!店",
+   "title": "冷凍庫 冷蔵庫 コンパクト 小型 一人暮らし 幅43cm 100L以下 寝室にも リビングにも 子供部屋にも 2ドア 冷凍冷蔵庫 86L KnotiaVita",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm7355990.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m7355990",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17800,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7355990f.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19800,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2Fm7355990.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

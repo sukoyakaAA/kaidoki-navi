@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 18980,
+   "shop": "ウインクデジタル ヤフー店",
+   "title": "SHARP　電気ヒーター　HX-TK12-W [プレミアムホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F278350.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wink-digital_278350",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18980,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000491122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18980,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000491122.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
