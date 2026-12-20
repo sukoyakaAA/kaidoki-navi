@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 1980,
+   "shop": "murauchi.co.jp",
+   "title": "IRIS OHYAMA アイリスオーヤマ コンパクトサーキュレーター マカロン型 固定タイプ 8畳 WOOZOO ウーズー PCF-MKM15N W ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4967576470230.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi_4967576470230",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1980,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576470230.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2270,
+     "shop": "JetPrice",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fbg7509.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

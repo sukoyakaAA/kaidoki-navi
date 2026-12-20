@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 517,
+   "shop": "ヤマキシヤフー店",
+   "title": "花王 強力カビハイター 特大　付替 1000ml 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4901301224309.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamakishi_4901301224309",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 518,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4901301224309-73-30002027.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 525,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4901301224309.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

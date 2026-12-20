@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-21",
+  "yahoo": {
+   "price": 256,
+   "shop": "街の雑貨屋さん Yahoo!店",
+   "title": "ウタマロ クリーナー 詰替（350ｍｌ）/ 東邦　掃除R",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4904766130246.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/matinozakka_4904766130246",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 265,
+     "shop": "みんなのお薬バリュープライス(みんなのお薬)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758914588-1-e.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 268,
+     "shop": "雑貨屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzaccaya%2F4904766130246.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

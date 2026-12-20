@@ -487,18 +487,18 @@
    "ship": "extra",
    "alts": [
     {
-     "price": 702,
-     "shop": "クスリのアオキ ヤフー店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F60000000005123.html",
+     "price": 981,
+     "shop": "食品のネットスーパー・さんきん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkani%2Fdhj00166.html",
      "free_shipping": false,
-     "ship": "conditional"
+     "ship": "extra"
     },
     {
-     "price": 702,
-     "shop": "クスリのアオキ2号店ヤフー店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000005123.html",
+     "price": 1010,
+     "shop": "味園サポート ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb21-68.html",
      "free_shipping": false,
-     "ship": "conditional"
+     "ship": "extra"
     }
    ]
   }

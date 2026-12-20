@@ -760,11 +760,11 @@
      "ship": "free"
     },
     {
-     "price": 8840,
-     "shop": "ヤマキシヤフー店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4904710418932.html",
-     "free_shipping": false,
-     "ship": "extra"
+     "price": 8999,
+     "shop": "Earth Wing",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiscount-spirits2%2F000000132071.html",
+     "free_shipping": true,
+     "ship": "free"
     }
    ]
   },

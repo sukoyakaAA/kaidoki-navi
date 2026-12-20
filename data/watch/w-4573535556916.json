@@ -367,17 +367,17 @@
   "date": "2026-12-21",
   "yahoo": {
    "price": 100999,
-   "shop": "サンバイカルプラス ヤフー店",
+   "shop": "サンバイカル ヤフー店",
    "title": "ダイキン MCK907A-T [ブラウン]",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal2%2F4573535556916.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal2_4573535556916",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4573535556916.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal_4573535556916",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
      "price": 100999,
-     "shop": "サンバイカル ヤフー店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4573535556916.html",
+     "shop": "サンバイカルプラス ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal2%2F4573535556916.html",
      "free_shipping": true,
      "ship": "free"
     },
