@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 27280,
+   "shop": "ケーズデンキ Yahoo!ショップ",
+   "title": "SHARP（シャープ） CV-T60-W 衣類乾燥除湿機",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4550556164023.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4550556164023",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 35350,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fcv-t60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35350,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fcv-t60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

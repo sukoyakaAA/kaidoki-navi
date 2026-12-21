@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 2360,
+   "shop": "Cocomo Market",
+   "title": "カークランド　キッチンペーパー　コストコ 2枚重ね 160カット6ロール",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjun-shoten%2F6roll.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jun-shoten_6roll",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2360,
+     "shop": "わんさくんショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwansa-kun-shop%2Fgeneral-paper-004.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2380,
+     "shop": "LA Selectionショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flaselection-shop%2F02-00032-cstc.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

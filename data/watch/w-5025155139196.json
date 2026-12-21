@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 60698,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "Dyson(ダイソン) Dyson V12 Detect Slim Absolute SV46 ABL2 シルバー 掃除機",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F254280000958900.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_254280000958900",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 60800,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313849.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 61209,
+     "shop": "インボイス対応 アサヒデンキヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F79343.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

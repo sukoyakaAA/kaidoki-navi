@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 28800,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "東芝 スチームオーブンレンジ 23L 1段調理 グランホワイト ER-Y60-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040127097.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040127097",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 34870,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fer-y60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35910,
+     "shop": "スーパーぎおん ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgioncard%2Fer-y60-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

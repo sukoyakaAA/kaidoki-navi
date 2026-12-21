@@ -502,5 +502,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 3278,
+   "shop": "BINOTOKI Yahoo!店",
+   "title": "Life on Products 充電式ホットスカーフ LCAWA018 ライフオンプロダクツ 電熱マフラー ネックウォーマー ホットマフラー コードレス 軽量 防寒 メール便無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbinotoki-y%2F100003855-life.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/binotoki-y_100003855-life",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3278,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4944370061871.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3278,
+     "shop": "YO-KO Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyo-ko%2Flcawa018.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 56499,
+   "shop": "サンバイカルプラス ヤフー店",
+   "title": "ダイキン MC757A-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal2%2F4573535565956.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunbaikal2_4573535565956",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 56499,
+     "shop": "サンバイカル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4573535565956.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 56500,
+     "shop": "ニッチ・エクスプレス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn2-mc757a-0-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 2323,
+   "shop": "カイノス Yahoo!ショッピング店",
+   "title": "IRIS チェスト 390×500×297 BC-LD BCLD",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmikwa-kiko%2F8368899.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mikwa-kiko_8368899",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 2450,
+     "shop": "プロキュアエース",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F836-8899.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2508,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4967576203548-25-45642.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 15892,
+   "shop": "Electric UNAGI",
+   "title": "【新品】ソニー ワイヤレスヘッドホン WH-CH730N ブラック ノイズキャンセリング Bluetooth 最大75時間再生 軽量",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Felectricunagi%2F1311-008400.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/electricunagi_1311-008400",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16230,
+     "shop": "アキバ倉庫",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18172,
+     "shop": "秋葉原　アウトレットプラザ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001115525.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

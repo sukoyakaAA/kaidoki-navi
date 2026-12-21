@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 3414,
+   "shop": "あきばおー ヤフーショップ",
+   "title": "【メール便選択可】サンディスク マイクロSDXC 128GB SDSQUAB-128G-GN6MN UHS-I Class10 microsdカード",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F0619659200480.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibaoo_0619659200480",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3549,
+     "shop": "嘉年華Shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjnhshop%2Fsa3310quab-128g.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3549,
+     "shop": "spdshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fspd-shop%2Fsatf128g-quab.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

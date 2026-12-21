@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 18780,
+   "shop": "家電のSAKURA",
+   "title": "HX-TK12-W シャープ プラズマクラスター加湿セラミックファンヒーター プレミアムホワイト 大風量温風 プラズマクラスター7000",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fhx-tk12-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaden-sakura_hx-tk12-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18780,
+     "shop": "日本橋CHACHA!ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-chacha%2Fhx-tk12-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18780,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fhx-tk12-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -119,5 +119,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/kasikoshstore_r2609-089",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 5970,
+   "shop": "くらしの庭",
+   "title": "Anker アンカー Nano Power Bank 5000mAh MagGo Slim ブラック A1665N11 モバイルバッテリー Qi2認証 最大15W マグネット式 ワイヤレス充電 USB-C 最大20W 薄型",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkantouyouryoshop%2F20261113-9993.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kantouyouryoshop_20261113-9993",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7990,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1665.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7990,
+     "shop": "TohokuAce",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftohoku-ace%2Fta0166.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 6310,
+   "shop": "カシコシュヤフーショッピング店",
+   "title": "2個セット Anker Nano Power Bank モバイルバッテリー A1665N11 5000mAh MagGo Qi2 マグネット式ワイヤレス充電 アンカー R2609-089",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkasikoshstore%2Fr2609-089.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kasikoshstore_r2609-089",
+   "ship": "free"
+  }
  }
 ]

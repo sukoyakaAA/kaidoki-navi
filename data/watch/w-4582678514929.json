@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 34979,
+   "shop": "Joshin web",
+   "title": "(標準設置無料 設置Aエリアのみ) アクア 139L 2ドア冷蔵庫(オフホワイト)(右開き) AQUA SIMPLE+ AQR-14A-W 一人暮らし 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4582678514929-21-18844.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4582678514929-21-18844",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 37912,
+     "shop": "インボイス対応 アサヒデンキヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F78775.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 37912,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Faqr-14a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

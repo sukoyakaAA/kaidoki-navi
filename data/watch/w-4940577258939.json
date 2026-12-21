@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 11880,
+   "shop": "キューブファクトリー",
+   "title": "TOTO キッチン用水栓 GGシリーズ TKS05301J ワンホールタイプ エコシングル水栓金具［旧品番：TKGG31E］",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoshinohonpo%2Ftoto0324.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/koshinohonpo_toto0324",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12258,
+     "shop": "aqua plus アクアプラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faqua-plus%2Ftks05301j.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 12258,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Ftoto-20190205-25-b-sale.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

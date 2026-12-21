@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 5280,
+   "shop": "Pet館 Yahoo!店",
+   "title": "ペットシーツ ワイド 600枚 レギュラー 1200枚 薄型 ペットシート トイレシート 犬 猫 シート おしっこシート アイリスオーヤマ DES",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2Fm284259.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_m284259",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5480,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm315364.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5680,
+     "shop": "文具堂 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2Fm315364.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

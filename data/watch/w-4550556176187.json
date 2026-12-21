@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 37760,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "空気清浄機 シャープ KI-US50-W [ホワイト系]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311955.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1311955",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 37760,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fki-us50-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 38500,
+     "shop": "スーパーぎおん ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgioncard%2Fki-us50-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

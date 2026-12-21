@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 6480,
+   "shop": "タイガー魔法瓶Yahoo!ショッピング店",
+   "title": "WEB限定モデル タイガー コーヒーメーカー ADC-N060K ブラック 6杯用 ステンレスサーバー 保温 コンパクト おしゃれ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fadc-n060k.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_adc-n060k",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7128,
+     "shop": "石田百貨",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-online%2F20251116160123-01824.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7128,
+     "shop": "鈴木物産",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenzusutor%2F20251230022613-02116.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 4979,
+   "shop": "らいぶshop2号店",
+   "title": "【New】Amazon Fire TV Stick HD",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F840414695122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/live2_840414695122",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4979,
+     "shop": "らいぶshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F840414695122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4980,
+     "shop": "暮らしのLife",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashi-life%2F0840414695122-1.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

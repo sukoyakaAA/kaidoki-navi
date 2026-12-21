@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 68390,
+   "shop": "ダンドリープロYahoo!店",
+   "title": "HITACHIエアコン　白くまくん　AJシリーズ　10畳用　RAS-AJ2826S(W)　2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdandorie%2F155419000000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dandorie_155419000000",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 68390,
+     "shop": "しあわせ設備Next",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiawasesetubinext%2Fras-aj2826s.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 68390,
+     "shop": "カホーオンラインショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fras-aj2826s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

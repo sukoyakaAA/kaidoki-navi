@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 47409,
+   "shop": "らいぶshop",
+   "title": "Dyson 掃除機 V12 Detect Slim Fluffy SV46 FF2 シルバー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F5025155139349.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/light-hikari_5025155139349",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 47410,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000989502.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 48290,
+     "shop": "東海ドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoukaikaden%2Fp000000989502.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

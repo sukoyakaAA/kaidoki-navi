@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-22",
+  "yahoo": {
+   "price": 649,
+   "shop": "Goodsaniaマック土居店",
+   "title": "エリエール イーナティシュー ソフトパック 150組×10個",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4902011717037.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4902011717037",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 650,
+     "shop": "Bサプライズ(ベイシア電器)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisiadenki%2F4902011717037.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 650,
+     "shop": "B-サプライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fb-surprisep%2F4902011717037.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]
