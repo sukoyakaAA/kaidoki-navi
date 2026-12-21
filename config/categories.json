@@ -38,6 +38,10 @@
       {
         "id": "storage",
         "name": "収納"
+      },
+      {
+        "id": "bedding",
+        "name": "寝具"
       }
     ]
   },
