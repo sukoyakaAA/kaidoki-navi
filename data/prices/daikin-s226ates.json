@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 64980,
+   "shop": "ダイユーエイト収納ナビ.com",
+   "title": "12/25〜発送予定　ダイキン エアコン 6畳 S226ATES-W Eシリーズ 2026年モデル ルームエアコン 冷暖房 単相100V ホワイト (F226ATES-W+R226AES)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsyuunounavi%2F4573535508076.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/syuunounavi_4573535508076",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 64980,
+     "shop": "ダイユーエイト.com",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4573535508076.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64980,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4573535508076.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

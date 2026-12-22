@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 383,
+   "shop": "Goodsaniaマック土居店",
+   "title": "スクラビングバブル 流せるトイレブラシ フローラルソープ 付け替え 12個",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodsania%2F4901609015449.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/goodsania_4901609015449",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 384,
+     "shop": "くすりのレデイ撫川Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladynatsukawa%2F4901609015449.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 384,
+     "shop": "くすりのレデイハートショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901609015449.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

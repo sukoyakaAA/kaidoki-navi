@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 119600,
+   "shop": "GBFT Premium",
+   "title": "ダイキン DAIKIN ルームエアコン CXシリーズ S366ATCS-W コンパクト設計 12畳用 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fs3-66at-csww.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gbft_s3-66at-csww",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 119600,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fs3-66at-csww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 119600,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fs366atcs-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

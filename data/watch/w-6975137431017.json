@@ -40,5 +40,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 31800,
+   "shop": "EENOUR公式 Yahoo!店",
+   "title": "ストアP+8% EENOUR 冷温庫 車載冷蔵庫 ポータブル冷蔵庫 10L 18L -20℃~60℃ バッテリー内蔵可能 温冷庫 加熱 急速冷却 防災グッズ イーノウ D10PRO D18PRO",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-techpowershop%2F1810815001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-techpowershop_1810815001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 33800,
+     "shop": "WhiteBank Japanショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwhitebankjapan-store%2F1810815001.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

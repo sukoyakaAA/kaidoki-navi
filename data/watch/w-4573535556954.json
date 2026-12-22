@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 46110,
+   "shop": "HJN ヤフー店",
+   "title": "ダイキン工業 MC557A-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F22341465.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj25_22341465",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 46110,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F22341465.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 46340,
+     "shop": "ハウズ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhows-yho%2F4573535556954.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

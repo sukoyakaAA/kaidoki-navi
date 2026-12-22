@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 34800,
+   "shop": "株式会社尾崎商店",
+   "title": "RE-SS26B-W シャープ SHARP 電子レンジ オーブンレンジ 過熱水蒸気 ホワイト RE-SS26B",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fozaki%2Fre-ss26b-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ozaki_re-ss26b-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 36800,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019201238.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 40404,
+     "shop": "リユース店five swings",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freuse-5%2Faob174281258795150.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

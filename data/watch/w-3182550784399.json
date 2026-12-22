@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 2970,
+   "shop": "ナチュラルスタイル for Pets",
+   "title": "正規品　ロイヤルカナン　猫ドライ　インドア 7+　1.5kg　室内で生活する中高齢猫用(7〜12歳)　+7　ドライフード　キャットフード　ロイカナ　FHN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550784399.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tokoton-dogfood_3182550784399",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2990,
+     "shop": "ペットファミリー アニマルボンズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905131.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3009,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F177574.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

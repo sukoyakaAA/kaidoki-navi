@@ -614,5 +614,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 3980,
+   "shop": "照明とエアコン イエプロYahoo!店",
+   "title": "パネルヒーター 足元 デスク下 3面 折りたたみ コンパクト 足元ヒーター デスクヒーター 暖房器具 省エネ 暖房 足元こたつ TPH-002S TOKAIZ *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2Fp7299445.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_p7299445",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3980,
+     "shop": "ウエノ電器 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2Fp7299445.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3999,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7299445f.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

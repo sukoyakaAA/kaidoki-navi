@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 37759,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "SHARP(シャープ) KI-US50-W ホワイト系 空気清浄機",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F253950008758000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_253950008758000",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 37760,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311955.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37760,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fki-us50-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

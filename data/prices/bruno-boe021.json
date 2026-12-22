@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 10220,
+   "shop": "エクセラープラス",
+   "title": "IDEA コンパクトホットプレート BRUNO(ブルーノ) BOE021-RD レッド",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100001656.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/excellar-plus_1100001656",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 10498,
+     "shop": "フィール・ウェル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffeel-well%2F10000628.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 11020,
+     "shop": "エクセラー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar%2F1100001656.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 698,
+   "shop": "カブセンターYahoo!店",
+   "title": "サントリー 天然水 2L×6本入箱 ナチュラルミネラルウォーター",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flalasite%2F4901777062702-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lalasite_4901777062702-1",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 981,
+     "shop": "食品のネットスーパー・さんきん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkani%2Fdhj00166.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1010,
+     "shop": "味園サポート ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb21-68.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

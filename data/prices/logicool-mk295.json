@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 3900,
+   "shop": "デジ倉",
+   "title": "ロジクール サイレントワイヤレスコンボ MK295 グラファイト MK295GP (納期目安2-3週間)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdejikura%2F4943765054351.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dejikura_4943765054351",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 4060,
+     "shop": "ロジクール公式ストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flogicool%2F4943765054351.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4180,
+     "shop": "LOHACO by アスクル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fwkp4258%2F",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

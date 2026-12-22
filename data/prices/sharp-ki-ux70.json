@@ -492,5 +492,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080355093",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 46286,
+   "shop": "カホーオンラインショップ",
+   "title": "シャープ 加湿空気清浄機 プラズマクラスターNEXT搭載 KI-UX70-W ホワイト系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fki-ux70-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kahoo_ki-ux70-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 46390,
+     "shop": "ア-チホ-ルセ-ル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311846.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 46400,
+     "shop": "デンキヤ2 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkiya2%2Ffuux70w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 41228,
+   "shop": "ソフマップ中古専門ヤフー店",
+   "title": "〔中古〕SHARP(シャープ) 〔展示品〕 プラズマクラスター加湿空気清浄機 ホワイト系 KI-UX70-W ［適用畳数：31畳 ／最大適用畳数(加湿)：21畳］〔305-ud〕",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fu-sofmap%2F2133080355093.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080355093",
+   "ship": "free"
+  }
  }
 ]

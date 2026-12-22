@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 2970,
+   "shop": "LOHACO by アスクル(直送品グループ1)",
+   "title": "アイリスオーヤマ ふんわり掛けふとん 厚手 FWIK-S 1台（直送品）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco3%2Fitem%2Fja78312%2F",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco3_ja78312",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3280,
+     "shop": "DAISHIN工具箱",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaishinshop%2F155-598293.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3440,
+     "shop": "Le monde",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flemonde%2Ffwik-s.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

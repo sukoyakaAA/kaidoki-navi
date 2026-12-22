@@ -502,5 +502,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 18380,
+   "shop": "takeweb",
+   "title": "シャープ　プラズマクラスター加湿空気清浄機 KC-40TH7-W【 限定セール 】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4974019243337.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takeden-toshi_4974019243337",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18380,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000819120.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18400,
+     "shop": "株式会社尾崎商店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fozaki%2Fkc-40th7-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

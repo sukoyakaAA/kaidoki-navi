@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "yahoo": {
+   "price": 5800,
+   "shop": "KURO STORE",
+   "title": "Anker Zolo Charger (70W, 4 Ports) 70W USB-C急速充電器 4台同時充電 PSE技術基準適合",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchankuro-store%2F4571651007817.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chankuro-store_4571651007817",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 6280,
+     "shop": "株式会社ECメゾン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecmaison%2Fcompass1777343850.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6490,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121c.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
