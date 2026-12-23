@@ -502,5 +502,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 19380,
+   "shop": "ライフワンダーキタザワ",
+   "title": "象印　EE-DG50-HA　スチーム式加湿器　グレー【本州のみ送料無料（九州・北海道・沖縄・離島除く）】【新品/取寄せ品】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkitazawa%2Fee-dg50-ha.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kitazawa_ee-dg50-ha",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 19390,
+     "shop": "ProShop伊達",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fproshopdate15%2Fzojirushi-ee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 19400,
+     "shop": "サンサン マーケット",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fee-dg50-ha.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

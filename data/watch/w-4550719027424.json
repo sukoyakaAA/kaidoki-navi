@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 43190,
+   "shop": "ディーライズ2号",
+   "title": "★Panasonic / パナソニック F-PX70C-W [ホワイト]【空気清浄機】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000920609.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-rise2_p000000920609",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43792,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Ffpx70cw-4550719027424.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44230,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000920609.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

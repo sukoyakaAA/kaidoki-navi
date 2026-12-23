@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 69870,
+   "shop": "DSショップ",
+   "title": "パナソニック 衣類乾燥除湿機 F-YEX120B-W ハイブリッド ナノイーX 除湿機 12.5L 木造16畳 鉄筋32畳 部屋干し 省エネ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fds-syouten%2F4549980784358.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ds-syouten_4549980784358",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 69935,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F394451013.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 69935,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4549980784358.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

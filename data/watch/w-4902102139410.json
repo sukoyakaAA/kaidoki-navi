@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 2151,
+   "shop": "vittorieヤフー店",
+   "title": "い・ろ・は・す ラベルレス 560ml × 24本 水 天然水",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvittorie%2F20260622144226-00104.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/vittorie_20260622144226-00104",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2171,
+     "shop": "good life shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgood-life-shop%2F20261105100547-00024.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2214,
+     "shop": "ショップハニカム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoneycomb%2Fgeghejegfajcfg-tgvzi.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

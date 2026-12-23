@@ -731,5 +731,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/janpara_61169100-61",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 28050,
+   "shop": "モバイル販売",
+   "title": "【新品】パナソニック Technics EAH-AZ100-K [ブラック]【日曜日以外即日発送】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4549980797280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaikyou_4549980797280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28070,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000898508.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28200,
+     "shop": "日本橋CHACHA!ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-chacha%2Feah-az100-k.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 18980,
+   "shop": "じゃんぱら Yahoo!店",
+   "title": "【中古】Panasonic Technics EAH-AZ100-K [ブラック]【大須2】保証期間１ヶ月【ランクB】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F61169100-61.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/janpara_61169100-61",
+   "ship": "free"
+  }
  }
 ]

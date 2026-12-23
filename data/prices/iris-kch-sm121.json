@@ -523,5 +523,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 5980,
+   "shop": "ラクチーナ Yahoo!店",
+   "title": "大風量セラミックファンヒータースリム 人感センサー KCH-SM121 アイリスオーヤマ [B]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2Fm296306.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_m296306",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7990,
+     "shop": "デンキチWeb Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkichiweb%2F4967576640527.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

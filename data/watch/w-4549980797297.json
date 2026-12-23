@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 27500,
+   "shop": "電子問屋",
+   "title": "【新品 箱不良・シュリンク破れ品】Technics テクニクス ワイヤレスイヤホン EAH-AZ100-S シルバー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4549980797297-a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_4549980797297-a",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28173,
+     "shop": "らいぶshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28174,
+     "shop": "測定の森 2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4549980797297.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

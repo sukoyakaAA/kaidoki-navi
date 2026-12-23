@@ -642,5 +642,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 50377,
+   "shop": "カホーオンラインショップ",
+   "title": "即納 日立 エアコン 6畳 白くまくん RAS-AJ2226S-Wスターホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkahoo%2Fras-aj2226s-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kahoo_ras-aj2226s-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50930,
+     "shop": "タンタンショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftantan%2F3172568.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50934,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fras-aj2226s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

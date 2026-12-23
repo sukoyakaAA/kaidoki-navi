@@ -614,5 +614,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 13739,
+   "shop": "高橋本社Yahoo!店",
+   "title": "マキタ(makita) 純正 18V リチウムイオンバッテリ BL1860B 6.0Ah A-60464 化粧箱入り 残容量表示 自己故障診断 急速充電約40分",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakahashihonsha%2F000000071.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/takahashihonsha_000000071",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 13740,
+     "shop": "ビックキャッスル",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbigcastle%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13740,
+     "shop": "リーゼロッテ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flieselotte0330%2Fbl1860-1ko-2.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

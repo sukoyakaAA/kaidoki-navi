@@ -501,5 +501,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 27800,
+   "shop": "DAISHIN工具箱",
+   "title": "アイリスオーヤマ IRIS サーキュレーター衣類乾燥除湿機 5.8L アイボリー IJDC-P60-C",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaishinshop%2F155-648882.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daishinshop_155-648882",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28106,
+     "shop": "住設ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjusetsu-shop%2Firisohyama-ijdc-p60-c.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28106,
+     "shop": "みずらいふ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fall-kakudai%2Firisohyama-ijdc-p60-c.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

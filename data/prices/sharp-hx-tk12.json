@@ -614,5 +614,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 18779,
+   "shop": "BASE CAMP 8",
+   "title": "【在庫有・即納】シャープ 加湿 セラミックヒーター HX-TK12-W 足元ロング温風 プラズマクラスター フィルター自動洗浄 加湿量 650mL/h 日本製",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4550556142700.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/basecamp8_4550556142700",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18779,
+     "shop": "ダイユーエイト.com ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4550556142700.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18780,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fhx-tk12-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

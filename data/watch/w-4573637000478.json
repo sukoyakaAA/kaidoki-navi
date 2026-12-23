@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-24",
+  "yahoo": {
+   "price": 50218,
+   "shop": "家電専門店sorekudasai",
+   "title": "◆土日祝出荷可 在庫あり 最新モデル◆三菱 衣類乾燥除湿機 日本製 MJ-P180ZX-W ハイパワー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsorekudasai2012%2Fsorekudasai-mj-p180zx-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sorekudasai2012_sorekudasai-mj-p180zx-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50220,
+     "shop": "激震クリック堂 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicgekishin%2F0087-001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50220,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000982311.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
