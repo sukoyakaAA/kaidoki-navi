@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 9418,
+   "shop": "Joshin web",
+   "title": "パナソニック セラミックファンヒーター(チャコール) Panasonic DS-FAS1200-H 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980971604-22-33188.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4549980971604-22-33188",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9418,
+     "shop": "ベストテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F7345272024.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9418,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F7345272024.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

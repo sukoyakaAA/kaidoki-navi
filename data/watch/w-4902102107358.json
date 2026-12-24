@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 3383,
+   "shop": "JetPrice",
+   "title": "コカ・コーラ ジョージア エメラルドマウンテンブレンド 185g×30缶",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fbj9622.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jetprice_bj9622",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3480,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902102107358-73-30000572.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3630,
+     "shop": "東京生活館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakushindenki%2F4902102107358-ccw1.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

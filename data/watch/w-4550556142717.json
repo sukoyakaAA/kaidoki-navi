@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 17800,
+   "shop": "総合通販PREMOA Yahoo!店",
+   "title": "加湿セラミックファンヒーター シャープ HX-TK12-T ダークブラウン (暖房 木造6畳/鉄筋8畳まで・加湿 木造11畳/プレハブ洋室18畳まで) HXTK12 hxtk12 SHARP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000491139.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000491139",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 17800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000491139.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18980,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4550556142717.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

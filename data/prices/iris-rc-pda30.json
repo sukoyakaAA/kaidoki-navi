@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 16800,
+   "shop": "イートレンドヤフー店",
+   "title": "炊飯器 アイリスオーヤマ RC-PDA30-B [圧力IHジャー炊飯器 3合]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1243764.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/etrend-y_1243764",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16800,
+     "shop": "あきばおー ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4967576631075.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 16800,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576631075.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

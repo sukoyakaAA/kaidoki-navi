@@ -670,5 +670,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 24800,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "シャープ 衣類乾燥 除湿機 コンプレッサー方式 プラズマクラスター7000 省エネ 部屋干し 消臭 コンパクト ホワイト CV-T71-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040127346.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040127346",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28500,
+     "shop": "EZUセレクト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fezu-select%2F4550556164030.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208638.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

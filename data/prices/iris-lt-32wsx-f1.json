@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 36100,
+   "shop": "Le monde",
+   "title": "液晶テレビ IRIS OHYAMA アイリスオーヤマ VAパネル採用 ダブルチューナー搭載 ハイビジョン液晶テレビ 32V型 LT-32WSX-F1 ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flemonde%2Flt-32wsx-f1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lemonde_lt-32wsx-f1",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 37800,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Faf-yqv4-1o63.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37800,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Faf-yqv4-1o63.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

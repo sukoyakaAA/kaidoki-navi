@@ -306,5 +306,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 37911,
+   "shop": "生活家電ディープライス",
+   "title": "冷凍冷蔵庫 右開き 2ドア 139L アクア SIMPLE＋ オフホワイト AQR-14A-W AQUA 時間指定不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Faqr-14a-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-price_aqr-14a-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 37911,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Faqr-14a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37912,
+     "shop": "インボイス対応 アサヒデンキヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F78775.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

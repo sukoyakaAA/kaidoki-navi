@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 5880,
+   "shop": "NEXT!",
+   "title": "IRIS OHYAMA アイリスオーヤマ 【在庫限り】パネルヒーター ぐるポカ 3WAY APH-R12B DT ダークブラウン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576795623.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_4967576795623",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 5880,
+     "shop": "ココデカウ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy896ju.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5980,
+     "shop": "アイリスプラザ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F107100.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

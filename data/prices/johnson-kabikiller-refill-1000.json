@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 496,
+   "shop": "くすりのレデイ撫川Yahoo!店",
+   "title": "ジョンソン　カビキラー　特大サイズ　つけかえ用　1000g",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladynatsukawa%2F4901609000155.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ladynatsukawa_4901609000155",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 496,
+     "shop": "くすりのレデイハートショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901609000155.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 496,
+     "shop": "くすりのレデイ羽島Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladykouda%2F4901609000155.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

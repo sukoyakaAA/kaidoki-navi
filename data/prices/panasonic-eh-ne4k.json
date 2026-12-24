@@ -194,5 +194,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 3764,
+   "shop": "NEXT!",
+   "title": "Panasonic パナソニック EH-NE4K-W(ホワイト)　ヘアードライヤー イオニティ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4549980880517.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_4549980880517",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3833,
+     "shop": "エクセラープラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100060464.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3845,
+     "shop": "murauchi.co.jp",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi%2F4549980880517.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

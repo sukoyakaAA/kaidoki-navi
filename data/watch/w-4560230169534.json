@@ -166,5 +166,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 29500,
+   "shop": "CROSSROAD",
+   "title": "カーナビ ポータブルナビ 7インチ フルセグ 地デジ 2026年ゼンリン地図 ナビ ナビゲーション 後付け 2画面分割表示 るるぶ観光データ PN0709AA DreamMaker",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcrossroad2007%2Fpn-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/crossroad2007_pn-1",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 37950,
+     "shop": "ドリームメーカーダイレクト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-maker%2Fpn0709aa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

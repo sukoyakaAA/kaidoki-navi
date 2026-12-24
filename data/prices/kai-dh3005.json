@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 1518,
+   "shop": "ベストワン",
+   "title": "貝印 DH3005 キッチン DH-3005 はさみSELECT100 食洗機対応 KAI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk3232-a2207.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bestone1_yk3232-a2207",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1552,
+     "shop": "LARGO Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flargo1991%2Ffk3232-a2207.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 1690,
+     "shop": "街の雑貨屋さん Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4901601413397.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

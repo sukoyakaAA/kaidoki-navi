@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 43980,
+   "shop": "CocoStore",
+   "title": "Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー](新品未開封 箱破れ品)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocostore1%2Fsv46ff2-9349.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/cocostore1_sv46ff2-9349",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 45344,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F276684.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 45435,
+     "shop": "らいぶshop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F5025155139349.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

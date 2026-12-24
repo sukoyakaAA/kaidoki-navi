@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 2980,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "トースター オーブントースター 2枚焼き おしゃれ かわいい 角皿付き 80℃ 230℃ 無段階調整 タイマー 一人暮らし アイリスオーヤマ EOT-201-W 安心延長保証対象",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F108027f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_108027f",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 3470,
+     "shop": "あきばおー ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4967576731546.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 3514,
+     "shop": "カネマサかなものe-shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanemasa-k%2Firs0000103742-1.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

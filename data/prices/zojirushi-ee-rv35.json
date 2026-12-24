@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 14490,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "象印(ZOJIRUSHI)(ゾウジルシ) EE-RV35-WA ホワイト 加湿器",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F254210002302500.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_254210002302500",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14500,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4974305232557-a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14500,
+     "shop": "メロウハウス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftvc%2Fee-rv35-wa.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

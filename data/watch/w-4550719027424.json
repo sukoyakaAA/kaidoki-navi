@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 43190,
+   "shop": "バリュー・ショッピング",
+   "title": "パナソニック F-PX70C-W [ホワイト] Y通常配送商品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Ffpx70cw-4550719027424.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/value-shopping_fpx70cw-4550719027424",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 43190,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000920609.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44230,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000920609.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
