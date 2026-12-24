@@ -102,5 +102,33 @@
    "ship": "free",
    "alts": []
   }
+ },
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 11800,
+   "shop": "XPRICE Yahoo!店",
+   "title": "布団乾燥機 アイリスオーヤマ ダニ退治 ツインノズル カラリエ FK-W2-W ホワイト おしゃれ 木目調 ダニ ツイン 立体ノズル メーカー直送",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4967576541688.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4967576541688",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11800,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2F288494.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11800,
+     "shop": "照明とエアコン イエプロYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2F273711.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

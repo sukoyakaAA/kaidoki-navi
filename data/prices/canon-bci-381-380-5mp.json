@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 6145,
+   "shop": "文具屋さん",
+   "title": "キヤノン キヤノンインク　５色パック　ＢＣＩ−３８１＋３８０／５ＭＰ BCI-381+380/5MP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpapyruscompany%2F6434-8254.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/papyruscompany_6434-8254",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 6146,
+     "shop": "JetPrice",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetprice%2Fb72981.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 6240,
+     "shop": "エクセラープラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1000008744.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
+ }
+]

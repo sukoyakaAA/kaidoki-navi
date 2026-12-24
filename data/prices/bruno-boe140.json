@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-25",
+  "yahoo": {
+   "price": 7346,
+   "shop": "Joshin web",
+   "title": "ブルーノ マルチスティックブレンダー2 アイボリー BRUNO BOE140-IV 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4514499181752-24-5920.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4514499181752-24-5920",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7700,
+     "shop": "BRUNOブルーノ公式ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbruno-official%2F1702907.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7700,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4514499181752.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
