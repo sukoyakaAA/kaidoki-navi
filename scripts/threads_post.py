@@ -6,9 +6,12 @@
   python scripts/threads_post.py --kind deals|tip  種類を指定して下書きを作る（確認用）
 
 投稿の種類（config/threads.json の schedule で曜日ごとに決める）
-  deals : 「今週の買い時」。判定が「今が買い時」「お買い得」の商品を最大3つ。#PR を付ける。
+  deals : 「今週の買い時」。判定が「今が買い時」「お買い得」の商品を最大3つ。先頭に【PR】を付ける。
           該当がなければ豆知識に切り替える。
   tip   : 豆知識。content/threads_tips.json を上から順に使う。
+
+タグ（トピック）：Threads は1投稿に1つだけ。本文に # を書くと最初の1つがタグになってしまうので、
+本文には # を書かず、API の topic_tag で付ける。deals はリンク先のカテゴリ名、tip は豆知識ごとの tag。
 
 方針（CLAUDE.md）：1日1回、豆知識が中心、商品を紹介する投稿には #PR、煽らない。
 AI・検索への方針により、90日の平均や判定の根拠の数字は投稿に書かない（サイトで見てもらう）。
@@ -72,18 +75,20 @@ def deals_post(today: dt.date) -> dict | None:
     order = {"best": 0, "good": 1}
     items.sort(key=lambda pa: (order[pa[1]["verdict"]], pa[1]["diff"] / pa[1]["avg"]))
     pick = items[: CONF.get("deals_max", 3)]
-    head = f"【今日の買い時】{today.month}/{today.day}（{WD[today.weekday()]}）\n値段を毎日記録している商品のうち、買い時マークが付いているものをお知らせします。\n"
+    head = CONF.get("pr_label", "【PR】") + f"【今日の買い時】{today.month}/{today.day}（{WD[today.weekday()]}）\n値段を毎日記録している商品のうち、買い時マークが付いているものをお知らせします。\n"
     lines = [f"・{short_name(p['name'])}：{B.VERDICTS[a['verdict']][0]}" for p, a in pick]
     more = f"\nほか{len(items) - len(pick)}商品" if len(items) > len(pick) else ""
-    tail = "\n\n今日の最安値と値段の動きはサイトで確かめてください。\n" + CONF.get("pr_tag", "#PR")
+    tail = "\n\n今日の最安値と値段の動きはサイトで確かめてください。"
     text = head + "\n".join(lines) + more + tail
     # グラフが見られるページへ：1商品なら商品ページ、複数なら いちばん多いカテゴリのページ（家電・日用品など）
+    cats = [p["category"] for p, _ in pick]
+    cat = max(set(cats), key=cats.count)
     if len(pick) == 1:
         link = site_url(f"item/{pick[0][0]['id']}.html")
     else:
-        cats = [p["category"] for p, _ in pick]
-        link = site_url(f"category/{max(set(cats), key=cats.count)}.html")
-    return {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick]}
+        link = site_url(f"category/{cat}.html")
+    tag = CONF.get("deals_tags", {}).get(cat) or B.CATNAME.get(cat, "")
+    return {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick], "tag": tag}
 
 
 def tip_post(log: list[dict]) -> dict:
@@ -92,8 +97,7 @@ def tip_post(log: list[dict]) -> dict:
     cycle = len(used) % len(TIPS)
     recent = used[len(used) - cycle:] if cycle else []
     t = next((t for t in TIPS if t["id"] not in recent), TIPS[0])
-    tag = CONF.get("tip_tag", "")
-    return {"kind": "tip", "tip": t["id"], "text": t["text"] + (f"\n{tag}" if tag else ""),
+    return {"kind": "tip", "tip": t["id"], "text": t["text"], "tag": t.get("tag") or CONF.get("tip_tag", ""),
             "link": site_url(t["link"]) if t.get("link") is not None else ""}
 
 
@@ -123,7 +127,18 @@ def publish(post: dict, token: str) -> str:
     params = {"media_type": "TEXT", "text": post["text"], "access_token": token}
     if post.get("link"):
         params["link_attachment"] = post["link"]
-    cid = api("POST", f"{uid}/threads", params)["id"]
+    if post.get("tag"):
+        params["topic_tag"] = post["tag"]
+    try:
+        cid = api("POST", f"{uid}/threads", params)["id"]
+    except RuntimeError as e:
+        if "topic_tag" not in params:
+            raise
+        # タグが原因で断られたときは、投稿を止めないようにタグなしでやり直す（ログに残す）
+        print(f"タグ付きで断られたので、タグなしでやり直します：{e}")
+        summary(f"タグ「{params.pop('topic_tag')}」付きで断られたので、タグなしで投稿しました")
+        post["tag_failed"] = True
+        cid = api("POST", f"{uid}/threads", params)["id"]
     time.sleep(30)  # 公式の案内：公開の前に平均30秒待つ
     return api("POST", f"{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
 
@@ -154,12 +169,15 @@ def main() -> None:
     today = dt.datetime.now(JST).date()
     log = load_log()
     post = compose(today, log, kind)
+    tag = post.get("tag", "")
+    if tag and (len(tag) > 50 or any(ch in tag for ch in ".&")):
+        raise SystemExit(f"タグ「{tag}」は使えません（50文字まで、ピリオドと&は不可）")
     if len(post["text"]) > LIMIT:
         raise SystemExit(f"投稿文が{LIMIT}文字を超えています（{len(post['text'])}文字）")
 
     token = os.environ.get("THREADS_ACCESS_TOKEN", "")
-    print(f"--- {today} の投稿（{post['kind']}・{len(post['text'])}文字） ---\n{post['text']}\nリンク：{post.get('link') or 'なし'}\n")
-    summary(f"### {today} の投稿（{post['kind']}）\n\n```\n{post['text']}\n```\n\nリンク：{post.get('link') or 'なし'}\n")
+    print(f"--- {today} の投稿（{post['kind']}・{len(post['text'])}文字） ---\n{post['text']}\nリンク：{post.get('link') or 'なし'}\nタグ：{tag or 'なし'}\n")
+    summary(f"### {today} の投稿（{post['kind']}）\n\n```\n{post['text']}\n```\n\nリンク：{post.get('link') or 'なし'}　タグ：{tag or 'なし'}\n")
 
     if not CONF.get("enabled", True):
         print("config/threads.json の enabled が false なので、投稿しません。")
@@ -174,7 +192,8 @@ def main() -> None:
 
     media_id = publish(post, token)
     log.append({"date": str(today), "kind": post["kind"], "tip": post.get("tip"), "ids": post.get("ids"),
-                "media_id": media_id, "text": post["text"]})
+                "media_id": media_id, "text": post["text"],
+                "tag": None if post.get("tag_failed") else (tag or None)})
     LOG.parent.mkdir(parents=True, exist_ok=True)
     LOG.write_text(json.dumps(log[-400:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"投稿しました（{media_id}）")
