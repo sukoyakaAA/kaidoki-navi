@@ -1,8 +1,9 @@
 {
-  "_note": "Threads の自動投稿の設定（scripts/threads_post.py）。schedule は曜日ごとの投稿の種類：deals=今日の買い時（該当がなければ豆知識）、tip=豆知識。enabled を false にすると投稿を止める（下書きの表示だけになる）。pr_label は買い時の投稿の先頭に付ける広告表示。タグは本文に # で書くと最初の1つが Threads のタグになってしまうため、本文には # を書かず API の topic_tag で付ける（deals はリンク先カテゴリの名前、tip は content/threads_tips.json の tag。tip_tag は tag が無い豆知識の予備）。",
+  "_note": "Threads の自動投稿の設定（scripts/threads_post.py）。schedule は曜日ごとの投稿の種類：deals=今日の買い時（該当がなければ豆知識）、tip=豆知識。enabled を false にすると投稿を止める（下書きの表示だけになる）。pr_label は買い時の投稿の先頭に付ける広告表示。タグは本文に # で書くと最初の1つが Threads のタグになってしまうため、本文には # を書かず API の topic_tag で付ける（deals はリンク先カテゴリの名前、tip は content/threads_tips.json の tag。tip_tag は tag が無い豆知識の予備）。deals_video を true にすると、買い時の投稿に scripts/make_video.py の動画（毎朝 update.yml がサイトと一緒に公開する）を付ける。false で文字だけに戻る。",
   "enabled": true,
   "schedule": {"月": "deals", "火": "tip", "水": "tip", "木": "tip", "金": "deals", "土": "tip", "日": "tip"},
   "deals_max": 3,
+  "deals_video": true,
   "pr_label": "【PR】",
   "tip_tag": "家電"
 }

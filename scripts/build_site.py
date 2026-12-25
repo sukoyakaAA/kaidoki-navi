@@ -220,8 +220,12 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
     n = max(len(pts) - 1, 1)
     X = lambda i: L + (W - L - R) * i / n
     Y = lambda p: T + (H - T - B) * (1 - (p - ymin) / (ymax - ymin))
-    line = " ".join(f"{X(i):.1f},{Y(d['price']):.1f}" for i, d in enumerate(pts))
     last = len(pts) - 1
+    if last > 0:  # 記録の抜けた日があっても、日付どおりの位置に置く
+        d0 = dt.date.fromisoformat(pts[0]["date"])
+        span0 = max((dt.date.fromisoformat(pts[-1]["date"]) - d0).days, 1)
+        X = lambda i: L + (W - L - R) * (dt.date.fromisoformat(pts[i]["date"]) - d0).days / span0
+    line = " ".join(f"{X(i):.1f},{Y(d['price']):.1f}" for i, d in enumerate(pts))
     area = f"{X(0):.1f},{H-B} {line} {X(last):.1f},{H-B}"
     grid = ""
     for k in range(4):
@@ -229,11 +233,27 @@ def chart_svg(days: list[dict], avg: float, W: int = 720, H: int = 300, cls: str
         y = Y(p)
         grid += f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="g"/>'
         grid += f'<text x="{L-10}" y="{y+5:.1f}" text-anchor="end" class="ax">{int(round(p,-1)):,}</text>'
-    labels = ""
-    for i in sorted({0, last // 2, last}):
-        dd = dt.date.fromisoformat(pts[i]["date"])
-        anchor = "start" if i == 0 and last > 0 else ("end" if i == last else "middle")
-        labels += f'<text x="{X(i):.1f}" y="{H-14}" text-anchor="{anchor}" class="ax">{dd.month}/{dd.day}</text>'
+    # 日付の目盛り：毎日の短い線と、今日から1週ごと（狭い図では2週・4週ごと）の日付と縦の補助線
+    end = dt.date.fromisoformat(pts[-1]["date"])
+    first = dt.date.fromisoformat(pts[0]["date"])
+    span = max((end - first).days, 1)
+    XD = lambda d: L + (W - L - R) * (d - first).days / span  # 記録の抜けた日があっても日付の位置で置く
+    max_labels = max(int((W - L - R) / 80), 2)
+    step = next(s for s in (7, 14, 28, 56) if span // s + 1 <= max_labels or s == 56)
+    labels = f'<line x1="{L}" x2="{W-R}" y1="{H-B}" y2="{H-B}" class="tkb"/>'
+    if (W - L - R) / span >= 3:
+        for k in range(span + 1):
+            x = XD(first + dt.timedelta(days=k))
+            labels += f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{H-B}" y2="{H-B+4}" class="tk"/>'
+    k = 0
+    while (d := end - dt.timedelta(days=k)) >= first:
+        x = XD(d)
+        if k:
+            labels += f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{T}" y2="{H-B}" class="gv"/>'
+        labels += f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{H-B}" y2="{H-B+8}" class="tkw"/>'
+        anchor = "end" if k == 0 else ("start" if x - L < 24 else "middle")
+        labels += f'<text x="{x:.1f}" y="{H-14}" text-anchor="{anchor}" class="ax">{d.month}/{d.day}</text>'
+        k += step
     imin = prices.index(lo)
     ya = Y(avg)
     return f'''<svg viewBox="0 0 {W} {H}" role="img" aria-label="直近{len(pts)}日の最安値の推移グラフ" class="chart {cls}">

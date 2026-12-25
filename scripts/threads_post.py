@@ -10,6 +10,11 @@
           該当がなければ豆知識に切り替える。
   tip   : 豆知識。content/threads_tips.json を上から順に使う。
 
+動画（config/threads.json の deals_video が true のとき）：deals の投稿は、scripts/make_video.py が毎朝の
+update.yml で作ってサイトと一緒に公開した動画（video/deals-<日付>.mp4）を付けて投稿する。動画の投稿では
+リンクのカードが付けられないので、リンクは本文の最後に書く。動画がまだ公開されていない・Threads 側で
+処理に失敗したときは、これまでどおり文字だけの投稿にする。
+
 タグ（トピック）：Threads は1投稿に1つだけ。本文に # を書くと最初の1つがタグになってしまうので、
 本文には # を書かず、API の topic_tag で付ける。deals はリンク先のカテゴリ名、tip は豆知識ごとの tag。
 
@@ -88,7 +93,10 @@ def deals_post(today: dt.date) -> dict | None:
     else:
         link = site_url(f"category/{cat}.html")
     tag = CONF.get("deals_tags", {}).get(cat) or B.CATNAME.get(cat, "")
-    return {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick], "tag": tag}
+    post = {"kind": "deals", "text": text, "link": link, "ids": [p["id"] for p, _ in pick], "tag": tag}
+    if CONF.get("deals_video"):
+        post["video"] = site_url(f"video/deals-{today}.mp4")
+    return post
 
 
 def tip_post(log: list[dict]) -> dict:
@@ -122,8 +130,52 @@ def api(method: str, path: str, params: dict) -> dict:
         raise RuntimeError(f"Threads API {e.code}: {body.replace(tok, '***') if tok else body}") from None
 
 
+def video_ready(url: str) -> bool:
+    """動画がサイトに公開されているか（毎朝の update.yml が済んでいるか）を確かめる。"""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            return r.status == 200 and "video" in r.headers.get("Content-Type", "")
+    except (urllib.error.URLError, TimeoutError):
+        return False
+
+
+def video_text(post: dict) -> str:
+    """動画の投稿ではリンクのカードが付かないので、本文の最後にリンクを書く。"""
+    return f"{post['text']}\n{post['link']}" if post.get("link") else post["text"]
+
+
+def publish_video(post: dict, token: str, uid: str) -> str | None:
+    """動画つきで投稿する。うまくいかなければ None を返す（呼び出し側が文字だけで投稿し直す）。"""
+    params = {"media_type": "VIDEO", "video_url": post["video"], "text": video_text(post), "access_token": token}
+    if post.get("tag"):
+        params["topic_tag"] = post["tag"]
+    try:
+        cid = api("POST", f"{uid}/threads", params)["id"]
+        for _ in range(30):  # Threads 側で動画の処理が終わるのを待つ（最大5分）
+            time.sleep(10)
+            st = api("GET", cid, {"fields": "status,error_message", "access_token": token})
+            if st.get("status") == "FINISHED":
+                return api("POST", f"{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
+            if st.get("status") in ("ERROR", "EXPIRED"):
+                raise RuntimeError(f"動画の処理に失敗：{st.get('error_message', st.get('status'))}")
+        raise RuntimeError("動画の処理が5分で終わりませんでした")
+    except RuntimeError as e:
+        print(f"動画つきの投稿ができなかったので、文字だけで投稿します：{e}")
+        summary(f"動画つきの投稿ができなかったので、文字だけで投稿しました：{e}")
+        return None
+
+
 def publish(post: dict, token: str) -> str:
     uid = api("GET", "me", {"fields": "id", "access_token": token})["id"]
+    if post.get("video"):
+        if not video_ready(post["video"]):
+            print(f"動画がまだ公開されていないので、文字だけで投稿します：{post['video']}")
+            summary("動画がまだ公開されていないので、文字だけで投稿しました")
+        else:
+            mid = publish_video(post, token, uid)
+            if mid:
+                return mid
+        post["video_failed"] = True
     params = {"media_type": "TEXT", "text": post["text"], "access_token": token}
     if post.get("link"):
         params["link_attachment"] = post["link"]
@@ -174,10 +226,13 @@ def main() -> None:
         raise SystemExit(f"タグ「{tag}」は使えません（50文字まで、ピリオドと&は不可）")
     if len(post["text"]) > LIMIT:
         raise SystemExit(f"投稿文が{LIMIT}文字を超えています（{len(post['text'])}文字）")
+    if post.get("video") and len(video_text(post)) > LIMIT:
+        post.pop("video")  # リンクを足すと長すぎるときは、文字だけの投稿にする
+    vline = f"動画：{post['video']}" if post.get("video") else "動画：なし"
 
     token = os.environ.get("THREADS_ACCESS_TOKEN", "")
-    print(f"--- {today} の投稿（{post['kind']}・{len(post['text'])}文字） ---\n{post['text']}\nリンク：{post.get('link') or 'なし'}\nタグ：{tag or 'なし'}\n")
-    summary(f"### {today} の投稿（{post['kind']}）\n\n```\n{post['text']}\n```\n\nリンク：{post.get('link') or 'なし'}　タグ：{tag or 'なし'}\n")
+    print(f"--- {today} の投稿（{post['kind']}・{len(post['text'])}文字） ---\n{post['text']}\nリンク：{post.get('link') or 'なし'}\nタグ：{tag or 'なし'}\n{vline}\n")
+    summary(f"### {today} の投稿（{post['kind']}）\n\n```\n{post['text']}\n```\n\nリンク：{post.get('link') or 'なし'}　タグ：{tag or 'なし'}　{vline}\n")
 
     if not CONF.get("enabled", True):
         print("config/threads.json の enabled が false なので、投稿しません。")
@@ -193,6 +248,7 @@ def main() -> None:
     media_id = publish(post, token)
     log.append({"date": str(today), "kind": post["kind"], "tip": post.get("tip"), "ids": post.get("ids"),
                 "media_id": media_id, "text": post["text"],
+                "video": post.get("video") if not post.get("video_failed") else None,
                 "tag": None if post.get("tag_failed") else (tag or None)})
     LOG.parent.mkdir(parents=True, exist_ok=True)
     LOG.write_text(json.dumps(log[-400:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -198,6 +198,10 @@ h1.pt { font-size: 1.6rem; line-height: 1.45; margin: 0 0 14px; }
 .chart { width: 100%; height: auto; }
 .chart.narrow { display: none; }
 .chart .g { stroke: #ece8de; stroke-width: 1; }
+.chart .gv { stroke: #f3f0e8; stroke-width: 1; }
+.chart .tkb { stroke: #c9c4b8; stroke-width: 1.5; }
+.chart .tk { stroke: #c9c4b8; stroke-width: 1; }
+.chart .tkw { stroke: #9aa0a8; stroke-width: 1.5; }
 .chart .ax { fill: var(--sub); font-size: 15px; font-family: "BIZ UDPGothic", sans-serif; }
 .chart .line { fill: none; stroke: var(--navy-2); stroke-width: 3; stroke-linejoin: round; }
 .chart .avg { stroke: #9aa0a8; stroke-width: 2; stroke-dasharray: 6 6; }
