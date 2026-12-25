@@ -462,10 +462,30 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
   </div>
 </footer>
 {NAV_JS}
+{SPARK_JS}
 {script}
 </body>
 </html>'''
 
+
+# 小さいグラフの日付：画面の幅や文字の大きさの設定で重なるときは、重なる日付を隠す（今日の日付は必ず残す）
+SPARK_JS = '''<script>
+(function(){
+  function fit(){
+    document.querySelectorAll('.spark-ax').forEach(function(ax){
+      var s = ax.querySelectorAll('span'), edge = Infinity;
+      for (var i = 0; i < s.length; i++) {  // 右（今日）から順に、左隣と重なるものを隠す
+        s[i].style.visibility = '';
+        var r = s[i].getBoundingClientRect();
+        if (i > 0 && r.right > edge - 6) { s[i].style.visibility = 'hidden'; continue; }
+        edge = r.left;
+      }
+    });
+  }
+  fit(); addEventListener('resize', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
+</script>'''
 
 NAV_JS = '''<script>
 (function(){
