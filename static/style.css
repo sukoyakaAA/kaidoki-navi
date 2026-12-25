@@ -279,9 +279,9 @@ footer.site a:hover { text-decoration: underline; }
   .hero-facts strong { display: block; font-size: 1.15rem; margin: 0; }
   .card .diff .muted { display: none; }
   .cards { grid-template-columns: 1fr; }
-  .card { flex-direction: row; }
-  .card .thumb { width: 120px; flex: none; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid #f0ece3; }
-  .card .thumb img { inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); }
+  /* スマホでも写真を上の中央に置き、その下の文字とグラフを横いっぱいに使う（2026-12-25 オーナーの希望） */
+  .card .thumb { aspect-ratio: auto; height: 150px; }
+  .card .thumb img { inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); }
   .card .noimg .ph { width: 44px; height: 44px; }
   .card-body { padding: 14px 16px; }
   .card .price { font-size: 1.55rem; }
