@@ -627,16 +627,16 @@
    "ship": "free",
    "alts": [
     {
-     "price": 18172,
-     "shop": "秋葉原　アウトレットプラザ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foutletplaza%2F40001115525.html",
-     "free_shipping": false,
-     "ship": "extra"
-    },
-    {
      "price": 20500,
      "shop": "秋葉原の電気屋さんyoshiba direct",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyoshiba-direct%2F4548736179714.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 21640,
+     "shop": "デンキヤ2 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkiya2%2Fmawhch730nb.html",
      "free_shipping": true,
      "ship": "free"
     }

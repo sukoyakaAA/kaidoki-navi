@@ -2,27 +2,27 @@
  {
   "date": "2026-12-25",
   "yahoo": {
-   "price": 4498,
-   "shop": "アシストYahoo!ショッピング店",
-   "title": "ブラザー 純正 インクカートリッジ LC3111-4PK 4色組 Brother プリンターインク 箱無し DCP-J987N J982N J978N J973N J582N J577N J572N",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fasisuto%2Flc3111-4pk-genhn.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/asisuto_lc3111-4pk-genhn",
-   "free_shipping": false,
-   "ship": "conditional",
+   "price": 4550,
+   "shop": "バーグショップ",
+   "title": "LC3111-4PK ブラザー 純正インクカートリッジ 4色パック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fburg-shop%2Fbs22696.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/burg-shop_bs22696",
+   "free_shipping": true,
+   "ship": "free",
    "alts": [
-    {
-     "price": 4550,
-     "shop": "バーグショップ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fburg-shop%2Fbs22696.html",
-     "free_shipping": true,
-     "ship": "free"
-    },
     {
      "price": 4559,
      "shop": "イートレンドヤフー店",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1161540.html",
      "free_shipping": true,
      "ship": "free"
+    },
+    {
+     "price": 4561,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4977766779203.html",
+     "free_shipping": false,
+     "ship": "conditional"
     }
    ]
   }

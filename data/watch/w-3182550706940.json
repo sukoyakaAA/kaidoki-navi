@@ -599,16 +599,16 @@
    "ship": "extra",
    "alts": [
     {
-     "price": 14374,
-     "shop": "モコペットチャリティストア",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105176-00-00.html",
+     "price": 14378,
+     "shop": "コジコジ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoji%2F3182550706940.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
-     "price": 14378,
-     "shop": "コジコジ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoji%2F3182550706940.html",
+     "price": 14666,
+     "shop": "モコペットチャリティストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105176-00-00.html",
      "free_shipping": true,
      "ship": "free"
     }

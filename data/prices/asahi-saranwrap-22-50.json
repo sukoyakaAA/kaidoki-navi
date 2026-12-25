@@ -599,18 +599,18 @@
    "ship": "extra",
    "alts": [
     {
+     "price": 389,
+     "shop": "街の雑貨屋さん Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4901670110197-af.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
      "price": 394,
      "shop": "ヤマキシヤフー店",
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4901670110197.html",
      "free_shipping": false,
      "ship": "extra"
-    },
-    {
-     "price": 398,
-     "shop": "ナフコオンラインストア",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnafco-online%2Fn20325589.html",
-     "free_shipping": true,
-     "ship": "free"
     }
    ]
   }
