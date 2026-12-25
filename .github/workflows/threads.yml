@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "draft=下書きだけ表示 / check=合言葉が使えるか確かめる / post=今すぐ投稿"
+        description: "draft=下書きだけ表示 / check=合言葉が使えるか確かめる / post=今すぐ投稿 / post-force=今日の分が済んでいても投稿（お試し用）"
         type: choice
-        options: [draft, check, post]
+        options: [draft, check, post, post-force]
         default: draft
 
 permissions:
@@ -38,6 +38,8 @@ jobs:
             python scripts/threads_post.py --dry-run
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "check" ]; then
             python scripts/threads_post.py --check
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "post-force" ]; then
+            python scripts/threads_post.py --force
           else
             python scripts/threads_post.py
           fi

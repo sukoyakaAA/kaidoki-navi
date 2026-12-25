@@ -4,6 +4,7 @@
   python scripts/threads_post.py --dry-run  投稿せず、今日の投稿文を表示するだけ
   python scripts/threads_post.py --check    投稿せず、合言葉が使えるかだけ確かめる
   python scripts/threads_post.py --kind deals|tip  種類を指定して下書きを作る（確認用）
+  python scripts/threads_post.py --force    今日もう投稿していても投稿する（お試し用。オーナーの指示があるときだけ）
 
 投稿の種類（config/threads.json の schedule で曜日ごとに決める）
   deals : 「今週の買い時」。判定が「今が買い時」「お買い得」の商品を最大3つ。先頭に【PR】を付ける。
@@ -241,7 +242,7 @@ def main() -> None:
         print("下書きだけ表示しました（投稿していません）。" + ("" if token else " THREADS_ACCESS_TOKEN が未登録です。"))
         summary("下書きのみ（投稿していません）" + ("" if token else "：THREADS_ACCESS_TOKEN が未登録"))
         return
-    if any(x.get("date") == str(today) and not x.get("dry") for x in log):
+    if "--force" not in sys.argv and any(x.get("date") == str(today) and not x.get("dry") for x in log):
         print("今日はもう投稿済みなので、何もしません。")
         return
 
