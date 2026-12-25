@@ -187,17 +187,40 @@ def analyze(hist: list[dict]) -> dict | None:
 # ---------- 図（SVG） ----------
 
 def sparkline(days: list[dict]) -> str:
-    pts = [d["price"] for d in days[-60:]]
-    if len(pts) < 2:
+    """一覧のカードに付ける小さな値段の線グラフ（直近60日）。日付の目盛りつき。
+    図は枠の幅に合わせて伸び縮みするので、線と目盛りは SVG、日付の文字と今日の点は HTML で重ねる。"""
+    sel = days[-60:]
+    if len(sel) < 2:
         return ""
-    W, H = 120, 36
+    pts = [d["price"] for d in sel]
+    dates = [dt.date.fromisoformat(d["date"]) for d in sel]
+    first, end = dates[0], dates[-1]
+    span = max((end - first).days, 1)
+    H, BASE = 44, 37  # 線は 4〜32、目盛りは 37 から下
     lo, hi = min(pts), max(pts)
     rng = (hi - lo) or 1
-    xy = [(W * i / (len(pts) - 1), 4 + (H - 8) * (1 - (p - lo) / rng)) for i, p in enumerate(pts)]
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
+    X = lambda d: 100 * (d - first).days / span
+    xy = [(X(d), 4 + 28 * (1 - (p - lo) / rng)) for d, p in zip(dates, pts)]
+    line = " ".join(f"{x:.2f},{y:.1f}" for x, y in xy)
+    step = next(st for st in (7, 14, 28, 56) if span // st + 1 <= 4 or st == 56)
+    weekly = [end - dt.timedelta(days=k) for k in range(0, span + 1, step)]
+    ticks = f'<line x1="0" x2="100" y1="{BASE}" y2="{BASE}" class="tkb"/>'
+    for k in range(span + 1):
+        x = X(first + dt.timedelta(days=k))
+        ticks += f'<line x1="{x:.2f}" x2="{x:.2f}" y1="{BASE}" y2="{BASE + 3}" class="tk"/>'
+    for d in weekly:
+        x = X(d)
+        ticks += f'<line x1="{x:.2f}" x2="{x:.2f}" y1="{BASE}" y2="{BASE + 6}" class="tkw"/>'
+    labels = ""
+    for d in weekly:
+        x = X(d)
+        cls = "r" if d == end else ("l" if x < 12 else "")
+        labels += f'<span class="{cls}" style="left:{x:.1f}%">{d.month}/{d.day}</span>'
     lx, ly = xy[-1]
-    return (f'<svg class="spark" viewBox="0 0 {W} {H}" aria-hidden="true"><polyline points="{line}"/>'
-            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="3.5"/></svg>')
+    return (f'<div class="spark-w"><div class="spark-g"><svg class="spark" viewBox="0 0 100 {H}" preserveAspectRatio="none" aria-hidden="true">'
+            f'{ticks}<polyline points="{line}"/></svg>'
+            f'<span class="spark-dot" style="left:{lx:.1f}%;top:{ly / H * 100:.1f}%"></span></div>'
+            f'<div class="spark-ax" aria-hidden="true">{labels}</div></div>')
 
 
 def meter(a: dict, big: bool = False) -> str:

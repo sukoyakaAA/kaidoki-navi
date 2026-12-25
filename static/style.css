@@ -120,9 +120,18 @@ h1.pt { font-size: 1.6rem; line-height: 1.45; margin: 0 0 14px; }
 .card .price { font-size: 1.85rem; font-weight: 700; margin: 2px 0 0; letter-spacing: .01em; line-height: 1.3; }
 .card .price small { font-size: .8rem; font-weight: 700; color: var(--sub); margin-right: 8px; vertical-align: .35em; }
 .card .diff { margin: 0; font-weight: 700; font-size: .95rem; }
-.spark { width: 100%; height: 36px; margin-top: 8px; }
+.spark-w { margin-top: 8px; }
+.spark-g { position: relative; }
+.spark { display: block; width: 100%; height: 44px; }
 .spark polyline { fill: none; stroke: var(--navy-2); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.spark circle { fill: var(--accent); }
+.spark .tkb { stroke: #c9c4b8; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.spark .tk { stroke: #d6d1c6; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.spark .tkw { stroke: #9aa0a8; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.spark-dot { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); transform: translate(-50%, -50%); }
+.spark-ax { position: relative; height: 16px; font-size: 11px; line-height: 16px; color: var(--sub); }
+.spark-ax span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.spark-ax span.l { transform: none; }
+.spark-ax span.r { transform: translateX(-100%); }
 
 /* ---------- 記録の進み具合 ---------- */
 .prog { margin-top: auto; padding-top: 12px; }
@@ -302,7 +311,8 @@ nav.cats a.nav-trend .ic { color: var(--accent); }
 .tr-v { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 10px; font-size: .9rem; font-weight: 700; }
 .tr-v a { text-decoration: none; }
 .tr-chart { margin: 0 0 10px; }
-.tr-chart .spark { margin-top: 0; height: 44px; }
+.tr-chart .spark-w { margin-top: 0; }
+.tr-chart .spark { height: 52px; }
 .tr-chart p { margin: 2px 0 0; font-size: .82rem; line-height: 1.5; color: var(--sub); }
 .sec-lead { margin: -8px 0 16px; }
 .sec .ic, h2.sec .ic { color: var(--accent); }

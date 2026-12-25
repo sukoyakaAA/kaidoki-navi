@@ -65,7 +65,7 @@ h2.sec::before { width: 12px; height: 12px; border-radius: 50%; background: line
 .card .price { color: var(--ink); }
 .down { color: #12a150; } .up { color: #e0701c; }
 .spark polyline { stroke: #4b4fd1; }
-.spark circle { fill: #ff3d77; }
+.spark-dot { background: #ff3d77; }
 .meter-bar { background: linear-gradient(90deg, #12a150 0%, #8bd36b 35%, #ffd35a 60%, #ff8a3d 100%); }
 .meter-dot { border-color: var(--navy); }
 .prog-bar span { background: linear-gradient(90deg, #ffb020, #ff7a45); }
