@@ -481,5 +481,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 15800,
+   "shop": "家具インテリア館Yahoo!店",
+   "title": "布団クリーナー 掃除機 吸引力 布団 ふとん 布団掃除機 ハイパワー アイリスオーヤマ ふとんクリーナー ハンディ サイクロン FCA-22H-C プレゼント",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F282358.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sofort_282358",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 16800,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F282358.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

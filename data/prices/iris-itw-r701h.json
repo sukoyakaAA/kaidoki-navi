@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 35800,
+   "shop": "文具堂 Yahoo!店",
+   "title": "洗濯機 7kg コンパクト ダイヤモンド型洗濯槽 新生活 縦型洗濯機 全自動洗濯機 7キロ ホワイト ブラック アイリスオーヤマ ITW-R701H *",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2F115612.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/office-kagg_115612",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 35800,
+     "shop": "マイルーム Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2F539030.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35800,
+     "shop": "メガストア Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F539030.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

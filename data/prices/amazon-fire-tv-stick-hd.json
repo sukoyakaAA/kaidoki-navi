@@ -642,5 +642,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 4980,
+   "shop": "暮らしのLife",
+   "title": "fire Stick tv Amazon ファイヤースティック アマゾンストリーミングデバイス HD ファイヤースティックTV",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashi-life%2F0840414695122-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashi-life_0840414695122-1",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5000,
+     "shop": "大吉デパート",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaikichidepart%2F20260604-001.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5000,
+     "shop": "ブラウニーストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbrownie-store%2F840414695122.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

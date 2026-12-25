@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 11910,
+   "shop": "エクセラープラス",
+   "title": "レコルト コードレス カプセルカッターボンヌ RCP-7(W) クリームホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100060873.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/excellar-plus_1100060873",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 12100,
+     "shop": "ホッチポッチ自由が丘WEB SHOP",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00014805-cordless-bonne.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12100,
+     "shop": "INOBUN　イノブン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finobun%2F079616.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

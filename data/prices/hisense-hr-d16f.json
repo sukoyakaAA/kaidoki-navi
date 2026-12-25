@@ -558,5 +558,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 32800,
+   "shop": "くらしのeショップ",
+   "title": "冷蔵庫 一人暮らし 二人暮らし 2ドア スリム ハイセンス 冷凍冷蔵庫 162L 冷蔵室113L 冷凍室49L  HR-D16F/HR-D16FB ファン式 霜取り不要 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2F51960.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_51960",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 33800,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580341985557.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 33800,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4580341985557-21-18844.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

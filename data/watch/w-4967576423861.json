@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 24848,
+   "shop": "ライズラン",
+   "title": "サーキュレーター 室内干し 除湿 サーキュレーター衣類乾燥除湿機 アイリスオーヤマ IJD-I50-WH  乾燥 2WAY IJD-I50 プレゼント 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Friserun%2Fir-ijdi50wh.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/riserun_ir-ijdi50wh",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 25080,
+     "shop": "ヤマキシヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4967576423861.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 26950,
+     "shop": "PLUS YU",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusyu%2F4967576423861.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -886,5 +886,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/mbh-online-shop_rc-itsmv15cph1y-mxsq",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 13199,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』recolte(レコルト) Auto Cooking Pot RSY-2(W) [クリームホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4582180200990.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_4582180200990",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13200,
+     "shop": "ホッチポッチ自由が丘WEB SHOP",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhotchpotch%2F00014257-cooking-pot.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13200,
+     "shop": "INOBUN　イノブン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finobun%2F076207.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 9430,
+   "shop": "エルリニュー",
+   "title": "C51C D ■recolte レコルト 自動調理ポット スープメーカー 大容量 約600ml RSY-2",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmbh-online-shop%2Frc-itsmv15cph1y-mxsq.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mbh-online-shop_rc-itsmv15cph1y-mxsq",
+   "ship": "free"
+  }
  }
 ]

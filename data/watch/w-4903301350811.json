@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 1570,
+   "shop": "キリン堂通販shop2号店",
+   "title": "ライオン NANOX one PRO つめかえ用超ウルトラジャンボサイズ 1400g",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkirindoshop%2F4903301350811.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kirindoshop_4903301350811",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 1570,
+     "shop": "キリン堂通販SHOPヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkirindo%2F4903301350811.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1573,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4903301350811.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

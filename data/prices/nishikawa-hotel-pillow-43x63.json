@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 2999,
+   "shop": "キング&クイーン こだわり安眠館",
+   "title": "西川 枕 ホテル枕 43×63cm スタンダード 標準サイズ 2層式 ホテル仕様 洗える 快眠枕 肩こり 首こり いびき 横向き ギフト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-q%2Fmsp-2211004230999.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/k-q_msp-2211004230999",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2999,
+     "shop": "こだわり安眠館 ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuton%2Fmsp-2211004230999.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2999,
+     "shop": "西川など寝具専門店こだわり安眠館",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmoufukan%2Fmsp-2211004230999.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -334,5 +334,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 37912,
+   "shop": "インボイス対応 アサヒデンキヤフー店",
+   "title": "アクア 冷蔵庫(〜150L) AQR-14A-W ホワイト 右開き 2ドア 幅50.0cm 大容量冷凍室  一人暮らし ひとり暮らし 小型",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fa-denki%2F78775.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/a-denki_78775",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 37912,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Faqr-14a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 37912,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Faqr-14a-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

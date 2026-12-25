@@ -709,5 +709,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 658,
+   "shop": "ナフコオンラインストア",
+   "title": "花王 キュキュットクリア除菌 詰替1250ml",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnafco-online%2Fn20215521.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nafco-online_n20215521",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 734,
+     "shop": "クスリのアオキ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F4901301418609.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 738,
+     "shop": "ヤマキシヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4901301418609.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -698,5 +698,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 11500,
+   "shop": "アイランドストアー",
+   "title": "ロイヤルカナン BHN 柴犬 成犬用 8kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Filandstore%2F2174-000337.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ilandstore_2174-000337",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11785,
+     "shop": "コジコジ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoji%2Frc-bhn005.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12467,
+     "shop": "ナチュラルスタイル for Pets",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550823913.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

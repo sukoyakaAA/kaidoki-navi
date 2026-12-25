@@ -103,5 +103,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 6390,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "モバイルバッテリー Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) 10000mAh 10K 45W出力 18 / 17 / 16 / 15シリーズ iPad アンカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1638.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1638",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7990,
+     "shop": "AB-Next",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fappbankstore%2F4571411227554.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

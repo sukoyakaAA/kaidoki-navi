@@ -698,5 +698,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 149930,
+   "shop": "リファン Yahoo!ショップ",
+   "title": "ボーナスストアPlus【新品未開封】EcoFlow DELTA 3 Max Plus EFD3MP-JP 2048Wh ポータブル電源 エコフロー デルタ 本体",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frefun%2Fmcl2pdhwl1l0y9zk.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/refun_mcl2pdhwl1l0y9zk",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 154800,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fefd3mp-jp.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 154800,
+     "shop": "MITENE Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fefd3mp-jp.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

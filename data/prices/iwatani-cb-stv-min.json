@@ -614,5 +614,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 10100,
+   "shop": "タウンモールNEO",
+   "title": "イワタニ カセットガスストーブ マイ暖mini CB-STV-MIN 岩谷産業 カセットボンベ ガスストーブ ポータブル 省スペース 小型 防災 暖房 日本製 iwatani",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-cb-stv-min.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-cb-stv-min",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10140,
+     "shop": "いーでんネット ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-dennet%2F4901140899249.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10230,
+     "shop": "ココデカウ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy506ly.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

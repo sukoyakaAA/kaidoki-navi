@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 2291,
+   "shop": "Earth Community",
+   "title": "貝印 KAI キッチンはさみ 料理家の逸品 カーブ 日本製 DH2501",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fearth-c%2Fs-b0068c2x5e-20241019.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/earth-c_s-b0068c2x5e-20241019",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2291,
+     "shop": "Shining Today",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiningtoday%2Fs-b0068c2x5e-20241021.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 2291,
+     "shop": "GOOD ZERO",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodzero%2Fs-b0068c2x5e-20250927.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -390,5 +390,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 24780,
+   "shop": "タウンモールNEO",
+   "title": "FW-5626L-W 石油ファンヒーター ダイニチ 9L 大容量タンク L TYPE 2026年モデル 木造 15畳 コンクリート 20畳 DAINICHI 石油ストーブ ブルーヒーター FW-5626L",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftownmallneo%2Fy-fw-5626l-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/townmallneo_y-fw-5626l-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24949,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Ffw-5623l-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24949,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Ffw-5623l-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

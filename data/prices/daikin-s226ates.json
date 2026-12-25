@@ -670,5 +670,42 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 64350,
+   "shop": "アキバ流通",
+   "title": "ダイキン S226ATES-W 6畳 Eシリーズ R226ATES エアコン 冷房 暖房 除湿 クーラー コンパクト 2.2kW 除菌 内部乾燥 空気清浄 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakiba-ryutsu%2F235531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akiba-ryutsu_235531",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 64920,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fs226ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 64920,
+     "shop": "MITENE Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fs226ates-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 62418,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "ダイキン [展示品C]6畳S226ATES-W ホワイト エアコン [2.2kW]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F254270006125000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_254270006125000",
+   "ship": "free"
+  }
  }
 ]

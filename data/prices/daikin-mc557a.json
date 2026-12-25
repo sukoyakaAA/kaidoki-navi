@@ -418,5 +418,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 45080,
+   "shop": "ディーライズ2号",
+   "title": "★DAIKIN / ダイキン MC557A-W [ホワイト]【空気清浄機】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000993307.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-rise2_p000000993307",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 45905,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F22341465.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 45905,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F22341465.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

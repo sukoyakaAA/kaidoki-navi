@@ -649,5 +649,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 7090,
+   "shop": "Anker 公式ストア ヤフー店",
+   "title": "モバイルバッテリー Anker MagGo Power Bank (10000mAh, Slim) 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 コンパクト 薄型 アンカー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1664.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1664",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7980,
+     "shop": "アリスモールYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5017-w0.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9990,
+     "shop": "AB-Next",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fappbankstore%2F4571411223051.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

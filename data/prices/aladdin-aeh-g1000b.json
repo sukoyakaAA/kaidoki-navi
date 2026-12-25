@@ -670,5 +670,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 9980,
+   "shop": "NEXT!",
+   "title": "ALADDIN アラジン 遠赤グラファイトヒーター AEH-G1000B[G]グリーン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F2501000390828.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/murauchi3_2501000390828",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 11800,
+     "shop": "生活空間",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseikatsukukan%2Fh856.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11880,
+     "shop": "便利雑貨のCOCONIAL(ココニアル)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoconial%2Fg1000b.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 14197,
+   "shop": "JHBストア",
+   "title": "象印マホービン　ZOJIRUSHI 加湿器 スチーム式 木造6畳 鉄筋10畳  EE-RV35-WA ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4974305232557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jhb-store_4974305232557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14198,
+     "shop": "ディスカウントショップとーるりーす",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fto-rulease%2F1-240001019657.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14300,
+     "shop": "まごころでんき Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmacocoro%2Fee-rv35.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

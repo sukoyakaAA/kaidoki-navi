@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 5280,
+   "shop": "カメラのキタムラヤフー店",
+   "title": "アイリスオーヤマ 電気しき毛布 EHB-1913-T ブラウン 暖房 寒さ対策 エコ 新生活 おしゃれ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4967576316811.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4967576316811",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 5480,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4967576316811.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 5580,
+     "shop": "日本市場",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnihoitiba%2Fyh-4967576316811.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

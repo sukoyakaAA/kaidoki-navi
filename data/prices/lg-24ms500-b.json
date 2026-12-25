@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 12498,
+   "shop": "トライスリー",
+   "title": "【3年保証】LG PCモニター 24MS500-B 23.8インチ フルHD IPS モニター 純正 液晶 ゲームモニター 100Hz HDMI LGエレクトロニクス 液晶モニター 24MS500B 新品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4989027026216.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/try3_4989027026216",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12616,
+     "shop": "HJN ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F20859671.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4989027026216.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

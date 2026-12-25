@@ -147,5 +147,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 20363,
+   "shop": "Joshin web",
+   "title": "パナソニック 電気圧力鍋 ブラック Panasonic NF-PC400-K 返品種別A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980736265-24-48900.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/joshin_4549980736265-24-48900",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20363,
+     "shop": "キムラヤテック ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F6612234017.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20363,
+     "shop": "ヤマダデンキ インテリア店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F6612234017.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

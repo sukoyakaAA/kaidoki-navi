@@ -227,5 +227,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 2640,
+   "shop": "キッチン用品店 ホーオンストア",
+   "title": "　石塚硝子 アデリアグラス　Ｃｅｒａ Ｂａｋｅ セラベイク　　パウンドケーキＭ  １０ｃｍ×２３ｃｍ 容量８００ｍｌ　お１人様２個までとなっております。",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoonstore%2Fk-9583.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hoonstore_k-9583",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2750,
+     "shop": "アデリア ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faderia-tyokuei%2Fk9430.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 3080,
+     "shop": "キッチン雑貨&インテリア cucina",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcucina-y%2Fk9430-e48102450.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

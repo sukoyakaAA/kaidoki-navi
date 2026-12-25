@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 1058,
+   "shop": "くすりのエビス",
+   "title": "「P&amp;Gジャパン」レノアハピネス夢ふわタッチ　ホワイトティーの香り　つめかえ用　超特大サイズ　1350ml",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffines-f%2F4987176394798.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/fines-f_4987176394798",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 1108,
+     "shop": "薬のファインズファルマ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffinespharma%2F4987176394798.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1153,
+     "shop": "爽快ドラッグ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176394798.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

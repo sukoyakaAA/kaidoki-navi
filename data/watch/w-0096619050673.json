@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 2341,
+   "shop": "PONS SHOP ONLINE",
+   "title": "コストコ キッチンペーパー ペーパータオル カークランド 9ロール 160シート 2枚重ね 国産 厚手 掃除 ポイント消化 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fponshop%2Fk-349.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ponshop_k-349",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 2360,
+     "shop": "Cocomo Market",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjun-shoten%2F6roll.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2360,
+     "shop": "わんさくんショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwansa-kun-shop%2Fgeneral-paper-004.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 57685,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "空気清浄機 ダイキン MC757A-W [ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313944.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1313944",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 57700,
+     "shop": "ニッチ・リッチ・キャッチ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitsuyoshi%2Fdkn2-mc757a-0-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 57700,
+     "shop": "ニッチ・エクスプレス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fniche-express%2Fdkn2-mc757a-0-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

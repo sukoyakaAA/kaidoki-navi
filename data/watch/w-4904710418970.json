@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 9390,
+   "shop": "ダイユーエイト.com ヤフー店",
+   "title": "【年内出荷可能】 タイガー（TIGER） 電気ポット 3.0L ホワイト PDR-G301W PDR-G301 3L 電動式 省スチーム タイマー付",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4904710418970.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8-y_4904710418970",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9390,
+     "shop": "BASE CAMP 8",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbasecamp8%2F4904710418970.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9390,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fpdr-g301-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

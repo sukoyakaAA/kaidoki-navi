@@ -698,5 +698,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 9490,
+   "shop": "D-SHOP ONE",
+   "title": "アンカー ワイヤレスイヤホン ノイズキャンセリング 最大40時間 P42i D1205N11 ブラック anker",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdshopone%2F4571651019155.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dshopone_4571651019155",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9490,
+     "shop": "Anker 公式ストア ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1205.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9980,
+     "shop": "コメリドットコム",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomeri%2F4571651019155.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "yahoo": {
+   "price": 24180,
+   "shop": "eightloop 2nd",
+   "title": "シャープ KI-RS40-W 加湿空気清浄機 プラズマクラスター25000 約10畳まで 加湿12畳まで 空気清浄18畳まで ホワイト系 新品 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop2nd%2F4974019179933.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eightloop2nd_4974019179933",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24200,
+     "shop": "住設ドットコム ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetu%2Fki-rs40-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24664,
+     "shop": "eightloop Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feightloop%2F4974019179933.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
