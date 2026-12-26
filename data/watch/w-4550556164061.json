@@ -586,5 +586,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-27",
+  "yahoo": {
+   "price": 55898,
+   "shop": "ハルシステムヤフー店",
+   "title": "●シャープ CV-TH150-W [ホワイト系]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhalsystem%2F8016537.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/halsystem_8016537",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 57700,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fcv-th150-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000580031.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

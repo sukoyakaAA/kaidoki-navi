@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-27",
+  "yahoo": {
+   "price": 8191,
+   "shop": "ヤマキシヤフー店",
+   "title": "タイガー マイコン電動ポット 3.0L PDR-G301 W(ホワイト)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4904710418970.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamakishi_4904710418970",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 9390,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fpdr-g301-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9390,
+     "shop": "生活家電ディープライス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Fpdr-g301-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

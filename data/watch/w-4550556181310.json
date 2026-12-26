@@ -250,5 +250,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-27",
+  "yahoo": {
+   "price": 27000,
+   "shop": "家電バンク Yahoo!店",
+   "title": "シャープ　空気清浄機 　FU-U40-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkadenbank%2Ffu-u40-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kadenbank_fu-u40-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28800,
+     "shop": "卸直売スリー1ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fthree-1%2Ffu-u40-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 29480,
+     "shop": "ココデカウ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy606mb.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

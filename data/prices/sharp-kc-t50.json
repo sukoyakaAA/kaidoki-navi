@@ -834,5 +834,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080867442",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "yahoo": {
+   "price": 22200,
+   "shop": "XPRICE Yahoo!店",
+   "title": "加湿空気清浄機 シャープ KC-T50-W プラズマクラスター7000 ホワイト系 SHARP (空清23畳/加湿14畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_2980000205811",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 22200,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 22200,
+     "shop": "あっと!テラフィ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftelaffy%2Fkc-t50-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 20878,
+   "shop": "ソフマップ中古専門ヤフー店",
+   "title": "〔中古〕SHARP(シャープ) 〔展示品〕 プラズマクラスター加湿空気清浄機 ホワイト系 KC-T50-W ［適用畳数：23畳 ／最大適用畳数(加湿)：14畳］〔258-ud〕",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fu-sofmap%2F2133080867442.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080867442",
+   "ship": "free"
+  }
  }
 ]

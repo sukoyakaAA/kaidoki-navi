@@ -362,5 +362,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-27",
+  "yahoo": {
+   "price": 56980,
+   "shop": "PCあきんど",
+   "title": "パナソニック 衣類乾燥機 NH-D603-W ホワイト 乾燥容量 6.0kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fnh-d603-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo_nh-d603-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 59100,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4549077900944.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 59190,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000589721.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
