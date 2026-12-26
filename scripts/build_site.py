@@ -64,18 +64,30 @@ def search_query(p: dict) -> str:
     return f"{maker} {models[-1]}" if models else name
 
 
-def other_shops(p: dict) -> str:
-    """値段は載せずに、ほかのお店の検索結果へのリンクだけを並べる（各社の値段を勝手に集めることはしない）。"""
-    q = search_query(p)
+def shop_links(q: str) -> list[tuple[str, str, str]]:
+    """ほかのお店の検索結果へのリンク（店名・URL・rel）。楽天市場だけアフィリエイトリンク。"""
     qe = urllib.parse.quote(q)
     rakuten = f"https://search.rakuten.co.jp/search/mall/{qe}/"
     aff = SITE.get("rakuten_affiliate_id")
     if aff:
         rakuten = f"https://hb.afl.rakuten.co.jp/hgc/{aff}/?pc={urllib.parse.quote(rakuten, safe='')}"
-    shops = [("楽天市場", rakuten, "sponsored noopener"),
+    return [("楽天市場", rakuten, "sponsored noopener"),
              ("Amazon", f"https://www.amazon.co.jp/s?k={qe}", "nofollow noopener"),
              ("ヨドバシ", f"https://www.yodobashi.com/?word={qe}", "nofollow noopener"),
              ("ビックカメラ", f"https://www.biccamera.com/bc/category/?q={qe}", "nofollow noopener")]
+
+
+def shop_row(p: dict) -> str:
+    """Yahoo!のボタンのすぐ下に並べる、楽天市場・Amazon・ビックカメラの小さめのボタン（値段は載せない）。"""
+    btns = "".join(f'<a class="sbtn" href="{e(u)}" target="_blank" rel="{r}">{e(n)}</a>'
+                   for n, u, r in shop_links(search_query(p)) if n != "ヨドバシ")
+    return f'<div class="srow"><p>ほかのお店でさがす</p><div>{btns}</div></div>'
+
+
+def other_shops(p: dict) -> str:
+    """値段は載せずに、ほかのお店の検索結果へのリンクだけを並べる（各社の値段を勝手に集めることはしない）。"""
+    q = search_query(p)
+    shops = shop_links(q)
     btns = "".join(f'<a class="oshop" href="{e(u)}" target="_blank" rel="{r}">{e(n)} ›</a>' for n, u, r in shops)
     return (f'<section class="panel"><h2 class="sec">ほかのお店でも確かめる</h2>'
             f'<p class="small">「{e(q)}」で各お店の検索結果を開きます。値段はリンク先でご確認ください。'
@@ -554,6 +566,7 @@ def trend_card(it: dict, tracked: dict, depth: int) -> str:
     <p class="tcomment">{e(it.get("comment", ""))}</p>
     {extra}
     <a class="btn btn-s" href="{e(shop_url(it["url"]))}" target="_blank" rel="sponsored noopener">Yahoo!ショッピングで見る ›</a>
+    {shop_row(pa[0] if pa else it)}
   </div>
 </article>'''
 
@@ -859,7 +872,8 @@ def build():
       <p class="vp"><span>今日の最安値</span><strong>{yen(cur["price"])}</strong></p>
       {meter_html}
     </section>
-    <a class="btn btn-wide" href="{e(shop_url(offers[0][1]["url"]))}" target="_blank" rel="sponsored noopener">いちばん安いお店（{SOURCES[offers[0][0]]}）で見る ›</a>
+    <a class="btn btn-wide" href="{e(shop_url(offers[0][1]["url"]))}" target="_blank" rel="sponsored noopener">{SOURCES[offers[0][0]]}の最安を見る ›</a>
+    {shop_row(p)}
   </div>
 </div>
 {history_html}
