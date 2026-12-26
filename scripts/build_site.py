@@ -419,6 +419,7 @@ def page(title: str, body: str, depth: int, desc: str = "", canonical: str = "",
 <link rel="stylesheet" href="{url('static/style.css', depth)}">
 {f'<link rel="stylesheet" href="{url(f"static/theme-{THEME}.css", depth)}">' if THEME else ""}
 {analytics_tag()}
+{click_tag()}
 {f'<meta name="google-site-verification" content="{e(SITE["google_site_verification"])}">' if SITE.get("google_site_verification") else ""}
 {head_extra}
 </head>
@@ -624,6 +625,32 @@ def analytics_tag() -> str:
             "s.src='https://static.cloudflareinsights.com/beacon.min.js';"
             f"s.setAttribute('data-cf-beacon','{{\"token\": \"{token}\"}}');"
             "document.head.appendChild(s);})();</script>")
+
+
+# ga_id を入れたときだけ、プライバシーポリシーに出す説明
+GA_POLICY = """<p>また、どのお店のボタンが押されたかなどを知るために、Google社のアクセス解析サービス「Google アナリティクス」を利用しています。このサービスはCookieを使い、閲覧したページのURL、押したボタンの種類、お使いの端末やブラウザの情報、おおよその地域などをGoogle社に送信します。お名前や住所など、個人を直接特定する情報は送信しません。広告向けの機能は使っていません。くわしくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleの説明ページ</a>をご覧ください。計測を止めたいときは、ブラウザの設定でCookieを無効にするか、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a>をお使いください。</p>
+"""
+
+
+def click_tag() -> str:
+    """お店のボタンが押された回数を Google アナリティクスで数える。site.json の ga_id が空なら何も出さない。
+    運営者の端末（?owner=1 を開いた端末）は数えない。イベント名は click_rakuten など、お店ごとに分ける。"""
+    gid = SITE.get("ga_id", "")
+    if not re.fullmatch(r"G-[A-Z0-9]+", gid) or LOCAL:
+        return ""
+    return ("<script>(function(){try{if(localStorage.getItem('kaidoki-owner')==='1')return;}catch(e){}"
+            "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js',new Date());gtag('config','{gid}',"
+            "{allow_google_signals:false,allow_ad_personalization_signals:false});"
+            "var s=document.createElement('script');s.async=true;"
+            f"s.src='https://www.googletagmanager.com/gtag/js?id={gid}';document.head.appendChild(s);"
+            "var m=[['hb.afl.rakuten.co.jp','rakuten'],['ck.jp.ap.valuecommerce.com','yahoo'],"
+            "['store.shopping.yahoo.co.jp','yahoo'],['www.amazon.co.jp','amazon'],"
+            "['www.biccamera.com','biccamera'],['www.yodobashi.com','yodobashi']];"
+            "function hit(ev){if(ev.type==='auxclick'&&ev.button!==1)return;"
+            "var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;"
+            "for(var i=0;i<m.length;i++)if(a.hostname===m[i][0]){gtag('event','click_'+m[i][1]);return;}}"
+            "document.addEventListener('click',hit);document.addEventListener('auxclick',hit);})();</script>")
 
 
 FILTER_JS = '''<script>
@@ -959,7 +986,7 @@ def build():
     for name in ("about", "policy"):
         src = (ROOT / "static" / f"{name}.body.html").read_text(encoding="utf-8")
         title = "このサイトについて" if name == "about" else "プライバシーポリシー・免責事項"
-        (OUT / f"{name}.html").write_text(page(title, src.replace("{{TOP}}", url("index.html", 0)), 0, canonical=f"{name}.html"), encoding="utf-8")
+        (OUT / f"{name}.html").write_text(page(title, src.replace("{{TOP}}", url("index.html", 0)).replace("{{GA_POLICY}}", GA_POLICY if SITE.get("ga_id") else ""), 0, canonical=f"{name}.html"), encoding="utf-8")
     for f in (OUT / "static").glob("*.body.html"):
         f.unlink()
     (OUT / ".nojekyll").write_text("")
