@@ -506,18 +506,18 @@
  {
   "date": "2026-12-28",
   "yahoo": {
-   "price": 37000,
-   "shop": "ぎおん",
-   "title": "加湿空気清浄機 SHARP シャープ ホワイト系 高濃度プラズマクラスター25000搭載 KI-US50-W",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fki-us50-w.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/gion_ki-us50-w",
+   "price": 37760,
+   "shop": "ア-チホ-ルセ-ル",
+   "title": "空気清浄機 シャープ KI-US50-W [ホワイト系]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311955.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/archholesale_1311955",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
      "price": 37760,
-     "shop": "ア-チホ-ルセ-ル",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311955.html",
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fki-us50-w.html",
      "free_shipping": true,
      "ship": "free"
     },
@@ -529,6 +529,15 @@
      "ship": "free"
     }
    ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 32428,
+   "shop": "ソフマップ中古専門ヤフー店",
+   "title": "〔中古〕SHARP(シャープ) 〔展示品〕 プラズマクラスター加湿空気清浄機 ホワイト系 KI-US50-W〔348-ud〕",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fu-sofmap%2F2133080773545.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/u-sofmap_2133080773545",
+   "ship": "free"
   }
  }
 ]

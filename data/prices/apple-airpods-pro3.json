@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 35180,
+   "shop": "アキバ倉庫",
+   "title": "【訳アリ・apple保証サポート登録済】AirPods Pro (第3世代) USB-C(2025) MFHP4J/A/apple",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2Fout-4549995635232.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibasoko_out-4549995635232",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 35580,
+     "shop": "らいぶshop2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4549995635232.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 35581,
+     "shop": "測定の森Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4549995635232.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 24980,
+   "shop": "じゃんぱら Yahoo!店",
+   "title": "【中古】Apple AirPods Pro 3 MFHP4J/A【秋葉5号】保証期間１ヶ月",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F39263859-73.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/janpara_39263859-73",
+   "ship": "free"
+  }
+ }
+]

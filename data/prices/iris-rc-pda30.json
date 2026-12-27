@@ -299,10 +299,10 @@
     },
     {
      "price": 16800,
-     "shop": "あきばおー ヤフーショップ",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4967576631075.html",
-     "free_shipping": false,
-     "ship": "extra"
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4967576631075.html",
+     "free_shipping": true,
+     "ship": "free"
     }
    ]
   }

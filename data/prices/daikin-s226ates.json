@@ -758,15 +758,15 @@
    "alts": [
     {
      "price": 64920,
-     "shop": "MITENE Premium",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fs226ates-w.html",
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fs226ates-w.html",
      "free_shipping": true,
      "ship": "free"
     },
     {
      "price": 64920,
-     "shop": "見てね価格Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fs226ates-w.html",
+     "shop": "MITENE Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene%2Fs226ates-w.html",
      "free_shipping": true,
      "ship": "free"
     }
