@@ -798,5 +798,33 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/ank-shop_1783882798-554",
    "ship": "free"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 15100,
+   "shop": "アイランド Yahoo!店",
+   "title": "バッファロー BUFFALO WSR3600BE4PBK デュアルバンドWi-Fiルーター Wi-Fi 7(11be)対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Failandstore%2F4981254072752.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ailandstore_4981254072752",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15120,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F269168.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15400,
+     "shop": "オフィス王",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-king%2Fwsr3600be4p-bk.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 2098,
+   "shop": "ショップハニカム",
+   "title": "コカ・コーラ い・ろ・は・す天然水ラベルレス 560ml ×24本",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoneycomb%2Fgeghejegfajcfg-tgvzi.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/honeycomb_geghejegfajcfg-tgvzi",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2151,
+     "shop": "vittorieヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvittorie%2F20260622144226-00104.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2171,
+     "shop": "good life shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgood-life-shop%2F20261105100547-00024.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

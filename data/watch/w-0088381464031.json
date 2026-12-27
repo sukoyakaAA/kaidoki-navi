@@ -726,5 +726,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 13630,
+   "shop": "アークストアーヤフー店",
+   "title": "マキタ   18V 6.0Ah　BL1860B　リチウムイオンバッテリー 残量表示付　",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-store2%2F0088381464031.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/arc-store2_0088381464031",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13630,
+     "shop": "アークストアー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farc-shop%2F0088381464031.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13640,
+     "shop": "石田金物",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fishikana%2Fbl1860b-3.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

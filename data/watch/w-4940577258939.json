@@ -474,5 +474,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 11690,
+   "shop": "World Free Store",
+   "title": "TOTO トートー キッチン水栓 台付シングル TKS05301J",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbakuyasuearth%2F4940577258939.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bakuyasuearth_4940577258939",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12258,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Ftoto-20190205-25-b-sale.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 12380,
+     "shop": "エクセラープラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1100023828.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "yahoo": {
+   "price": 24777,
+   "shop": "生活家電ディープライス",
+   "title": "石油ファンヒーター 木造15畳 コンクリート20畳 ダイニチ Lタイプ ムーンホワイト FW-5626L-W DAINICHI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price%2Ffw-5623l-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/d-price_fw-5623l-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24777,
+     "shop": "生活家電ディープライス ヤフーショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Ffw-5623l-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24777,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Ffw-5626l-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
