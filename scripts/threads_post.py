@@ -268,6 +268,12 @@ def main() -> None:
     if "--force" not in sys.argv and any(x.get("date") == str(today) and not x.get("dry") for x in log):
         print("今日はもう投稿済みなので、何もしません。")
         return
+    # 予約実行が混雑で大きく遅れると、前の日の予備の回が日付をまたいで深夜に動くことがある。
+    # そのまま投稿すると、次の日の分を深夜（朝の価格更新と動画づくりの前）に出してしまうので、
+    # 予約実行では日本時間の11時より前は投稿しない（その日のお昼の回に任せる）。
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and dt.datetime.now(JST).hour < 11:
+        print("予約実行が遅れて日本時間の11時前に動いたので、投稿しません（その日のお昼の回で投稿します）。")
+        return
 
     media_id = publish(post, token)
     log.append({"date": str(today), "kind": post["kind"], "tip": post.get("tip"), "ids": post.get("ids"),

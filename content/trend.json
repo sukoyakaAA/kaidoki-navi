@@ -1,161 +1,158 @@
 {
- "updated": "2026-12-25",
- "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
- "sections": [
-  {
-   "title": "冬の暖房と空気清浄機",
-   "comment": "この1週間（12/18→12/25）で、「空気清浄機」のランキングはダイキンのMC757Aが26位から7位に、シャープのFU-SC01が14位から4位に上がりました。「季節家電」ではダイソンの空気清浄ファンヒーターが8位から1位に上がっています。",
-   "items": [
+  "updated": "2026-12-28",
+  "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
+  "sections": [
     {
-     "name": "ダイソン 空気清浄ファンヒーター Purifier Hot+Cool Gen1 HP10WW",
-     "jan": "5025155083178",
-     "price": 49800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F454864-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_454864-01",
-     "badge": "↑7位",
-     "rank_note": "12/25時点",
-     "comment": "「季節家電」ランキングで12/18の8位から1位へ。「空気清浄機」でも9位から2位へ（この出品のレビュー306件・平均4.43）。"
+      "title": "花粉の季節を前に、空気清浄機",
+      "comment": "この1週間（12/21→12/28）で、「空気清浄機」のランキングはシャープの加湿空気清浄機KC-T50が25位から1位に上がりました。「季節家電」ではダイソンの空気清浄ファンヒーターが1位を続けています。",
+      "items": [
+        {
+          "name": "シャープ 加湿空気清浄機 プラズマクラスター7000 KC-T50-W",
+          "jan": "4550556135856",
+          "price": 22200,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205811",
+          "badge": "↑24位",
+          "rank_note": "12/28時点",
+          "comment": "「空気清浄機」ランキングで12/21の25位から1位へ（この出品のレビュー169件・平均4.63）。",
+          "product_id": "sharp-kc-t50"
+        },
+        {
+          "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-SC01-W",
+          "jan": "4550556111409",
+          "price": 10800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000320903.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000320903",
+          "badge": "↑1位",
+          "rank_note": "12/28時点",
+          "comment": "「空気清浄機」ランキングで12/21の7位から6位へ（この出品のレビュー58件・平均4.71）。",
+          "product_id": "sharp-fu-sc01"
+        },
+        {
+          "name": "ダイソン 空気清浄ファンヒーター Purifier Hot+Cool Gen1 HP10WW",
+          "jan": "5025155083178",
+          "price": 49800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F454864-01.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/dyson_454864-01",
+          "badge": "季節家電 1位",
+          "rank_note": "12/28時点",
+          "comment": "「季節家電」ランキングで12/21に続いて1位。「生活家電」でも28位から15位へ（この出品のレビュー307件・平均4.44）。"
+        }
+      ]
     },
     {
-     "name": "ダイキン ストリーマ空気清浄機 MC757A-W",
-     "jan": "4573535565956",
-     "price": 62800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4573535565956.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4573535565956",
-     "badge": "↑19位",
-     "rank_note": "12/25時点",
-     "comment": "「空気清浄機」ランキングで12/18の26位から7位へ（この出品のレビュー6件・平均5.0）。",
-     "product_id": "daikin-mc757a"
+      "title": "新生活に向けたキッチン家電",
+      "comment": "「電子レンジ」のランキングでシャープのオーブンレンジRE-SS26Bが24位から7位に上がり、「新生活 家電」にも新しく入りました。「調理家電」ではイワタニのカセットコンロが14位から8位に、タイガーの圧力IH炊飯器が新しく12位に入っています。",
+      "items": [
+        {
+          "name": "シャープ 過熱水蒸気オーブンレンジ 26L RE-SS26B-W",
+          "jan": "4974019201238",
+          "price": 27800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019201238.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019201238",
+          "badge": "↑17位",
+          "rank_note": "12/28時点",
+          "comment": "「電子レンジ」ランキングで12/21の24位から7位へ。「新生活 家電」にも新しく入り14位（この出品のレビュー143件・平均4.55）。",
+          "product_id": "sharp-re-ss26b"
+        },
+        {
+          "name": "イワタニ カセットコンロ アイ・コンロ VA-35M（ブラック）",
+          "jan": "4510149450834",
+          "price": 3285,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4510149450834.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4510149450834",
+          "badge": "↑6位",
+          "rank_note": "12/28時点",
+          "comment": "「調理家電」ランキングで12/21の14位から8位へ（この出品のレビュー158件・平均4.68）。",
+          "product_id": "iwatani-va-35m"
+        },
+        {
+          "name": "タイガー 圧力IH炊飯器 ご泡火炊き 5.5合 JPI-A100",
+          "jan": "4904710431009",
+          "price": 76780,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fjpi-a100.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_jpi-a100",
+          "badge": "新登場",
+          "rank_note": "12/28時点",
+          "comment": "「調理家電」ランキングに12/28時点で新しく入り12位（この出品のレビュー509件・平均4.66）。"
+        }
+      ]
     },
     {
-     "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-SC01-W",
-     "jan": "4550556111409",
-     "price": 10800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000320903.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000320903",
-     "badge": "↑10位",
-     "rank_note": "12/25時点",
-     "comment": "「空気清浄機」ランキングで12/18の14位から4位へ（この出品のレビュー55件・平均4.71）。",
-     "product_id": "sharp-fu-sc01"
+      "title": "まとめ買いの定番（紙・水）",
+      "comment": "「ティッシュペーパー」のランキングでスコッティティシューの5箱セットが13位から5位に上がりました。アイリスオーヤマの天然水も「ミネラルウォーター」で9位から6位に上がっています。",
+      "items": [
+        {
+          "name": "スコッティ ティシュー 200組 5箱×2パック",
+          "jan": "4901750417352",
+          "price": 880,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2F2064400%2F",
+          "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_2064400",
+          "badge": "↑8位",
+          "rank_note": "12/28時点",
+          "comment": "「ティッシュペーパー」ランキングで12/21の13位から5位へ（この出品のレビュー5976件・平均4.66）。"
+        },
+        {
+          "name": "スコッティ フラワーパック 3倍長持ち トイレットペーパー ダブル 6ロール×2パック",
+          "jan": "4901750227203",
+          "price": 1530,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fp410405%2F",
+          "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_p410405",
+          "badge": "トイレットペーパー 9位",
+          "rank_note": "12/28時点",
+          "comment": "「トイレットペーパー」ランキングで9位（12/21は7位）。「洗剤」のキーワードのランキングでは4位から2位へ（この出品のレビュー6464件・平均4.73）。当サイトでは48ロール（8パック）入りの値段を記録しています。",
+          "product_id": "scottie-flower-48"
+        },
+        {
+          "name": "アイリスオーヤマ 富士山の天然水 500ml×24本（ラベルレス）",
+          "jan": "4967576492973",
+          "price": 1499,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
+          "badge": "↑3位",
+          "rank_note": "12/28時点",
+          "comment": "「ミネラルウォーター」ランキングで12/21の9位から6位へ（この出品のレビュー1524件・平均4.69）。"
+        }
+      ]
+    },
+    {
+      "title": "スマホまわりのAnker",
+      "comment": "「モバイルバッテリー」のランキングでAnkerのNano Power Bankが5位から3位に、MagGo Power Bank（Slim）が16位から11位に上がりました。「ワイヤレスイヤホン」ではSoundcore Liberty 5が10位から5位に上がっています。",
+      "items": [
+        {
+          "name": "Anker モバイルバッテリー Nano Power Bank 5000mAh 22.5W（USB-C一体型）",
+          "jan": "4571411213045",
+          "price": 3990,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1653.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1653",
+          "badge": "↑2位",
+          "rank_note": "12/28時点",
+          "comment": "「モバイルバッテリー」ランキングで12/21の5位から3位へ。「スマホ 充電器」でも7位から3位へ（この出品のレビュー1707件・平均4.62）。",
+          "product_id": "anker-nano-powerbank-5000"
+        },
+        {
+          "name": "Anker ワイヤレスイヤホン Soundcore Liberty 5",
+          "jan": "4571411228452",
+          "price": 11660,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5010",
+          "badge": "↑5位",
+          "rank_note": "12/28時点",
+          "comment": "「ワイヤレスイヤホン」ランキングで12/21の10位から5位へ（この出品のレビュー145件・平均4.72）。",
+          "product_id": "anker-soundcore-liberty5"
+        },
+        {
+          "name": "Anker モバイルバッテリー MagGo Power Bank 10000mAh（Slim）",
+          "jan": "4571411223051",
+          "price": 9990,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1664.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1664",
+          "badge": "↑5位",
+          "rank_note": "12/28時点",
+          "comment": "「モバイルバッテリー」ランキングで12/21の16位から11位へ（この出品のレビュー539件・平均4.62）。",
+          "product_id": "anker-maggo-powerbank-10000"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "コードレス掃除機",
-   "comment": "「掃除機」のランキングでは、ダイソンのV10 Fluffyが12位から5位に上がり、V12 Detect Slimの別の出品が新しく3位に入りました。日立のパワかるサイクロンは14位のままです。",
-   "items": [
-    {
-     "name": "ダイソン コードレス掃除機 Cyclone V10 Fluffy SV58AD",
-     "jan": "5025155136522",
-     "price": 30000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F593813-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_593813-01",
-     "badge": "↑7位",
-     "rank_note": "12/25時点",
-     "comment": "「掃除機」ランキングで12/18の12位から5位へ。「生活家電」でも26位から10位へ（この出品のレビュー415件・平均4.5）。",
-     "product_id": "dyson-v10-fluffy"
-    },
-    {
-     "name": "ダイソン コードレス掃除機 V12 Detect Slim Fluffy",
-     "jan": "5025155139349",
-     "price": 49800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F637631-01.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/dyson_637631-01",
-     "badge": "新登場",
-     "rank_note": "12/25時点",
-     "comment": "この出品が「掃除機」ランキングに12/25時点で新しく入り3位（この出品のレビュー90件・平均4.62）。",
-     "product_id": "dyson-v12-detect-slim-fluffy"
-    },
-    {
-     "name": "日立 サイクロン式掃除機 パワかるサイクロン CV-SP300M",
-     "jan": "4549873192468",
-     "price": 27700,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopch%2F4000823236001.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/shopch_4000823236001",
-     "badge": "掃除機 14位",
-     "rank_note": "12/25時点",
-     "comment": "「掃除機」ランキングで12/18と同じ14位（この出品のレビュー48件・平均4.67）。",
-     "product_id": "hitachi-cv-sp300m"
-    }
-   ]
-  },
-  {
-   "title": "冬と新生活のキッチン家電",
-   "comment": "「調理家電」のランキングで山善の卓上IHコンロが25位から13位に上がり、「新生活 家電」でも14位から8位に上がりました。アイリスオーヤマの2枚焼きトースターが「新生活 家電」に新しく入っています。",
-   "items": [
-    {
-     "name": "山善 卓上IHコンロ 1口 1400W YEN-S140",
-     "jan": "4983771104398",
-     "price": 6980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Fqt604.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/e-kurashi_qt604",
-     "badge": "↑6位",
-     "rank_note": "12/25時点",
-     "comment": "「新生活 家電」ランキングで12/18の14位から8位へ。「調理家電」でも25位から13位へ（この出品のレビュー1865件・平均4.54）。",
-     "product_id": "yamazen-yen-s140"
-    },
-    {
-     "name": "アイリスオーヤマ オーブントースター 2枚焼き EOT-201-W",
-     "jan": "4967576731546",
-     "price": 2980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F108027f.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_108027f",
-     "badge": "新登場",
-     "rank_note": "12/25時点",
-     "comment": "「新生活 家電」ランキングに12/25時点で新しく入り15位（この出品のレビュー91件・平均4.37）。",
-     "product_id": "iris-eot-201"
-    },
-    {
-     "name": "レコルト 自動調理ポット ラージ RSY-3",
-     "jan": "4582180208361",
-     "price": 19800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplywood%2F20149424.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/plywood_20149424",
-     "badge": "調理家電 1位",
-     "rank_note": "12/25時点",
-     "comment": "「調理家電」ランキングで12/18に続いて1位（この出品のレビュー654件・平均4.79）。",
-     "product_id": "recolte-rsy-3"
-    }
-   ]
-  },
-  {
-   "title": "スマホまわりの定番",
-   "comment": "Ankerの商品が順位を上げています。「ワイヤレスイヤホン」ではSoundcore P31iが4位から1位に、「スマホ 充電器」ではZolo Charger 50Wが10位から4位に上がりました。",
-   "items": [
-    {
-     "name": "Anker ワイヤレスイヤホン Soundcore P31i",
-     "jan": "4571651009590",
-     "price": 5490,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1202.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_d1202",
-     "badge": "↑3位",
-     "rank_note": "12/25時点",
-     "comment": "「ワイヤレスイヤホン」ランキングで12/18の4位から1位へ（この出品のレビュー768件・平均4.71）。",
-     "product_id": "anker-soundcore-p31i"
-    },
-    {
-     "name": "Anker USB充電器 Zolo Charger 50W 4ポート",
-     "jan": "4571651010084",
-     "price": 2990,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121e.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a121e",
-     "badge": "↑6位",
-     "rank_note": "12/25時点",
-     "comment": "「スマホ 充電器」ランキングで12/18の10位から4位へ（この出品のレビュー300件・平均4.72）。",
-     "product_id": "anker-zolo-charger-50w"
-    },
-    {
-     "name": "Anker モバイルバッテリー Power Bank 10000mAh 22.5W",
-     "jan": "4571411219498",
-     "price": 3290,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1257.html",
-     "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1257",
-     "badge": "↑1位",
-     "rank_note": "12/25時点",
-     "comment": "「モバイルバッテリー」ランキングで12/18の2位から1位へ（この出品のレビュー1953件・平均4.66）。",
-     "product_id": "anker-powerbank-10000-22w"
-    }
-   ]
-  }
- ]
+  ]
 }
