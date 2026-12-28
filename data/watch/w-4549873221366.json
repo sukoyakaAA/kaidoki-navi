@@ -782,5 +782,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 49775,
+   "shop": "アキバ流通",
+   "title": "日立 白くまくん RAS-AJ2226S(W) スターホワイト 6畳 冷房 暖房 クーラー 内部乾燥 除菌 2026年 AJ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakiba-ryutsu%2F238928.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akiba-ryutsu_238928",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 50930,
+     "shop": "ライフマーケットPLUS Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-ma%2Fras-aj2226s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50930,
+     "shop": "ライフマーケットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flife-marketkyoto%2Fras-aj2226s-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -231,5 +231,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 20350,
+   "shop": "デンキヤ2 ヤフー店",
+   "title": "Panasonic　電気圧力鍋　NF-PC400-K　パナソニック　NFPC400K",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenkiya2%2Fma00531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/denkiya2_ma00531",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 20363,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549980736265-24-48900.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 20363,
+     "shop": "ヤマダデンキ インテリア店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F6612234017.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -138,5 +138,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 25080,
+   "shop": "ヤマキシヤフー店",
+   "title": "アイリスオーヤマ IRIS サーキュレーター 衣類乾燥除湿機 [デシカント式 カビ防止 部屋干し 室内干し 除湿 梅雨 スピード乾燥 除湿量 5L] IJD-I50 爆買",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4967576423861.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamakishi_4967576423861",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 28160,
+     "shop": "部品屋さんYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbuhinyasan%2Fother-274532.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 28160,
+     "shop": "道具屋さんYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdouguyasan%2Fother-274532.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

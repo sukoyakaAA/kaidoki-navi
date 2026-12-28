@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 2580,
+   "shop": "ダイユーエイト.com ヤフー店",
+   "title": "【在庫有】貝印 関孫六 茜 三徳包丁 165mm AE2905 ステンレス3層鋼 日本製　右利き・左利き兼用 食洗機対応 三工程刃付け【日時指定・代引き不可】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4901601389111.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8-y_4901601389111",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 2645,
+     "shop": "ベストワン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk5501-a2102.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 2657,
+     "shop": "街の雑貨屋さん Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4901601389111.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 26000,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F0850049670302.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_0850049670302",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 27000,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0850049670302.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 27389,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F0850049670302.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

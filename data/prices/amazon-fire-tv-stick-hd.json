@@ -726,5 +726,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 4959,
+   "shop": "電子問屋",
+   "title": "【メール便発送】【新品】Amazon アマゾン Fire TV Stick HD 2026年版 B0DVJ64ZLT",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840414695122.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/densidonya_0840414695122",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4970,
+     "shop": "モバイル販売",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F0840414695122.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4980,
+     "shop": "暮らしのLife",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashi-life%2F0840414695122-1.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -670,5 +670,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 18480,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "シャープ 加湿空気清浄機 プラズマクラスター7000 ホワイト 18畳 KC-40TH7-W",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040000003.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040000003",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18500,
+     "shop": "どっとカエール",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdotkae-ru%2F009-00588.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18500,
+     "shop": "どっとカエールプラスワン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdotkae-ru02%2F009-00588.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

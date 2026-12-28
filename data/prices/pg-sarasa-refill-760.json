@@ -614,5 +614,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 801,
+   "shop": "すりーむ",
+   "title": "P&amp;Gジャパン さらさ洗剤ジェルかえ超特大760G",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsliiim%2Fpip-4987176304131.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sliiim_pip-4987176304131",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 807,
+     "shop": "あきばおー ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4987176304131.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 809,
+     "shop": "しとんでこうとん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshiton%2F4987176304131.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

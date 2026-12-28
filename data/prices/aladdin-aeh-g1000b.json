@@ -754,5 +754,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 11700,
+   "shop": "サンサン マーケット",
+   "title": "アラジン(Aladdin) 電気ストーブ 遠赤グラファイトヒーター 1000W グリーン AEH-G1000B-G",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Faeh-g1000b-g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sanrex_aeh-g1000b-g",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11800,
+     "shop": "生活空間",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseikatsukukan%2Fh856.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 11880,
+     "shop": "便利雑貨のCOCONIAL(ココニアル)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoconial%2Fg1000b.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

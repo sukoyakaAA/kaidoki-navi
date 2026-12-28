@@ -641,5 +641,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "yahoo": {
+   "price": 25300,
+   "shop": "tool-darake",
+   "title": "アイリス IJDC-P60-C　サーキュレーター衣類乾燥除湿機 デシカント式 15畳/アイボリー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftool-darake%2F20240423001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tool-darake_20240423001",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 35625,
+     "shop": "プロキュアエース",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F503-1799.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 35900,
+     "shop": "DIY FACTORY ONLINE SHOP",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiy-tool%2Fi14-18004.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
