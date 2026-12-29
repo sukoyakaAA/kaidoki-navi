@@ -580,5 +580,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 39919,
+   "shop": "ノア商社Yahoo!店",
+   "title": "『新品』Kindle Paperwhite 16GB 7インチディスプレイ グラファイト 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F0840268907280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/noahshoping_0840268907280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39919,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840268907280.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39920,
+     "shop": "Quality Shop",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fquality-shop%2Fm-kindle-paperwhite-7280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

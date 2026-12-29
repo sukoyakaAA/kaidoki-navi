@@ -166,5 +166,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 5984,
+   "shop": "protocol",
+   "title": "THE NORTH FACE ザ・ノース・フェイス カペラ 5 ユニセックス ショルダーバッグ NM72353 / 返品・交換不可",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprotocol%2Fsrsnm72353.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/protocol_srsnm72353",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 6147,
+     "shop": "アルペングループヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falpen-group%2F7218160003.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 6279,
+     "shop": "YOCABITO Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesports%2F6000000089205.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

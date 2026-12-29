@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 1214,
+   "shop": "あきばおー ヤフーショップ",
+   "title": "【メール便選択可】キオクシア USBメモリ 64GB LU202W064GG4 USB2.0対応",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibaoo%2F4582563850217.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/akibaoo_4582563850217",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 1274,
+     "shop": "ツクモ パソコン Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F4582563850217.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 1411,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F19635099.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

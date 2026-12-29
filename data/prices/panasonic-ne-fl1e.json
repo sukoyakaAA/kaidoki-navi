@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 23977,
+   "shop": "ベストテック ヤフー店",
+   "title": "パナソニック NE-FL1E 単機能レンジ フラット庫内 スピード機能搭載 22L ホワイト 2026年モデル",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F433290016.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/best-tecc_433290016",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 23977,
+     "shop": "NEXT!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurauchi3%2F4550719178348.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23977,
+     "shop": "Bサプライズ(ベイシア電器)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisiadenki%2F4550719178348.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 73550,
+   "shop": "住宅設備機器の小松屋 Yahoo!店",
+   "title": "【在庫有り】【CS-286DFL-W】パナソニック エオリアシリーズ インバーター冷暖房除湿タイプ ルームエアコン クリスタルホワイト 10畳用 2.8kW 単相100V 2026年",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyusetsu-komatsuya%2F40712.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/jyusetsu-komatsuya_40712",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 73550,
+     "shop": "コンパルト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcomparte%2F40712.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 73550,
+     "shop": "家電と住設のイークローバー",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fclover8888%2Fpana251219-001-000024-i.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

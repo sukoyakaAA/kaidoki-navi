@@ -754,5 +754,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 56870,
+   "shop": "家電ランド ポパイネット Yahoo!店",
+   "title": "【送料別】Panasonic（パナソニック）:NR-B18C3-W [マットオフホワイト] 【右開き】180L 2ドア 冷蔵庫 45507190350",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpopai-y%2Fb000055904.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/popai-y_b000055904",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 57800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4550719035092.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 58970,
+     "shop": "Den-Mart",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fden-mart%2F58205.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

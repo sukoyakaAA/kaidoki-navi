@@ -810,5 +810,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 23800,
+   "shop": "日本橋CHACHA!ヤフー店",
+   "title": "CV-T71-W シャープ 衣類乾燥除湿機 ホワイト系 コンプレッサー方式 プラズマクラスター7000搭載",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-chacha%2Fcv-t71-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/n-chacha_cv-t71-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 23800,
+     "shop": "LifeStage Nana! Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fl-nana%2Fcv-t71-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 23800,
+     "shop": "家電のSAKURA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fcv-t71-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

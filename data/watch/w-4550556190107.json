@@ -530,5 +530,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-30",
+  "yahoo": {
+   "price": 65246,
+   "shop": "GIGA ヤフー店",
+   "title": "SHARP（シャープ） CV-UH160-W　衣類乾燥除湿機 プラズマクラスター25000搭載 感動タンク採用 衣類乾燥 エコ自動運転 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F68242.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/giga-web2_68242",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 65247,
+     "shop": "サンバイカル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunbaikal%2F4550556190107.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 65250,
+     "shop": "スーパーぎおん ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgioncard%2Fcv-uh160-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
