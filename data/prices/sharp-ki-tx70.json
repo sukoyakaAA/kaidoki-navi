@@ -810,5 +810,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 35900,
+   "shop": "総合通販PREMOA Yahoo!店",
+   "title": "加湿空気清浄機 シャープ KI-TX70-W プラズマクラスターNEXT ホワイト系 SHARP (空清31畳/加湿21畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205781.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205781",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 35900,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205781.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39450,
+     "shop": "サンサン マーケット",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fki-tx70-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -698,5 +698,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 51800,
+   "shop": "くらしEX 厳選米と生活家電のお店",
+   "title": "シャープ 衣類乾燥 除湿機 ハイブリッド方式 年中速乾タイプ プラズマクラスター25000 部屋干し 消臭 広角ワイドルーバー CVTH150 除湿器",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiex%2F5040126564.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiex_5040126564",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 55000,
+     "shop": "EZUセレクト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fezu-select%2F4550556164061.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 57700,
+     "shop": "見てね価格Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fcv-th150-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 14000,
+   "shop": "CELETOWN-セレタウン",
+   "title": "ヒツジのいらない枕 至極 正規品 枕カバー付き TPE ジェル枕 洗える 通気性 仰向け 横向き 寝返り ギフト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwithdom-japan%2F4582522230135.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/withdom-japan_4582522230135",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14180,
+     "shop": "あんしん通販Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fanshin-direct%2Fshigoku.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15800,
+     "shop": "ヤマダデンキ インテリア店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F3095276015.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

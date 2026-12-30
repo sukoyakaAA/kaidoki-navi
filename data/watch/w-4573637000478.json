@@ -642,5 +642,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 50117,
+   "shop": "愛グループヤフー店",
+   "title": "MITSUBISHI 衣類乾燥除湿機 サラリPro コンプレッサー方式 MJ-P180ZX-W【お取り寄せ（1週間から10営業日程度）での入荷、発送】（2100000028451）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fai-gr%2F2100000028451.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ai-gr_2100000028451",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50117,
+     "shop": "GBFT Online",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft-online%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50117,
+     "shop": "GBFT Premium",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgbft%2Fmj-p180-zxww.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

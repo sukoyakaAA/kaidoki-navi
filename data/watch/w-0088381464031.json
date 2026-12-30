@@ -810,5 +810,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 13640,
+   "shop": "石田金物",
+   "title": "数量限定 純正 マキタ リチウムイオンバッテリ 18V 6.0Ah BL1860B 残量表示付 A-60464 ＊マーク付 DC18RFで最速約40分充電",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fishikana%2Fbl1860b-3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ishikana_bl1860b-3",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13720,
+     "shop": "どうぐ屋・だぐ工房",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdouguya-dug%2Fbl1860b--z.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13800,
+     "shop": "稲毛質店 ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finage78%2Fbl1860b.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

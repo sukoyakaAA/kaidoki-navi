@@ -608,5 +608,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 39882,
+   "shop": "Quality Shop",
+   "title": "[新品未開封] Amazon Kindle Paperwhite グラファイト 第12世代 7インチ 300ppi 最大12週間バッテリー IPX8",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fquality-shop%2Fm-kindle-paperwhite-7280.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/quality-shop_m-kindle-paperwhite-7280",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39883,
+     "shop": "電子問屋",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840268907280.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39883,
+     "shop": "ノア商社Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F0840268907280.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

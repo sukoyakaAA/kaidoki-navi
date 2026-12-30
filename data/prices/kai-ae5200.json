@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-31",
+  "yahoo": {
+   "price": 9050,
+   "shop": "リコメン堂",
+   "title": "貝印 関孫六 ダマスカス 三徳 165mm AE-5200",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fnf-4901601353884.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_nf-4901601353884",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9200,
+     "shop": "びーんず生活雑貨デポ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyh-beans%2F0636449.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9380,
+     "shop": "住設と電材の洛電マート Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakudenmart%2Fae5200.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
