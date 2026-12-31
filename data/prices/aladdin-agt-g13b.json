@@ -1,0 +1,39 @@
+[
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 17900,
+   "shop": "PCあきんど",
+   "title": "アラジン グラファイト グリル＆トースター オーブントースター 4枚焼き AGT-G13B-G グリーン",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fagt-g13b-g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pc-akindo_agt-g13b-g",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 18360,
+     "shop": "ディーライズ2号",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000845605.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 18800,
+     "shop": "ディーライズ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise%2Fp000000845605.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 16900,
+   "shop": "測定の森Yahoo!ショッピング店",
+   "title": "【新古品】【訳あり】Aladdin グラファイト グリル&amp;トースター AGT-G13B(G",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4962365070561-wake.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sokuteikiya_4962365070561-wake",
+   "ship": "free"
+  }
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 3013,
+   "shop": "味園サポート ヤフー店",
+   "title": "日田天領水 ミネラルウォーター 2Lペットボトル×10本入｜ 送料別",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmisono-support%2Fb39-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/misono-support_b39-1",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 3340,
+     "shop": "イズミックワールド",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fizmic-ec%2F246754-01.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 3348,
+     "shop": "ぱーそなるたのめーる",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7651595.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

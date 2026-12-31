@@ -787,17 +787,17 @@
   "date": "2027-01-01",
   "yahoo": {
    "price": 11985,
-   "shop": "キムラヤテック ヤフー店",
+   "shop": "ベスト電器Yahoo!店",
    "title": "ケルヒャージャパン OC 5 家庭用モバイル高圧洗浄機  黒・黄",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-wellness%2F1385855018.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/e-wellness_1385855018",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F1385855018.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/best-denki_1385855018",
    "free_shipping": true,
    "ship": "free",
    "alts": [
     {
      "price": 11985,
-     "shop": "ベスト電器Yahoo!店",
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F1385855018.html",
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F1385855018.html",
      "free_shipping": true,
      "ship": "free"
     },

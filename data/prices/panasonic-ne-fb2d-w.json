@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 44958,
+   "shop": "ベストテック ヤフー店",
+   "title": "パナソニック NE-FB2D-W 単機能レンジ 高精細・64眼スピードセンサー搭載 26L オフホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-tecc%2F433116019.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/best-tecc_433116019",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 44958,
+     "shop": "イドサワヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fidosawa%2F4549980979365.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 44958,
+     "shop": "カメラのキタムラヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4549980979365.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
