@@ -698,5 +698,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 32219,
+   "shop": "工具ランドヤフーショップ",
+   "title": "バッファロー USB3.2(Gen.1)対応外付けHDD 4TB ブラック (1個) HD-LE4U3-BB",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-3847742.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kouguland_ts-3847742",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 33320,
+     "shop": "工具ランドプラス",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkougulandplus%2Fts-3847742.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 34499,
+     "shop": "ファーストPRO-TOOLヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffirst-protool%2Ftrusco-3847742.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

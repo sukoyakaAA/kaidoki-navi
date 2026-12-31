@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 85230,
+   "shop": "キムラヤYahoo!店",
+   "title": "日立 全自動洗濯機 上開き 洗濯8kg 衣類長もち 高濃度洗浄 洗濯槽自動おそうじ つけおきプラス BW-V80P ホワイト系",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F404913029.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kimuraya-select_404913029",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 85230,
+     "shop": "ヤマダデンキ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F404913029.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 85230,
+     "shop": "ベスト電器Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F404913029.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

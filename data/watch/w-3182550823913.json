@@ -866,5 +866,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 12467,
+   "shop": "ナチュラルスタイル for Pets",
+   "title": "正規品　ロイヤルカナン　犬ドライ　柴犬　成犬用(生後10ヵ月〜8歳)　8kg　ドライフード　ドッグフード　ロイカナ　BHN",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokoton-dogfood%2F3182550823913.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tokoton-dogfood_3182550823913",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 12500,
+     "shop": "スイートペットYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77450156.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 12619,
+     "shop": "チャーム charm ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F177207.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

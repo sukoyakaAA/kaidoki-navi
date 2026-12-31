@@ -54,5 +54,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 11800,
+   "shop": "XPRICE Yahoo!店",
+   "title": "布団乾燥機 シャープ UD-DF1-W ホワイト系 SHARP ふとん乾燥機 コンパクト 消臭 乾燥 ダニ対策 プラズマクラスター7000 UD-CF1 の後継機種 UDDF1 uddf1",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000208645.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_2980000208645",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 11800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208645.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13870,
+     "shop": "MAXZEN Direct Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaxzen%2F2980000208645.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

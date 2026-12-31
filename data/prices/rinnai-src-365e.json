@@ -866,5 +866,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 24549,
+   "shop": "まいどDIY",
+   "title": "『在庫あり』 リンナイ [SRC-365E 都市ガス用] ガスファンヒーター ホワイト 木造11畳 コンクリート15畳 2026年モデル ☆2 [本州四国送料無料]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaido-diy-reform%2Fsrc-365e-12a13a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/maido-diy-reform_src-365e-12a13a",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 24549,
+     "shop": "coordiroom ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoordiroom%2Fsrc-365e-12a13a.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 24700,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fsrc-365e-13a.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

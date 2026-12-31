@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 680,
+   "shop": "Lucker Yahoo!店",
+   "title": "ブラックサンダー 10個 ミニバー チョコレート コストコ 有楽製菓 バレンタイン ホワイトデー チョコ チョコスナック 小分け 詰め合わせ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flucker%2F030925-166403-co53881.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/lucker_030925-166403-co53881",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 746,
+     "shop": "わんさくんショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwansa-kun-shop%2Ffood-chocolate-003-20.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 900,
+     "shop": "もちもちの木",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmotimotinoki%2Fmoti2026081901.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]

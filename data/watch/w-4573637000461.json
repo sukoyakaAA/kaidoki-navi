@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 78385,
+   "shop": "家電と住宅設備のジュプロ",
+   "title": "衣類乾燥 除湿機 サラリPro ズバ乾インバーター ハイパワータイプ 除湿機 24.5L/日（50Hz・60Hz） 三菱電機 MJ-PV250ZX-W コンプレッサー式 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-jyupro%2Fmj-pv250zx-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-jyupro_mj-pv250zx-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 78385,
+     "shop": "スーパーぎおん ヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgioncard%2Fmj-pv250zx-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 78385,
+     "shop": "ぎおん",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Fmj-pv250zx-w.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -823,5 +823,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 4482,
+   "shop": "ECJOY!",
+   "title": "ANKER アンカー Nano Charger (45W Display スイングプラグ) ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F22090282.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ecj_22090282",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 4627,
+     "shop": "PC&家電CaravanYU Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-express%2F4571651014112.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4890,
+     "shop": "PLUS YU",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusyu%2F4571651014112.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

@@ -782,5 +782,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 10470,
+   "shop": "カメラのキタムラヤフー店",
+   "title": "イワタニ CB-STV-MIN カセットガスストーブ マイ暖mini  防災 持ち運び ガスボンベ モード2段階 新生活 寒さ 災害 台風 対策",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4901140899249.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4901140899249",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 10780,
+     "shop": "PCボンバー Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F257230000137000.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 10814,
+     "shop": "ECJOY!",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F22332525.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

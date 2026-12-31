@@ -838,5 +838,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 399,
+   "shop": "サンドラッグe-shop",
+   "title": "ネピア 激吸収 キッチンタオル 100カット 4ロール",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901121335032.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4901121335032",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 420,
+     "shop": "コジマYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901121335032.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 428,
+     "shop": "SCB",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fscbmitsuokun1972%2F4901121335032.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    }
+   ]
+  }
  }
 ]

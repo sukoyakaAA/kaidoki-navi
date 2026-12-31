@@ -110,5 +110,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 1210,
+   "shop": "ハンズYahoo!ショッピング店",
+   "title": "【お買い得】　ジップロック（Ziploc）　コンテナーバラエティアソート ハンズ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands-net%2F4901670112009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hands-net_4901670112009",
+   "free_shipping": false,
+   "ship": "conditional",
+   "alts": [
+    {
+     "price": 1224,
+     "shop": "街の雑貨屋さん Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatinozakka%2F4901670112009.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1280,
+     "shop": "オオサキ ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foosaki%2F4901670112009.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2027-01-01",
+  "yahoo": {
+   "price": 13200,
+   "shop": "ヤマダデンキ Yahoo!店",
+   "title": "日創プラス NL-ED24WT ふとん乾燥機Edry 衣類や靴も対応 3段階タイマー機能付 ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F4475230016.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/yamada-denki_4475230016",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 13200,
+     "shop": "キムラヤYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkimuraya-select%2F4475230016.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 13200,
+     "shop": "ツクモYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y2%2F4475230016.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
+ }
+]
