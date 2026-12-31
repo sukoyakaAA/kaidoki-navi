@@ -1,86 +1,123 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "lead": "Yahoo!ショッピングのランキングで、今よく選ばれている商品を集めました。値段を記録中の商品は、買い時の判定もあわせて確認できます。",
   "sections": [
     {
-      "title": "花粉の季節を前に、空気清浄機",
-      "comment": "この1週間（12/21→12/28）で、「空気清浄機」のランキングはシャープの加湿空気清浄機KC-T50が25位から1位に上がりました。「季節家電」ではダイソンの空気清浄ファンヒーターが1位を続けています。",
+      "title": "新生活に向けた家電",
+      "comment": "「新生活 家電」のランキングで、シャープの布団乾燥機UD-DF1が12/25の20位から8位に上がりました。象印のホットプレートとツインバードの単機能レンジも新しく入っています。",
       "items": [
         {
-          "name": "シャープ 加湿空気清浄機 プラズマクラスター7000 KC-T50-W",
-          "jan": "4550556135856",
-          "price": 22200,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205811.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205811",
-          "badge": "↑24位",
-          "rank_note": "12/28時点",
-          "comment": "「空気清浄機」ランキングで12/21の25位から1位へ（この出品のレビュー169件・平均4.63）。",
-          "product_id": "sharp-kc-t50"
+          "name": "シャープ 布団乾燥機 UD-DF1-W",
+          "jan": "4974019167565",
+          "price": 11800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000208645.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000208645",
+          "badge": "↑12位",
+          "rank_note": "1/1時点",
+          "comment": "「新生活 家電」ランキングで12/25の20位から8位へ。「生活家電」にも新しく入り26位（この出品のレビュー91件・平均4.59）。"
         },
         {
-          "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-SC01-W",
-          "jan": "4550556111409",
-          "price": 10800,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000320903.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000320903",
-          "badge": "↑1位",
-          "rank_note": "12/28時点",
-          "comment": "「空気清浄機」ランキングで12/21の7位から6位へ（この出品のレビュー58件・平均4.71）。",
-          "product_id": "sharp-fu-sc01"
+          "name": "象印 ホットプレート やきやき EA-KJ30-BA（ブラック）",
+          "jan": "4974305218933",
+          "price": 11920,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974305218933.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974305218933",
+          "badge": "新登場",
+          "rank_note": "1/1時点",
+          "comment": "「新生活 家電」ランキングに1/1時点で新しく入り23位（この出品のレビュー99件・平均4.66）。"
         },
         {
-          "name": "ダイソン 空気清浄ファンヒーター Purifier Hot+Cool Gen1 HP10WW",
-          "jan": "5025155083178",
-          "price": 49800,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F454864-01.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/dyson_454864-01",
-          "badge": "季節家電 1位",
-          "rank_note": "12/28時点",
-          "comment": "「季節家電」ランキングで12/21に続いて1位。「生活家電」でも28位から15位へ（この出品のレビュー307件・平均4.44）。"
+          "name": "ツインバード 単機能電子レンジ 17L ターンテーブル DR-D419W",
+          "jan": "4975058441920",
+          "price": 9980,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftwinbird%2F44192.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/twinbird_44192",
+          "badge": "新登場",
+          "rank_note": "1/1時点",
+          "comment": "「電子レンジ」ランキングに1/1時点で新しく入り25位。「新生活 家電」でも新しく27位（この出品のレビュー394件・平均4.52）。"
         }
       ]
     },
     {
-      "title": "新生活に向けたキッチン家電",
-      "comment": "「電子レンジ」のランキングでシャープのオーブンレンジRE-SS26Bが24位から7位に上がり、「新生活 家電」にも新しく入りました。「調理家電」ではイワタニのカセットコンロが14位から8位に、タイガーの圧力IH炊飯器が新しく12位に入っています。",
+      "title": "花粉の季節を前に、空気清浄機",
+      "comment": "「空気清浄機」のランキングでダイキンの加湿ストリーマ空気清浄機MCK505Aが12/25の25位から9位に上がりました。シャープのFU-S50は3位を続けています。",
       "items": [
         {
-          "name": "シャープ 過熱水蒸気オーブンレンジ 26L RE-SS26B-W",
-          "jan": "4974019201238",
-          "price": 27800,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4974019201238.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4974019201238",
-          "badge": "↑17位",
-          "rank_note": "12/28時点",
-          "comment": "「電子レンジ」ランキングで12/21の24位から7位へ。「新生活 家電」にも新しく入り14位（この出品のレビュー143件・平均4.55）。",
-          "product_id": "sharp-re-ss26b"
+          "name": "ダイキン 加湿ストリーマ空気清浄機 MCK505A-W",
+          "jan": "4573535366584",
+          "price": 33000,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4573535366584.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4573535366584",
+          "badge": "↑16位",
+          "rank_note": "1/1時点",
+          "comment": "「空気清浄機」ランキングで12/25の25位から9位へ（この出品のレビュー24件・平均4.58）。",
+          "product_id": "daikin-mck505a"
         },
+        {
+          "name": "シャープ 加湿空気清浄機 プラズマクラスター25000 KI-TS50-W",
+          "jan": "4550556135832",
+          "price": 32800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205804.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205804",
+          "badge": "新登場",
+          "rank_note": "1/1時点",
+          "comment": "「空気清浄機」ランキングに1/1時点で新しく入り18位（この出品のレビュー38件・平均4.63）。"
+        },
+        {
+          "name": "シャープ 空気清浄機 プラズマクラスター7000 FU-S50-W",
+          "jan": "4550556111393",
+          "price": 19350,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000205750.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_2980000205750",
+          "badge": "空気清浄機 3位",
+          "rank_note": "1/1時点",
+          "comment": "「空気清浄機」ランキングで12/25に続いて3位（この出品のレビュー208件・平均4.67）。",
+          "product_id": "sharp-fu-s50"
+        }
+      ]
+    },
+    {
+      "title": "冬の食卓と台所",
+      "comment": "「調理家電」のランキングでイワタニのカセットコンロが12/25の12位から6位に上がりました。イワタニのカセットガスストーブは「新生活 家電」に新しく入り、ティファールのフライパンセットは「一人暮らし 冷蔵庫」のランキングで1位を続けています。",
+      "items": [
         {
           "name": "イワタニ カセットコンロ アイ・コンロ VA-35M（ブラック）",
           "jan": "4510149450834",
-          "price": 3285,
+          "price": 3129,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4510149450834.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/ksdenki_4510149450834",
           "badge": "↑6位",
-          "rank_note": "12/28時点",
-          "comment": "「調理家電」ランキングで12/21の14位から8位へ（この出品のレビュー158件・平均4.68）。",
+          "rank_note": "1/1時点",
+          "comment": "「調理家電」ランキングで12/25の12位から6位へ（この出品のレビュー162件・平均4.69）。",
           "product_id": "iwatani-va-35m"
         },
         {
-          "name": "タイガー 圧力IH炊飯器 ご泡火炊き 5.5合 JPI-A100",
-          "jan": "4904710431009",
-          "price": 76780,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fjpi-a100.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/tiger-online_jpi-a100",
+          "name": "イワタニ カセットガスストーブ マイ暖mini CB-STV-MIN",
+          "jan": "4901140899249",
+          "price": 10470,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F4901140899249.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/emedama_4901140899249",
           "badge": "新登場",
-          "rank_note": "12/28時点",
-          "comment": "「調理家電」ランキングに12/28時点で新しく入り12位（この出品のレビュー509件・平均4.66）。"
+          "rank_note": "1/1時点",
+          "comment": "「新生活 家電」ランキングに1/1時点で新しく入り18位（この出品のレビュー20件・平均4.4）。",
+          "product_id": "iwatani-cb-stv-min"
+        },
+        {
+          "name": "ティファール フライパンセット インジニオ・ネオ IHパレット アミ セット10",
+          "jan": "3168430381254",
+          "price": 13800,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-3%2Ftfa3142-10.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/daily-3_tfa3142-10",
+          "badge": "1位",
+          "rank_note": "1/1時点",
+          "comment": "「一人暮らし 冷蔵庫」のキーワードのランキングで12/25に続いて1位（この出品のレビュー51件・平均4.71）。",
+          "product_id": "tfal-ingenio-neo-set10"
         }
       ]
     },
     {
       "title": "まとめ買いの定番（紙・水）",
-      "comment": "「ティッシュペーパー」のランキングでスコッティティシューの5箱セットが13位から5位に上がりました。アイリスオーヤマの天然水も「ミネラルウォーター」で9位から6位に上がっています。",
+      "comment": "「ティッシュペーパー」のランキングでスコッティティシューの5箱セットが12/25の13位から8位に上がりました。「ミネラルウォーター」ではアイリスオーヤマの天然水48本が1位を続け、サントリー天然水の36本セットが新しく入っています。",
       "items": [
         {
           "name": "スコッティ ティシュー 200組 5箱×2パック",
@@ -88,69 +125,30 @@
           "price": 880,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2F2064400%2F",
           "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_2064400",
-          "badge": "↑8位",
-          "rank_note": "12/28時点",
-          "comment": "「ティッシュペーパー」ランキングで12/21の13位から5位へ（この出品のレビュー5976件・平均4.66）。"
-        },
-        {
-          "name": "スコッティ フラワーパック 3倍長持ち トイレットペーパー ダブル 6ロール×2パック",
-          "jan": "4901750227203",
-          "price": 1530,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fp410405%2F",
-          "image": "https://item-shopping.c.yimg.jp/i/g/h-lohaco_p410405",
-          "badge": "トイレットペーパー 9位",
-          "rank_note": "12/28時点",
-          "comment": "「トイレットペーパー」ランキングで9位（12/21は7位）。「洗剤」のキーワードのランキングでは4位から2位へ（この出品のレビュー6464件・平均4.73）。当サイトでは48ロール（8パック）入りの値段を記録しています。",
-          "product_id": "scottie-flower-48"
-        },
-        {
-          "name": "アイリスオーヤマ 富士山の天然水 500ml×24本（ラベルレス）",
-          "jan": "4967576492973",
-          "price": 1499,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
-          "badge": "↑3位",
-          "rank_note": "12/28時点",
-          "comment": "「ミネラルウォーター」ランキングで12/21の9位から6位へ（この出品のレビュー1524件・平均4.69）。"
-        }
-      ]
-    },
-    {
-      "title": "スマホまわりのAnker",
-      "comment": "「モバイルバッテリー」のランキングでAnkerのNano Power Bankが5位から3位に、MagGo Power Bank（Slim）が16位から11位に上がりました。「ワイヤレスイヤホン」ではSoundcore Liberty 5が10位から5位に上がっています。",
-      "items": [
-        {
-          "name": "Anker モバイルバッテリー Nano Power Bank 5000mAh 22.5W（USB-C一体型）",
-          "jan": "4571411213045",
-          "price": 3990,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1653.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1653",
-          "badge": "↑2位",
-          "rank_note": "12/28時点",
-          "comment": "「モバイルバッテリー」ランキングで12/21の5位から3位へ。「スマホ 充電器」でも7位から3位へ（この出品のレビュー1707件・平均4.62）。",
-          "product_id": "anker-nano-powerbank-5000"
-        },
-        {
-          "name": "Anker ワイヤレスイヤホン Soundcore Liberty 5",
-          "jan": "4571411228452",
-          "price": 11660,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falicemall%2F5dank5010.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/alicemall_5dank5010",
           "badge": "↑5位",
-          "rank_note": "12/28時点",
-          "comment": "「ワイヤレスイヤホン」ランキングで12/21の10位から5位へ（この出品のレビュー145件・平均4.72）。",
-          "product_id": "anker-soundcore-liberty5"
+          "rank_note": "1/1時点",
+          "comment": "「ティッシュペーパー」ランキングで12/25の13位から8位へ。「洗剤」のキーワードのランキングでも21位から10位へ（この出品のレビュー5976件・平均4.66）。"
         },
         {
-          "name": "Anker モバイルバッテリー MagGo Power Bank 10000mAh（Slim）",
-          "jan": "4571411223051",
-          "price": 9990,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa1664.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/ankerdirect_a1664",
-          "badge": "↑5位",
-          "rank_note": "12/28時点",
-          "comment": "「モバイルバッテリー」ランキングで12/21の16位から11位へ（この出品のレビュー539件・平均4.62）。",
-          "product_id": "anker-maggo-powerbank-10000"
+          "name": "アイリスオーヤマ 富士山の天然水 500ml×48本（ラベルレス）",
+          "jan": "4967576543859",
+          "price": 2980,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
+          "badge": "ミネラルウォーター 1位",
+          "rank_note": "1/1時点",
+          "comment": "「ミネラルウォーター」ランキングで12/25に続いて1位（この出品のレビュー8033件・平均4.65）。",
+          "product_id": "iris-water-500-48"
+        },
+        {
+          "name": "サントリー 天然水 2L×36本（9本×4ケース）",
+          "jan": "4901777113572",
+          "price": 5188,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9641741.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9641741",
+          "badge": "新登場",
+          "rank_note": "1/1時点",
+          "comment": "「ミネラルウォーター」ランキングに1/1時点で新しく入り24位（この出品のレビュー72件・平均4.9）。当サイトでは2L×6本（1箱）の値段を記録しています。"
         }
       ]
     }
