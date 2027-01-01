@@ -866,5 +866,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 1020,
+   "shop": "blanc",
+   "title": "シルコット 99.99%除菌ウエットティッシュ 詰め替え アルコールタイプ 厚手 除菌 掃除 大容量 40枚入 詰替え 詰替 つめかえ用 つめかえ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fduskinyamatoya%2F000136-5.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/duskinyamatoya_000136-5",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 1043,
+     "shop": "ORANGE TOOL TOKIWA",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Forangetool%2F2001458.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 1049,
+     "shop": "工具ランドヤフーショップ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkouguland%2Fts-2001458.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

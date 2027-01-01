@@ -866,5 +866,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 3999,
+   "shop": "アイリスプラザ Yahoo!店",
+   "title": "パックご飯 150g 40食 レトルトご飯 パックごはん 備蓄用 アイリスオーヤマ 米 お米 ひとり暮らし 非常食 防災 仕送り",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1901912.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1901912",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 4680,
+     "shop": "暮らし健康ネット館 Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 4680,
+     "shop": "家具インテリア館Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsofort%2F1901113.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

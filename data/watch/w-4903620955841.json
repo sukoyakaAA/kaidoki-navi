@@ -502,5 +502,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 8950,
+   "shop": "くらし壱番館",
+   "title": "ワタナベ工業 電気カーペット ホットカーペット 本体 節電タイプ 3畳 WHD-302 オフタイマー付き(縦235×横195cm)",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashiichibankan%2F4903620955841.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kurashiichibankan_4903620955841",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8980,
+     "shop": "すまいのコンビニ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyh-life-inc%2Flf073j955841hwhd-302.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9580,
+     "shop": "ロイヤル通販",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Froyal3000%2Fh964.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

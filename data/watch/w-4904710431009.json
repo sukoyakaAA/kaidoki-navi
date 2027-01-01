@@ -92,5 +92,26 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 40964,
+   "shop": "Loloefigo",
+   "title": "タイガー魔法瓶(TIGER) 炊飯器 5.5合 圧力IH式 ご泡火炊き少量旨火炊き オフブラ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floloefigo%2F2720250901234444.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/loloefigo_2720250901234444",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 76780,
+     "shop": "タイガー魔法瓶Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftiger-online%2Fjpi-a100.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

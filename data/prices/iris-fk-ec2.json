@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 9980,
+   "shop": "文具堂 Yahoo!店",
+   "title": "布団乾燥機 シングルノズル カラーズ コンパクト ダニ退治 花粉対策 花粉 シングル ふとん乾燥機 ダニ対策 カビ アイリスオーヤマ FK-EC2",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foffice-kagg%2F208494.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/office-kagg_208494",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 9980,
+     "shop": "ラクチーナ Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F208494.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9980,
+     "shop": "快適インテリアYahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finskagu-y%2F297516.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

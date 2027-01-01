@@ -26,5 +26,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 7980,
+   "shop": "みちのくグット ヤフー店",
+   "title": "TP-Link tapo 屋外カメラ WiFi ネットワークカメラ 無線/有線接続 みまもりカメラ 防犯カメラ  Tapo C520WS/A",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitinokugood%2F2736-022488.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/mitinokugood_2736-022488",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 8350,
+     "shop": "TP-Link公式ダイレクト",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftplink%2F4895252504279.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 9840,
+     "shop": "Gショップ2号店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fg-shop2%2Fb0ccv51f5r.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

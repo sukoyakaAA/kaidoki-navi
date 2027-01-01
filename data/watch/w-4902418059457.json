@@ -446,5 +446,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 7370,
+   "shop": "みるきぃうぇい",
+   "title": "プロフェッショナル・バランス 1歳から 体重管理用 6kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fm-way%2Ffd133.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/m-way_fd133",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 7645,
+     "shop": "ペットの専門店コジマ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan-ya%2F01059457.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 7645,
+     "shop": "キリンクラブ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatami%2F101401.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

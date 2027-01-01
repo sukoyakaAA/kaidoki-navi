@@ -806,5 +806,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/excellar-plus_1150038056",
    "ship": "extra"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 39390,
+   "shop": "デジ衛門 Yahoo店",
+   "title": "ダイキン　ACM557A-W  ストリーマ空気清浄機   コンパクトタイプ  [ホワイト] /【送料区分Mサイズ】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdejiemon%2Facm557a-w.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dejiemon_acm557a-w",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 39390,
+     "shop": "バリュー・ショッピング",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalue-shopping%2Facm557aw-4573535556961.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 39500,
+     "shop": "ディスクグループ",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiskgroup%2F3937102529.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 38200,
+   "shop": "エクセラープラス",
+   "title": "DAIKIN ストリーマ空気清浄機 ACM557A-W ホワイト 未使用",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1150038056.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/excellar-plus_1150038056",
+   "ship": "extra"
+  }
  }
 ]

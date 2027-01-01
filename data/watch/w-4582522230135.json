@@ -82,5 +82,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 14080,
+   "shop": "あんしん通販Yahoo!店",
+   "title": "ヒツジのいらない枕 至極 枕 まくら TPE 体圧分散 寝返り 仰向け 横向き寝 通気性 丸洗い 枕カバー付き",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fanshin-direct%2Fshigoku.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/anshin-direct_shigoku",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 15800,
+     "shop": "ヤマダデンキ インテリア店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki-2%2F3095276015.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 15800,
+     "shop": "CELETOWN-セレタウン",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwithdom-japan%2F4582522230135.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

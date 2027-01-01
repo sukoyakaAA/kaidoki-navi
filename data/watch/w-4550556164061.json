@@ -754,5 +754,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 49800,
+   "shop": "ホームショッピング",
+   "title": "シャープ 衣類乾燥除湿機 CV-TH150-W ホワイト ハイブリッド式 SHARP 除湿器 CVTH150W（ラッピング不可）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhomeshop%2F0899-sha-0057.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/homeshop_0899-sha-0057",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 49800,
+     "shop": "総合通販PREMOA Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F2980000580031.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 49800,
+     "shop": "XPRICE Yahoo!店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000580031.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

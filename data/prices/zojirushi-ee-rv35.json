@@ -782,5 +782,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 14190,
+   "shop": "XPRICE Yahoo!店",
+   "title": "加湿器 スチーム式 象印 2.2L 木造6畳 コンクリ10畳 上部給水 チャイルドロック おしゃれ EE-RV35-WA ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4974305232557.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/aprice_4974305232557",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 14190,
+     "shop": "JHBストア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjhb-store%2F4974305232557.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 14198,
+     "shop": "ディスカウントショップとーるりーす",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fto-rulease%2F1-240001019657.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]

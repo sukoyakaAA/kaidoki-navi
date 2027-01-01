@@ -35,5 +35,42 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0cm97tt6d-a110ilgerxxip2-2-20261229",
    "ship": "free"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 11800,
+   "shop": "イートレンドヤフー店",
+   "title": "炊飯器 アイリスオーヤマ RC-ISA30-W [IHジャー炊飯器 3合 ホワイト]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fetrend-y%2F1264118.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/etrend-y_1264118",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 12942,
+     "shop": "ヤマキシヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4967576678339.html",
+     "free_shipping": false,
+     "ship": "extra"
+    },
+    {
+     "price": 13472,
+     "shop": "ECカレント",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4967576678339.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  },
+  "used": {
+   "src": "yahoo",
+   "price": 14325,
+   "shop": "MahanA Elua",
+   "title": "【お手入れ簡単/進化した早炊き】 アイリスオーヤマ 炊飯器 3合 IH式 一人暮らし 50銘柄炊き分け機能 早炊き25分 極厚火釜使用 おこのみ炊き分",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-mahanaelua%2Fb0cm97tt6d-a110ilgerxxip2-2-20261229.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-mahanaelua_b0cm97tt6d-a110ilgerxxip2-2-20261229",
+   "ship": "free"
+  }
  }
 ]

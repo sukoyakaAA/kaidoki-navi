@@ -222,5 +222,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 4587,
+   "shop": "コジマYahoo!店",
+   "title": "ブラザー　brother　「純正】インクカートリッジ 4色パック　LC3111-4PK",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4977766779203.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/y-kojima_4977766779203",
+   "free_shipping": false,
+   "ship": "extra",
+   "alts": [
+    {
+     "price": 4587,
+     "shop": "特価COM",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4977766779203.html",
+     "free_shipping": false,
+     "ship": "conditional"
+    },
+    {
+     "price": 4587,
+     "shop": "Joshin web",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4977766779203-44-16195.html",
+     "free_shipping": false,
+     "ship": "extra"
+    }
+   ]
+  }
  }
 ]

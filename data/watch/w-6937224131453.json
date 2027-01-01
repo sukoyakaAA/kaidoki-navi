@@ -866,5 +866,33 @@
     }
    ]
   }
+ },
+ {
+  "date": "2027-01-02",
+  "yahoo": {
+   "price": 50280,
+   "shop": "PCボンバー Yahoo!店",
+   "title": "DJI DJI Power 1000 Mini Plus ポータブル電源",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcbomber%2F251526000054000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pcbomber_251526000054000",
+   "free_shipping": true,
+   "ship": "free",
+   "alts": [
+    {
+     "price": 50853,
+     "shop": "ウインクデジタル ヤフー店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F276494.html",
+     "free_shipping": true,
+     "ship": "free"
+    },
+    {
+     "price": 50930,
+     "shop": "ファーストギア",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790551&pid=892761952&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgochi-shop%2Ftr-7150495.html",
+     "free_shipping": true,
+     "ship": "free"
+    }
+   ]
+  }
  }
 ]
