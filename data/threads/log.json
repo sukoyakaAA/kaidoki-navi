@@ -147,5 +147,20 @@
   "video": null,
   "reply_id": null,
   "tag": "家電"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "deals",
+  "tip": null,
+  "ids": [
+   "delonghi-h771015efsn",
+   "dyson-v10-fluffy",
+   "sharp-ki-us50"
+  ],
+  "media_id": "18100029641181221",
+  "text": "【PR】【今日の買い時】1/1（金）\n値段を毎日記録している商品のうち、買い時マークが付いているものをお知らせします。\n・デロンギ オイルヒーター 1500W H77101…：今が買い時\n・ダイソン コードレス掃除機 Cyclone V10…：今が買い時\n・シャープ 加湿空気清浄機 プラズマクラスター250…：今が買い時\nほか73商品\n\n今日の最安値と値段の動きはサイトで確かめてください。",
+  "video": "https://sukoyakaaa.github.io/kaidoki-navi/video/deals-2027-01-01.mp4",
+  "reply_id": "18346812598274301",
+  "tag": "家電"
  }
 ]
